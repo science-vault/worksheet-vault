@@ -361161,6 +361161,52 @@
     "previewUrl": "uploads/mathematics/Senior%20Maths%202%20-%20Sequences%20Quadratics%20and%20Locus/Using%20General%20Expressions%20for%20Sequences%20and%20Series%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Waves/08 - 2.8 Acoustics and Seismic Applications - Worksheet.pdf",
+    "title": "Acoustics and Seismic Applications",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Waves",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Waves",
+      "Acoustics and Seismic Applications",
+      "Year 11 ATAR Physics",
+      "Section 2.8"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "08 - 2.8 Acoustics and Seismic Applications - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Acoustics and Seismic Applications - Worksheet.pdf",
+      "url": "uploads/physics/Waves/08%20-%202.8%20Acoustics%20and%20Seismic%20Applications%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Acoustics and Seismic Applications - Answers.pdf",
+      "url": "uploads/physics/Waves/08%20-%202.8%20Acoustics%20and%20Seismic%20Applications%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/8a2b01f02c57007ab146.png",
+    "previewUrl": "uploads/physics/Waves/08%20-%202.8%20Acoustics%20and%20Seismic%20Applications%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-26T10:54:27Z",
     "id": "github:uploads/physics/Physics Calculations/Worksheets/17 - Addition of Vectors.pdf",
     "title": "Addition of Vectors",
@@ -361725,6 +361771,100 @@
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/06%20-%20Charge%20and%20Current.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Electric Circuits/02 - 3.2 Charge Carriers and Potential Difference - Worksheet.pdf",
+    "title": "Charge Carriers and Potential Difference",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Electrical Circuits",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Electrical Circuits",
+      "Electric Circuits",
+      "Charge Carriers and Potential Difference",
+      "Year 11 ATAR Physics",
+      "Section 3.2"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "02 - 3.2 Charge Carriers and Potential Difference - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Charge Carriers and Potential Difference - Worksheet.pdf",
+      "url": "uploads/physics/Electric%20Circuits/02%20-%203.2%20Charge%20Carriers%20and%20Potential%20Difference%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Charge Carriers and Potential Difference - Answers.pdf",
+      "url": "uploads/physics/Electric%20Circuits/02%20-%203.2%20Charge%20Carriers%20and%20Potential%20Difference%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/afbc67762ba5aeb3eaf1.png",
+    "previewUrl": "uploads/physics/Electric%20Circuits/02%20-%203.2%20Charge%20Carriers%20and%20Potential%20Difference%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Electric Circuits/05 - 3.5 Circuit Analysis and Design - Worksheet.pdf",
+    "title": "Circuit Analysis and Design",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Electrical Circuits",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Electrical Circuits",
+      "Electric Circuits",
+      "Circuit Analysis and Design",
+      "Year 11 ATAR Physics",
+      "Section 3.5"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "05 - 3.5 Circuit Analysis and Design - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Circuit Analysis and Design - Worksheet.pdf",
+      "url": "uploads/physics/Electric%20Circuits/05%20-%203.5%20Circuit%20Analysis%20and%20Design%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Circuit Analysis and Design - Answers.pdf",
+      "url": "uploads/physics/Electric%20Circuits/05%20-%203.5%20Circuit%20Analysis%20and%20Design%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/758f3a94063e1d607f05.png",
+    "previewUrl": "uploads/physics/Electric%20Circuits/05%20-%203.5%20Circuit%20Analysis%20and%20Design%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-26T10:54:27Z",
     "id": "github:uploads/physics/Unit 1 - Thermal Nuclear and Electrical Physics/Worksheets/59 - Circuits in Homes.pdf",
     "title": "Circuits in Homes",
@@ -361889,6 +362029,53 @@
     "source": "github",
     "thumbnail": "catalogue/previews/a1d43c77e5a5e297b107.png",
     "previewUrl": "uploads/physics/Unit%201%20-%20Thermal%20Nuclear%20and%20Electrical%20Physics/Worksheets/48%20-%20Components%20in%20Simple%20Electric%20Circuits.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Heating Processes/03 - 1.3 Conduction, Convection and Radiation - Worksheet.pdf",
+    "title": "Conduction, Convection and Radiation",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Heating and Energy Transfers",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Heating and Energy Transfers",
+      "Heating Processes",
+      "Conduction, Convection and Radiation",
+      "Year 11 ATAR Physics",
+      "Section 1.3"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "03 - 1.3 Conduction, Convection and Radiation - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Conduction, Convection and Radiation - Worksheet.pdf",
+      "url": "uploads/physics/Heating%20Processes/03%20-%201.3%20Conduction%2C%20Convection%20and%20Radiation%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Conduction, Convection and Radiation - Answers.pdf",
+      "url": "uploads/physics/Heating%20Processes/03%20-%201.3%20Conduction%2C%20Convection%20and%20Radiation%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/5fe0ad427f268d4c0146.png",
+    "previewUrl": "uploads/physics/Heating%20Processes/03%20-%201.3%20Conduction%2C%20Convection%20and%20Radiation%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-26T10:54:27Z",
@@ -362413,6 +362600,53 @@
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/13%20-%20Displacement-Time%20Graphs.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/06 - 2.6 Effects of Alpha, Beta and Gamma Radiation - Worksheet.pdf",
+    "title": "Effects of Alpha, Beta and Gamma Radiation",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Effects of Alpha, Beta and Gamma Radiation",
+      "Year 11 ATAR Physics",
+      "Section 2.6"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "06 - 2.6 Effects of Alpha, Beta and Gamma Radiation - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Effects of Alpha, Beta and Gamma Radiation - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/06%20-%202.6%20Effects%20of%20Alpha%2C%20Beta%20and%20Gamma%20Radiation%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Effects of Alpha, Beta and Gamma Radiation - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/06%20-%202.6%20Effects%20of%20Alpha%2C%20Beta%20and%20Gamma%20Radiation%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/1f623a4ba3c507baae15.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/06%20-%202.6%20Effects%20of%20Alpha%2C%20Beta%20and%20Gamma%20Radiation%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-26T10:54:27Z",
     "id": "github:uploads/physics/Unit 1 - Thermal Nuclear and Electrical Physics/Worksheets/24 - Effects of Radiation.pdf",
     "title": "Effects of Radiation",
@@ -362469,6 +362703,100 @@
     "source": "github",
     "thumbnail": "catalogue/previews/dae36798a09d40299046.png",
     "previewUrl": "uploads/physics/Unit%201%20-%20Thermal%20Nuclear%20and%20Electrical%20Physics/Worksheets/24%20-%20Effects%20of%20Radiation.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Linear Motion And Force/07 - 1.7 Elastic and Inelastic Collisions - Worksheet.pdf",
+    "title": "Elastic and Inelastic Collisions",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Motion, Forces and Energy",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Motion, Forces and Energy",
+      "Linear Motion And Force",
+      "Elastic and Inelastic Collisions",
+      "Year 11 ATAR Physics",
+      "Section 1.7"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "07 - 1.7 Elastic and Inelastic Collisions - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Elastic and Inelastic Collisions - Worksheet.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/07%20-%201.7%20Elastic%20and%20Inelastic%20Collisions%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Elastic and Inelastic Collisions - Answers.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/07%20-%201.7%20Elastic%20and%20Inelastic%20Collisions%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/68dce5665a8d9ebd36eb.png",
+    "previewUrl": "uploads/physics/Linear%20Motion%20And%20Force/07%20-%201.7%20Elastic%20and%20Inelastic%20Collisions%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Electric Circuits/01 - 3.1 Electric Current and Charge - Worksheet.pdf",
+    "title": "Electric Current and Charge",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Electrical Circuits",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Electrical Circuits",
+      "Electric Circuits",
+      "Electric Current and Charge",
+      "Year 11 ATAR Physics",
+      "Section 3.1"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "01 - 3.1 Electric Current and Charge - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Electric Current and Charge - Worksheet.pdf",
+      "url": "uploads/physics/Electric%20Circuits/01%20-%203.1%20Electric%20Current%20and%20Charge%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Electric Current and Charge - Answers.pdf",
+      "url": "uploads/physics/Electric%20Circuits/01%20-%203.1%20Electric%20Current%20and%20Charge%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/4432cb1604826cdbc6d2.png",
+    "previewUrl": "uploads/physics/Electric%20Circuits/01%20-%203.1%20Electric%20Current%20and%20Charge%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-26T10:54:27Z",
@@ -362750,6 +363078,53 @@
     "source": "github",
     "thumbnail": "catalogue/previews/318fc5514d440f5ce154.png",
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/11%20-%20Electrical%20Power%20and%20Energy.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Electric Circuits/04 - 3.4 Electrical Power and Energy Transformations - Worksheet.pdf",
+    "title": "Electrical Power and Energy Transformations",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Electrical Circuits",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Electrical Circuits",
+      "Electric Circuits",
+      "Electrical Power and Energy Transformations",
+      "Year 11 ATAR Physics",
+      "Section 3.4"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "04 - 3.4 Electrical Power and Energy Transformations - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Electrical Power and Energy Transformations - Worksheet.pdf",
+      "url": "uploads/physics/Electric%20Circuits/04%20-%203.4%20Electrical%20Power%20and%20Energy%20Transformations%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Electrical Power and Energy Transformations - Answers.pdf",
+      "url": "uploads/physics/Electric%20Circuits/04%20-%203.4%20Electrical%20Power%20and%20Energy%20Transformations%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/b32aba34a016ae55aabd.png",
+    "previewUrl": "uploads/physics/Electric%20Circuits/04%20-%203.4%20Electrical%20Power%20and%20Energy%20Transformations%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -363094,6 +363469,53 @@
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/16%20-%20Equations%20of%20Motion.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/10 - 2.10 Fission Chain Reactions - Worksheet.pdf",
+    "title": "Fission Chain Reactions",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Fission Chain Reactions",
+      "Year 11 ATAR Physics",
+      "Section 2.10"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "10 - 2.10 Fission Chain Reactions - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Fission Chain Reactions - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/10%20-%202.10%20Fission%20Chain%20Reactions%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Fission Chain Reactions - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/10%20-%202.10%20Fission%20Chain%20Reactions%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/66a9044e838befd2c70e.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/10%20-%202.10%20Fission%20Chain%20Reactions%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-26T10:54:27Z",
     "id": "github:uploads/physics/Physics Calculations/Worksheets/20 - Force and Motion.pdf",
     "title": "Force and Motion",
@@ -363147,6 +363569,53 @@
     "source": "github",
     "thumbnail": "catalogue/previews/b19418ef4127f99f3b5d.png",
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/20%20-%20Force%20and%20Motion.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Linear Motion And Force/02 - 1.2 Graphs, Vectors and Equations of Motion - Worksheet.pdf",
+    "title": "Graphs, Vectors and Equations of Motion",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Motion, Forces and Energy",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Motion, Forces and Energy",
+      "Linear Motion And Force",
+      "Graphs, Vectors and Equations of Motion",
+      "Year 11 ATAR Physics",
+      "Section 1.2"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "02 - 1.2 Graphs, Vectors and Equations of Motion - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Graphs, Vectors and Equations of Motion - Worksheet.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/02%20-%201.2%20Graphs%2C%20Vectors%20and%20Equations%20of%20Motion%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Graphs, Vectors and Equations of Motion - Answers.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/02%20-%201.2%20Graphs%2C%20Vectors%20and%20Equations%20of%20Motion%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/8a303748fc8ef8b3e0c1.png",
+    "previewUrl": "uploads/physics/Linear%20Motion%20And%20Force/02%20-%201.2%20Graphs%2C%20Vectors%20and%20Equations%20of%20Motion%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -363205,6 +363674,53 @@
     "source": "github",
     "thumbnail": "catalogue/previews/dd1e9bd065165b38024b.png",
     "previewUrl": "uploads/science/New%20folder/Worksheets/Pearson%20Science%20Activity%20Book%209/3.9%20-%20Half-Life%20Decay%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Heating Processes/02 - 1.2 Heat Capacity, Changes of State and Latent Heat - Worksheet.pdf",
+    "title": "Heat Capacity, Changes of State and Latent Heat",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Heating and Energy Transfers",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Heating and Energy Transfers",
+      "Heating Processes",
+      "Heat Capacity, Changes of State and Latent Heat",
+      "Year 11 ATAR Physics",
+      "Section 1.2"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "02 - 1.2 Heat Capacity, Changes of State and Latent Heat - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Heat Capacity, Changes of State and Latent Heat - Worksheet.pdf",
+      "url": "uploads/physics/Heating%20Processes/02%20-%201.2%20Heat%20Capacity%2C%20Changes%20of%20State%20and%20Latent%20Heat%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Heat Capacity, Changes of State and Latent Heat - Answers.pdf",
+      "url": "uploads/physics/Heating%20Processes/02%20-%201.2%20Heat%20Capacity%2C%20Changes%20of%20State%20and%20Latent%20Heat%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/2fcf87fbb5c6b2d355fa.png",
+    "previewUrl": "uploads/physics/Heating%20Processes/02%20-%201.2%20Heat%20Capacity%2C%20Changes%20of%20State%20and%20Latent%20Heat%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-26T10:54:27Z",
@@ -363714,6 +364230,53 @@
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/25%20-%20Kinetic%20Energy.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Heating Processes/01 - 1.1 Kinetic Particle Model and Temperature - Worksheet.pdf",
+    "title": "Kinetic Particle Model and Temperature",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Heating and Energy Transfers",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Heating and Energy Transfers",
+      "Heating Processes",
+      "Kinetic Particle Model and Temperature",
+      "Year 11 ATAR Physics",
+      "Section 1.1"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "01 - 1.1 Kinetic Particle Model and Temperature - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Kinetic Particle Model and Temperature - Worksheet.pdf",
+      "url": "uploads/physics/Heating%20Processes/01%20-%201.1%20Kinetic%20Particle%20Model%20and%20Temperature%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Kinetic Particle Model and Temperature - Answers.pdf",
+      "url": "uploads/physics/Heating%20Processes/01%20-%201.1%20Kinetic%20Particle%20Model%20and%20Temperature%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/b9f4ab47c631de1a7643.png",
+    "previewUrl": "uploads/physics/Heating%20Processes/01%20-%201.1%20Kinetic%20Particle%20Model%20and%20Temperature%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-26T10:54:27Z",
     "id": "github:uploads/physics/Unit 1 - Thermal Nuclear and Electrical Physics/Worksheets/02 - Kinetic Theory and Properties of Matter.pdf",
     "title": "Kinetic Theory and Properties of Matter",
@@ -363770,6 +364333,52 @@
     "source": "github",
     "thumbnail": "catalogue/previews/fee0cba1688cc8c4f81b.png",
     "previewUrl": "uploads/physics/Unit%201%20-%20Thermal%20Nuclear%20and%20Electrical%20Physics/Worksheets/02%20-%20Kinetic%20Theory%20and%20Properties%20of%20Matter.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Waves/01 - 2.1 Longitudinal and Transverse Waves - Worksheet.pdf",
+    "title": "Longitudinal and Transverse Waves",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Waves",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Waves",
+      "Longitudinal and Transverse Waves",
+      "Year 11 ATAR Physics",
+      "Section 2.1"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "01 - 2.1 Longitudinal and Transverse Waves - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Longitudinal and Transverse Waves - Worksheet.pdf",
+      "url": "uploads/physics/Waves/01%20-%202.1%20Longitudinal%20and%20Transverse%20Waves%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Longitudinal and Transverse Waves - Answers.pdf",
+      "url": "uploads/physics/Waves/01%20-%202.1%20Longitudinal%20and%20Transverse%20Waves%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/2cb94e7edf1345ebe3a6.png",
+    "previewUrl": "uploads/physics/Waves/01%20-%202.1%20Longitudinal%20and%20Transverse%20Waves%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-26T10:54:27Z",
@@ -363887,6 +364496,99 @@
     "previewUrl": "uploads/physics/Unit%201%20-%20Thermal%20Nuclear%20and%20Electrical%20Physics/Worksheets/26%20-%20Mass%20Defect%20and%20Nuclear%20Energy.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/07 - 2.7 Mass-Energy Relationship - Worksheet.pdf",
+    "title": "Mass-Energy Relationship",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Mass-Energy Relationship",
+      "Year 11 ATAR Physics",
+      "Section 2.7"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "07 - 2.7 Mass-Energy Relationship - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Mass-Energy Relationship - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/07%20-%202.7%20Mass-Energy%20Relationship%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Mass-Energy Relationship - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/07%20-%202.7%20Mass-Energy%20Relationship%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/bf84cef2b0bd81e54a32.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/07%20-%202.7%20Mass-Energy%20Relationship%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Waves/06 - 2.6 Mechanical Waves and Resonance - Worksheet.pdf",
+    "title": "Mechanical Waves and Resonance",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Waves",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Waves",
+      "Mechanical Waves and Resonance",
+      "Year 11 ATAR Physics",
+      "Section 2.6"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "06 - 2.6 Mechanical Waves and Resonance - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Mechanical Waves and Resonance - Worksheet.pdf",
+      "url": "uploads/physics/Waves/06%20-%202.6%20Mechanical%20Waves%20and%20Resonance%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Mechanical Waves and Resonance - Answers.pdf",
+      "url": "uploads/physics/Waves/06%20-%202.6%20Mechanical%20Waves%20and%20Resonance%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/9f2f11b2a97e12171899.png",
+    "previewUrl": "uploads/physics/Waves/06%20-%202.6%20Mechanical%20Waves%20and%20Resonance%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-26T10:54:27Z",
     "id": "github:uploads/physics/Unit 4 - Revolutions in Modern Physics/Worksheets/14 - Medical Uses of Radioisotopes.pdf",
     "title": "Medical Uses of Radioisotopes",
@@ -363996,6 +364698,53 @@
     "source": "github",
     "thumbnail": "catalogue/previews/0bfc59d0d270efd62788.png",
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/21%20-%20Momentum.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Linear Motion And Force/05 - 1.5 Momentum and Impulse - Worksheet.pdf",
+    "title": "Momentum and Impulse",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Motion, Forces and Energy",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Motion, Forces and Energy",
+      "Linear Motion And Force",
+      "Momentum and Impulse",
+      "Year 11 ATAR Physics",
+      "Section 1.5"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "05 - 1.5 Momentum and Impulse - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Momentum and Impulse - Worksheet.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/05%20-%201.5%20Momentum%20and%20Impulse%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Momentum and Impulse - Answers.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/05%20-%201.5%20Momentum%20and%20Impulse%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/9707359d73135f7465ac.png",
+    "previewUrl": "uploads/physics/Linear%20Motion%20And%20Force/05%20-%201.5%20Momentum%20and%20Impulse%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -364116,6 +364865,100 @@
     "source": "github",
     "thumbnail": "catalogue/previews/65991438b3d1c34c728c.png",
     "previewUrl": "uploads/physics/Unit%201%20-%20Thermal%20Nuclear%20and%20Electrical%20Physics/Worksheets/28%20-%20Neutron%20Induced%20Fission.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/09 - 2.9 Neutron-induced Nuclear Fission - Worksheet.pdf",
+    "title": "Neutron-induced Nuclear Fission",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Neutron-induced Nuclear Fission",
+      "Year 11 ATAR Physics",
+      "Section 2.9"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "09 - 2.9 Neutron-induced Nuclear Fission - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Neutron-induced Nuclear Fission - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/09%20-%202.9%20Neutron-induced%20Nuclear%20Fission%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Neutron-induced Nuclear Fission - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/09%20-%202.9%20Neutron-induced%20Nuclear%20Fission%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/d1adc4b0277cd26cded6.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/09%20-%202.9%20Neutron-induced%20Nuclear%20Fission%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Linear Motion And Force/04 - 1.4 Newton's Three Laws of Motion - Worksheet.pdf",
+    "title": "Newton's Three Laws of Motion",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Motion, Forces and Energy",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Motion, Forces and Energy",
+      "Linear Motion And Force",
+      "Newton's Three Laws of Motion",
+      "Year 11 ATAR Physics",
+      "Section 1.4"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "04 - 1.4 Newton's Three Laws of Motion - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Newton's Three Laws of Motion - Worksheet.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/04%20-%201.4%20Newton%27s%20Three%20Laws%20of%20Motion%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Newton's Three Laws of Motion - Answers.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/04%20-%201.4%20Newton%27s%20Three%20Laws%20of%20Motion%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/f77751307be01a8faf67.png",
+    "previewUrl": "uploads/physics/Linear%20Motion%20And%20Force/04%20-%201.4%20Newton%27s%20Three%20Laws%20of%20Motion%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -364477,6 +365320,53 @@
     "previewUrl": "uploads/physics/Unit%201%20-%20Thermal%20Nuclear%20and%20Electrical%20Physics/Worksheets/30%20-%20Nuclear%20Fission%20Reactions.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/11 - 2.11 Nuclear Fusion - Worksheet.pdf",
+    "title": "Nuclear Fusion",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Nuclear Fusion",
+      "Year 11 ATAR Physics",
+      "Section 2.11"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "11 - 2.11 Nuclear Fusion - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Nuclear Fusion - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/11%20-%202.11%20Nuclear%20Fusion%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Nuclear Fusion - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/11%20-%202.11%20Nuclear%20Fusion%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/4dc4f44f0f9d75723ca4.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/11%20-%202.11%20Nuclear%20Fusion%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-26T10:54:27Z",
     "id": "github:uploads/physics/Unit 1 - Thermal Nuclear and Electrical Physics/Worksheets/31 - Nuclear Fusion.pdf",
     "title": "Nuclear Fusion",
@@ -364533,6 +365423,53 @@
     "source": "github",
     "thumbnail": "catalogue/previews/5cfc447c7501cc7888fe.png",
     "previewUrl": "uploads/physics/Unit%201%20-%20Thermal%20Nuclear%20and%20Electrical%20Physics/Worksheets/31%20-%20Nuclear%20Fusion.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/01 - 2.1 Nuclear Model of the Atom - Worksheet.pdf",
+    "title": "Nuclear Model of the Atom",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Nuclear Model of the Atom",
+      "Year 11 ATAR Physics",
+      "Section 2.1"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "01 - 2.1 Nuclear Model of the Atom - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Nuclear Model of the Atom - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/01%20-%202.1%20Nuclear%20Model%20of%20the%20Atom%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Nuclear Model of the Atom - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/01%20-%202.1%20Nuclear%20Model%20of%20the%20Atom%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/82b287e64cf44cd539e1.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/01%20-%202.1%20Nuclear%20Model%20of%20the%20Atom%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-26T10:54:27Z",
@@ -364706,6 +365643,53 @@
     "previewUrl": "uploads/physics/Unit%201%20-%20Thermal%20Nuclear%20and%20Electrical%20Physics/Worksheets/35%20-%20Nuclear%20Reactors.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/02 - 2.2 Nuclear Stability - Worksheet.pdf",
+    "title": "Nuclear Stability",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Nuclear Stability",
+      "Year 11 ATAR Physics",
+      "Section 2.2"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "02 - 2.2 Nuclear Stability - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Nuclear Stability - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/02%20-%202.2%20Nuclear%20Stability%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Nuclear Stability - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/02%20-%202.2%20Nuclear%20Stability%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/0f0a701cac6e76cf582d.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/02%20-%202.2%20Nuclear%20Stability%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-26T10:54:27Z",
     "id": "github:uploads/physics/Unit 1 - Thermal Nuclear and Electrical Physics/Worksheets/36 - Nuclear Waste.pdf",
     "title": "Nuclear Waste",
@@ -364762,6 +365746,100 @@
     "source": "github",
     "thumbnail": "catalogue/previews/1a4dc51ee6b9b6a782fb.png",
     "previewUrl": "uploads/physics/Unit%201%20-%20Thermal%20Nuclear%20and%20Electrical%20Physics/Worksheets/36%20-%20Nuclear%20Waste.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/03 - 2.3 Nuclides and Decay - Worksheet.pdf",
+    "title": "Nuclides and Decay",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Nuclides and Decay",
+      "Year 11 ATAR Physics",
+      "Section 2.3"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "03 - 2.3 Nuclides and Decay - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Nuclides and Decay - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/03%20-%202.3%20Nuclides%20and%20Decay%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Nuclides and Decay - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/03%20-%202.3%20Nuclides%20and%20Decay%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/ed5de391d4c1197f7dc0.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/03%20-%202.3%20Nuclides%20and%20Decay%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/04 - 2.4 Nuclides and Half-life - Worksheet.pdf",
+    "title": "Nuclides and Half-life",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Nuclides and Half-life",
+      "Year 11 ATAR Physics",
+      "Section 2.4"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "04 - 2.4 Nuclides and Half-life - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Nuclides and Half-life - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/04%20-%202.4%20Nuclides%20and%20Half-life%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Nuclides and Half-life - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/04%20-%202.4%20Nuclides%20and%20Half-life%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/fdd980fe5e83e6a2b383.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/04%20-%202.4%20Nuclides%20and%20Half-life%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-26T10:54:27Z",
@@ -365725,6 +366803,53 @@
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/19%20-%20Relative%20Velocity.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Electric Circuits/03 - 3.3 Resistance and Ohmic and Non-ohmic Components - Worksheet.pdf",
+    "title": "Resistance and Ohmic and Non-ohmic Components",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Electrical Circuits",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Electrical Circuits",
+      "Electric Circuits",
+      "Resistance and Ohmic and Non-ohmic Components",
+      "Year 11 ATAR Physics",
+      "Section 3.3"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "03 - 3.3 Resistance and Ohmic and Non-ohmic Components - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Resistance and Ohmic and Non-ohmic Components - Worksheet.pdf",
+      "url": "uploads/physics/Electric%20Circuits/03%20-%203.3%20Resistance%20and%20Ohmic%20and%20Non-ohmic%20Components%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Resistance and Ohmic and Non-ohmic Components - Answers.pdf",
+      "url": "uploads/physics/Electric%20Circuits/03%20-%203.3%20Resistance%20and%20Ohmic%20and%20Non-ohmic%20Components%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/3013623d5bb792024fe4.png",
+    "previewUrl": "uploads/physics/Electric%20Circuits/03%20-%203.3%20Resistance%20and%20Ohmic%20and%20Non-ohmic%20Components%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-26T10:54:27Z",
     "id": "github:uploads/physics/Physics Calculations/Worksheets/10 - Resistors in Parallel.pdf",
     "title": "Resistors in Parallel",
@@ -366008,6 +367133,100 @@
     "previewUrl": "uploads/physics/Unit%201%20-%20Thermal%20Nuclear%20and%20Electrical%20Physics/Worksheets/27%20-%20Spontaneous%20and%20Artificial%20Transformations.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/08 - 2.8 Spontaneous and Artificial Transmutations - Worksheet.pdf",
+    "title": "Spontaneous and Artificial Transmutations",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Spontaneous and Artificial Transmutations",
+      "Year 11 ATAR Physics",
+      "Section 2.8"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "08 - 2.8 Spontaneous and Artificial Transmutations - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Spontaneous and Artificial Transmutations - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/08%20-%202.8%20Spontaneous%20and%20Artificial%20Transmutations%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Spontaneous and Artificial Transmutations - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/08%20-%202.8%20Spontaneous%20and%20Artificial%20Transmutations%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/2812264a11578ea2b69b.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/08%20-%202.8%20Spontaneous%20and%20Artificial%20Transmutations%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/13 - 2.13 Star Formation and Evolution - Worksheet.pdf",
+    "title": "Star Formation and Evolution",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Star Formation and Evolution",
+      "Year 11 ATAR Physics",
+      "Section 2.13"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "13 - 2.13 Star Formation and Evolution - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Star Formation and Evolution - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/13%20-%202.13%20Star%20Formation%20and%20Evolution%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Star Formation and Evolution - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/13%20-%202.13%20Star%20Formation%20and%20Evolution%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/e1d2688a1dec625cf3f4.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/13%20-%202.13%20Star%20Formation%20and%20Evolution%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-26T10:54:27Z",
     "id": "github:uploads/physics/Physics Calculations/Worksheets/29 - Stationary Waves.pdf",
     "title": "Stationary Waves",
@@ -366169,6 +367388,52 @@
     "source": "github",
     "thumbnail": "catalogue/previews/930e8d8b6280af1c0c27.png",
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/18%20-%20Subtraction%20of%20Vectors.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Waves/05 - 2.5 Superposition and Standing Waves - Worksheet.pdf",
+    "title": "Superposition and Standing Waves",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Waves",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Waves",
+      "Superposition and Standing Waves",
+      "Year 11 ATAR Physics",
+      "Section 2.5"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "05 - 2.5 Superposition and Standing Waves - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Superposition and Standing Waves - Worksheet.pdf",
+      "url": "uploads/physics/Waves/05%20-%202.5%20Superposition%20and%20Standing%20Waves%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Superposition and Standing Waves - Answers.pdf",
+      "url": "uploads/physics/Waves/05%20-%202.5%20Superposition%20and%20Standing%20Waves%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/585fc692d26bb94ca7a1.png",
+    "previewUrl": "uploads/physics/Waves/05%20-%202.5%20Superposition%20and%20Standing%20Waves%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-26T10:54:27Z",
@@ -367211,6 +368476,100 @@
     "previewUrl": "uploads/science/Data%20Interpretation/Physics/Interpreting%20Data%20in%20Senior%20Physics/The%20work%20of%20James%20Prescott%20Joule%20-%20Data%20Interpretation.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Heating Processes/05 - 1.5 Thermal Energy and Mechanical Work - Worksheet.pdf",
+    "title": "Thermal Energy and Mechanical Work",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Heating and Energy Transfers",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Heating and Energy Transfers",
+      "Heating Processes",
+      "Thermal Energy and Mechanical Work",
+      "Year 11 ATAR Physics",
+      "Section 1.5"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "05 - 1.5 Thermal Energy and Mechanical Work - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Thermal Energy and Mechanical Work - Worksheet.pdf",
+      "url": "uploads/physics/Heating%20Processes/05%20-%201.5%20Thermal%20Energy%20and%20Mechanical%20Work%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Thermal Energy and Mechanical Work - Answers.pdf",
+      "url": "uploads/physics/Heating%20Processes/05%20-%201.5%20Thermal%20Energy%20and%20Mechanical%20Work%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/1b29ef3eef2d56987f41.png",
+    "previewUrl": "uploads/physics/Heating%20Processes/05%20-%201.5%20Thermal%20Energy%20and%20Mechanical%20Work%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Heating Processes/04 - 1.4 Thermal Equilibrium - Worksheet.pdf",
+    "title": "Thermal Equilibrium",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Heating and Energy Transfers",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Heating and Energy Transfers",
+      "Heating Processes",
+      "Thermal Equilibrium",
+      "Year 11 ATAR Physics",
+      "Section 1.4"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "04 - 1.4 Thermal Equilibrium - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Thermal Equilibrium - Worksheet.pdf",
+      "url": "uploads/physics/Heating%20Processes/04%20-%201.4%20Thermal%20Equilibrium%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Thermal Equilibrium - Answers.pdf",
+      "url": "uploads/physics/Heating%20Processes/04%20-%201.4%20Thermal%20Equilibrium%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/fe78a224e41487cc5a8f.png",
+    "previewUrl": "uploads/physics/Heating%20Processes/04%20-%201.4%20Thermal%20Equilibrium%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-26T10:54:27Z",
     "id": "github:uploads/physics/Physics Calculations/Worksheets/02 - Thermal Physics.pdf",
     "title": "Thermal Physics",
@@ -367262,6 +368621,53 @@
     "source": "github",
     "thumbnail": "catalogue/previews/bc2b5c7c3c4adf103ae4.png",
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/02%20-%20Thermal%20Physics.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Electric Circuits/06 - 3.6 Transferring and Transforming Electrical Energy - Worksheet.pdf",
+    "title": "Transferring and Transforming Electrical Energy",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Electrical Circuits",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Electrical Circuits",
+      "Electric Circuits",
+      "Transferring and Transforming Electrical Energy",
+      "Year 11 ATAR Physics",
+      "Section 3.6"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "06 - 3.6 Transferring and Transforming Electrical Energy - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Transferring and Transforming Electrical Energy - Worksheet.pdf",
+      "url": "uploads/physics/Electric%20Circuits/06%20-%203.6%20Transferring%20and%20Transforming%20Electrical%20Energy%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Transferring and Transforming Electrical Energy - Answers.pdf",
+      "url": "uploads/physics/Electric%20Circuits/06%20-%203.6%20Transferring%20and%20Transforming%20Electrical%20Energy%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/9192290976a93446c3d4.png",
+    "previewUrl": "uploads/physics/Electric%20Circuits/06%20-%203.6%20Transferring%20and%20Transforming%20Electrical%20Energy%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-26T10:54:27Z",
@@ -367544,6 +368950,53 @@
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/12%20-%20Uniform%20Velocity.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Linear Motion And Force/01 - 1.1 Uniformly Accelerated Motion and Quantities - Worksheet.pdf",
+    "title": "Uniformly Accelerated Motion and Quantities",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Motion, Forces and Energy",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Motion, Forces and Energy",
+      "Linear Motion And Force",
+      "Uniformly Accelerated Motion and Quantities",
+      "Year 11 ATAR Physics",
+      "Section 1.1"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "01 - 1.1 Uniformly Accelerated Motion and Quantities - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Uniformly Accelerated Motion and Quantities - Worksheet.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/01%20-%201.1%20Uniformly%20Accelerated%20Motion%20and%20Quantities%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Uniformly Accelerated Motion and Quantities - Answers.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/01%20-%201.1%20Uniformly%20Accelerated%20Motion%20and%20Quantities%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/6c91938a4d062f73424f.png",
+    "previewUrl": "uploads/physics/Linear%20Motion%20And%20Force/01%20-%201.1%20Uniformly%20Accelerated%20Motion%20and%20Quantities%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-26T10:54:27Z",
     "id": "github:uploads/physics/Unit 1 - Thermal Nuclear and Electrical Physics/Worksheets/49 - Using Ammeters and Voltmeters.pdf",
     "title": "Using Ammeters and Voltmeters",
@@ -367651,6 +369104,53 @@
     "source": "github",
     "thumbnail": "catalogue/previews/7b4f6893b4d856f9efe0.png",
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/14%20-%20Velocity-Time%20Graphs.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Linear Motion And Force/03 - 1.3 Vertical Motion - Worksheet.pdf",
+    "title": "Vertical Motion",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Motion, Forces and Energy",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Motion, Forces and Energy",
+      "Linear Motion And Force",
+      "Vertical Motion",
+      "Year 11 ATAR Physics",
+      "Section 1.3"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "03 - 1.3 Vertical Motion - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Vertical Motion - Worksheet.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/03%20-%201.3%20Vertical%20Motion%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Vertical Motion - Answers.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/03%20-%201.3%20Vertical%20Motion%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/a7bd30e192628d09eda2.png",
+    "previewUrl": "uploads/physics/Linear%20Motion%20And%20Force/03%20-%201.3%20Vertical%20Motion%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -367773,6 +369273,52 @@
     "source": "github",
     "thumbnail": "catalogue/previews/3cc4c4fde5f519aeb85a.png",
     "previewUrl": "uploads/science/Data%20Interpretation/Physics/Interpreting%20Data%20in%20Senior%20Physics/Water%20temperature%20change%20-%20Data%20Interpretation.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Waves/02 - 2.2 Wave Diagrams and Wave Quantities - Worksheet.pdf",
+    "title": "Wave Diagrams and Wave Quantities",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Waves",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Waves",
+      "Wave Diagrams and Wave Quantities",
+      "Year 11 ATAR Physics",
+      "Section 2.2"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "02 - 2.2 Wave Diagrams and Wave Quantities - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Wave Diagrams and Wave Quantities - Worksheet.pdf",
+      "url": "uploads/physics/Waves/02%20-%202.2%20Wave%20Diagrams%20and%20Wave%20Quantities%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Wave Diagrams and Wave Quantities - Answers.pdf",
+      "url": "uploads/physics/Waves/02%20-%202.2%20Wave%20Diagrams%20and%20Wave%20Quantities%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/d6119233670363f1cb55.png",
+    "previewUrl": "uploads/physics/Waves/02%20-%202.2%20Wave%20Diagrams%20and%20Wave%20Quantities%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -368128,6 +369674,53 @@
     "source": "github",
     "thumbnail": "catalogue/previews/d7b29ef72c18b42c774d.png",
     "previewUrl": "uploads/physics/Physics%20Calculations/Worksheets/07%20-%20Work%2C%20Charge%20and%20Electric%20Potential.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Linear Motion And Force/06 - 1.6 Work, Energy and Energy Conservation - Worksheet.pdf",
+    "title": "Work, Energy and Energy Conservation",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Motion, Forces and Energy",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Motion, Forces and Energy",
+      "Linear Motion And Force",
+      "Work, Energy and Energy Conservation",
+      "Year 11 ATAR Physics",
+      "Section 1.6"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 practice. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "06 - 1.6 Work, Energy and Energy Conservation - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Work, Energy and Energy Conservation - Worksheet.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/06%20-%201.6%20Work%2C%20Energy%20and%20Energy%20Conservation%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Work, Energy and Energy Conservation - Answers.pdf",
+      "url": "uploads/physics/Linear%20Motion%20And%20Force/06%20-%201.6%20Work%2C%20Energy%20and%20Energy%20Conservation%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/637f4bd83a6f8d5bc683.png",
+    "previewUrl": "uploads/physics/Linear%20Motion%20And%20Force/06%20-%201.6%20Work%2C%20Energy%20and%20Energy%20Conservation%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-26T10:54:27Z",
@@ -462355,6 +463948,334 @@
     "previewUrl": "uploads/mathematics/Senior%20Maths%202%20-%20Sequences%20Quadratics%20and%20Locus/Recurring%20Decimals%20and%20Limiting%20Sums%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Electric Circuits/07 - 3.7 Development of Electrical Technologies - Worksheet.pdf",
+    "title": "Development of Electrical Technologies",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Electrical Circuits",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Electrical Circuits",
+      "Electric Circuits",
+      "Development of Electrical Technologies",
+      "Year 11 ATAR Physics",
+      "Section 3.7"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 enrichment. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "07 - 3.7 Development of Electrical Technologies - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Development of Electrical Technologies - Worksheet.pdf",
+      "url": "uploads/physics/Electric%20Circuits/07%20-%203.7%20Development%20of%20Electrical%20Technologies%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Development of Electrical Technologies - Answers.pdf",
+      "url": "uploads/physics/Electric%20Circuits/07%20-%203.7%20Development%20of%20Electrical%20Technologies%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/9974e5cc4d886920bd7f.png",
+    "previewUrl": "uploads/physics/Electric%20Circuits/07%20-%203.7%20Development%20of%20Electrical%20Technologies%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Heating Processes/06 - 1.6 Development of Thermodynamics and Heat Engines - Worksheet.pdf",
+    "title": "Development of Thermodynamics and Heat Engines",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Heating and Energy Transfers",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Heating and Energy Transfers",
+      "Heating Processes",
+      "Development of Thermodynamics and Heat Engines",
+      "Year 11 ATAR Physics",
+      "Section 1.6"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 enrichment. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "06 - 1.6 Development of Thermodynamics and Heat Engines - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Development of Thermodynamics and Heat Engines - Worksheet.pdf",
+      "url": "uploads/physics/Heating%20Processes/06%20-%201.6%20Development%20of%20Thermodynamics%20and%20Heat%20Engines%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Development of Thermodynamics and Heat Engines - Answers.pdf",
+      "url": "uploads/physics/Heating%20Processes/06%20-%201.6%20Development%20of%20Thermodynamics%20and%20Heat%20Engines%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/5512da01ef5f3cbc1c89.png",
+    "previewUrl": "uploads/physics/Heating%20Processes/06%20-%201.6%20Development%20of%20Thermodynamics%20and%20Heat%20Engines%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Heating Processes/07 - 1.7 Earth's Energy Balance and Sustainability - Worksheet.pdf",
+    "title": "Earth's Energy Balance and Sustainability",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 1",
+    "strand": "Physical Sciences",
+    "topic": "Heating and Energy Transfers",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Heating and Energy Transfers",
+      "Heating Processes",
+      "Earth's Energy Balance and Sustainability",
+      "Year 11 ATAR Physics",
+      "Section 1.7"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 1 enrichment. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "07 - 1.7 Earth's Energy Balance and Sustainability - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Earth's Energy Balance and Sustainability - Worksheet.pdf",
+      "url": "uploads/physics/Heating%20Processes/07%20-%201.7%20Earth%27s%20Energy%20Balance%20and%20Sustainability%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Earth's Energy Balance and Sustainability - Answers.pdf",
+      "url": "uploads/physics/Heating%20Processes/07%20-%201.7%20Earth%27s%20Energy%20Balance%20and%20Sustainability%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/4e135ff268c882abd70c.png",
+    "previewUrl": "uploads/physics/Heating%20Processes/07%20-%201.7%20Earth%27s%20Energy%20Balance%20and%20Sustainability%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Electric Circuits/08 - 3.8 Edison, Westinghouse and Batteries - Worksheet.pdf",
+    "title": "Edison, Westinghouse and Batteries",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Electrical Circuits",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Electrical Circuits",
+      "Electric Circuits",
+      "Edison, Westinghouse and Batteries",
+      "Year 11 ATAR Physics",
+      "Section 3.8"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 enrichment. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "08 - 3.8 Edison, Westinghouse and Batteries - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Edison, Westinghouse and Batteries - Worksheet.pdf",
+      "url": "uploads/physics/Electric%20Circuits/08%20-%203.8%20Edison%2C%20Westinghouse%20and%20Batteries%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Edison, Westinghouse and Batteries - Answers.pdf",
+      "url": "uploads/physics/Electric%20Circuits/08%20-%203.8%20Edison%2C%20Westinghouse%20and%20Batteries%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/b8cf8e1e988c7a6ccaa2.png",
+    "previewUrl": "uploads/physics/Electric%20Circuits/08%20-%203.8%20Edison%2C%20Westinghouse%20and%20Batteries%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Waves/07 - 2.7 Particle, Electromagnetic and Quantum Theories of Light - Worksheet.pdf",
+    "title": "Particle, Electromagnetic and Quantum Theories of Light",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Waves",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Waves",
+      "Particle, Electromagnetic and Quantum Theories of Light",
+      "Year 11 ATAR Physics",
+      "Section 2.7"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 enrichment. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "07 - 2.7 Particle, Electromagnetic and Quantum Theories of Light - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Particle, Electromagnetic and Quantum Theories of Light - Worksheet.pdf",
+      "url": "uploads/physics/Waves/07%20-%202.7%20Particle%2C%20Electromagnetic%20and%20Quantum%20Theories%20of%20Light%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Particle, Electromagnetic and Quantum Theories of Light - Answers.pdf",
+      "url": "uploads/physics/Waves/07%20-%202.7%20Particle%2C%20Electromagnetic%20and%20Quantum%20Theories%20of%20Light%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/9977dfad4c730b4a697c.png",
+    "previewUrl": "uploads/physics/Waves/07%20-%202.7%20Particle%2C%20Electromagnetic%20and%20Quantum%20Theories%20of%20Light%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/05 - 2.5 Radioisotopes and Radiometric Dating - Worksheet.pdf",
+    "title": "Radioisotopes and Radiometric Dating",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Radioisotopes and Radiometric Dating",
+      "Year 11 ATAR Physics",
+      "Section 2.5"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 enrichment. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "05 - 2.5 Radioisotopes and Radiometric Dating - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Radioisotopes and Radiometric Dating - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/05%20-%202.5%20Radioisotopes%20and%20Radiometric%20Dating%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Radioisotopes and Radiometric Dating - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/05%20-%202.5%20Radioisotopes%20and%20Radiometric%20Dating%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/72a2c0b36bf74928e7c1.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/05%20-%202.5%20Radioisotopes%20and%20Radiometric%20Dating%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Ionising Radiation And Nuclear Reactions/12 - 2.12 Scientific Collaboration and Nuclear Waste - Worksheet.pdf",
+    "title": "Scientific Collaboration and Nuclear Waste",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Nuclear Physics",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Nuclear Physics",
+      "Ionising Radiation And Nuclear Reactions",
+      "Scientific Collaboration and Nuclear Waste",
+      "Year 11 ATAR Physics",
+      "Section 2.12"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 enrichment. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "12 - 2.12 Scientific Collaboration and Nuclear Waste - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Scientific Collaboration and Nuclear Waste - Worksheet.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/12%20-%202.12%20Scientific%20Collaboration%20and%20Nuclear%20Waste%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Scientific Collaboration and Nuclear Waste - Answers.pdf",
+      "url": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/12%20-%202.12%20Scientific%20Collaboration%20and%20Nuclear%20Waste%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/cb1a0d04dbbf87823584.png",
+    "previewUrl": "uploads/physics/Ionising%20Radiation%20And%20Nuclear%20Reactions/12%20-%202.12%20Scientific%20Collaboration%20and%20Nuclear%20Waste%20-%20Worksheet.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:52:04Z",
     "id": "github:uploads/science/Specific heat capacity calculations.doc",
     "title": "Specific Heat Capacity - Calculations",
@@ -462410,6 +464331,190 @@
     "source": "github",
     "thumbnail": "catalogue/previews/89681a0d056b200c51a4.png",
     "previewUrl": "catalogue/previews/89681a0d056b200c51a4.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Waves/10 - 2.10 Speed of Light and the Inverse Square Law - Worksheet.pdf",
+    "title": "Speed of Light and the Inverse Square Law",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Waves",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Waves",
+      "Speed of Light and the Inverse Square Law",
+      "Year 11 ATAR Physics",
+      "Section 2.10"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 enrichment. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "10 - 2.10 Speed of Light and the Inverse Square Law - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Speed of Light and the Inverse Square Law - Worksheet.pdf",
+      "url": "uploads/physics/Waves/10%20-%202.10%20Speed%20of%20Light%20and%20the%20Inverse%20Square%20Law%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "Speed of Light and the Inverse Square Law - Answers.pdf",
+      "url": "uploads/physics/Waves/10%20-%202.10%20Speed%20of%20Light%20and%20the%20Inverse%20Square%20Law%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/db3843ffb472f363d215.png",
+    "previewUrl": "uploads/physics/Waves/10%20-%202.10%20Speed%20of%20Light%20and%20the%20Inverse%20Square%20Law%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Waves/09 - 2.9 The Michelson-Morley Experiment - Worksheet.pdf",
+    "title": "The Michelson-Morley Experiment",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Waves",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Waves",
+      "The Michelson-Morley Experiment",
+      "Year 11 ATAR Physics",
+      "Section 2.9"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 enrichment. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "09 - 2.9 The Michelson-Morley Experiment - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "The Michelson-Morley Experiment - Worksheet.pdf",
+      "url": "uploads/physics/Waves/09%20-%202.9%20The%20Michelson-Morley%20Experiment%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "The Michelson-Morley Experiment - Answers.pdf",
+      "url": "uploads/physics/Waves/09%20-%202.9%20The%20Michelson-Morley%20Experiment%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/d01f7a3a588b85acf4f2.png",
+    "previewUrl": "uploads/physics/Waves/09%20-%202.9%20The%20Michelson-Morley%20Experiment%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Waves/03 - 2.3 The Ray Model of Light - Worksheet.pdf",
+    "title": "The Ray Model of Light",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Waves",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Waves",
+      "The Ray Model of Light",
+      "Year 11 ATAR Physics",
+      "Section 2.3"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 enrichment. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "03 - 2.3 The Ray Model of Light - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "The Ray Model of Light - Worksheet.pdf",
+      "url": "uploads/physics/Waves/03%20-%202.3%20The%20Ray%20Model%20of%20Light%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "The Ray Model of Light - Answers.pdf",
+      "url": "uploads/physics/Waves/03%20-%202.3%20The%20Ray%20Model%20of%20Light%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/7a0d9fef73bd56d6e10e.png",
+    "previewUrl": "uploads/physics/Waves/03%20-%202.3%20The%20Ray%20Model%20of%20Light%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:36:46Z",
+    "id": "github:uploads/physics/Waves/04 - 2.4 The Wave Model of Light - Worksheet.pdf",
+    "title": "The Wave Model of Light",
+    "publisher": "Science Press",
+    "publisherCategory": "Commercial publisher",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "11",
+    "years": [
+      "11"
+    ],
+    "area": "Science",
+    "subject": "Physics",
+    "pathway": "ATAR",
+    "unit": "Unit 2",
+    "strand": "Physical Sciences",
+    "topic": "Waves",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Waves",
+      "The Wave Model of Light",
+      "Year 11 ATAR Physics",
+      "Section 2.4"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Physics ATAR Year 11 Syllabus (2026)",
+    "classificationNote": "Year 11 ATAR Physics Unit 2 enrichment. Locate the matching section number in the answer PDF. Some scans include material from adjoining sections.",
+    "originalFilename": "04 - 2.4 The Wave Model of Light - Worksheet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "The Wave Model of Light - Worksheet.pdf",
+      "url": "uploads/physics/Waves/04%20-%202.4%20The%20Wave%20Model%20of%20Light%20-%20Worksheet.pdf"
+    },
+    "answer": {
+      "name": "The Wave Model of Light - Answers.pdf",
+      "url": "uploads/physics/Waves/04%20-%202.4%20The%20Wave%20Model%20of%20Light%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/a381c57ac17b00fd088f.png",
+    "previewUrl": "uploads/physics/Waves/04%20-%202.4%20The%20Wave%20Model%20of%20Light%20-%20Worksheet.pdf"
   },
   {
     "addedAt": "2026-11-13T13:19:37Z",
