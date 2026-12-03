@@ -67,7 +67,7 @@ def write_pages_config(rows, withheld):
   return path not in linked and (path in inactive or path.startswith('catalogue/previews/'))
  keep_dirs = {parent.as_posix() for path in paths | linked if not can_exclude(path)
               for parent in Path(path).parents}
- exclusions = set()
+ exclusions = {'uploads', 'catalogue/previews/*.pdf'}
  for path in paths:
   if not can_exclude(path):
    continue
