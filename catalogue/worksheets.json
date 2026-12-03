@@ -710,6 +710,51 @@
     "previewUrl": "catalogue/previews/00ece07e597feaa37986.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/29 - Animals with backbones.pdf",
+    "title": "Animals with backbones",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Classification",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Animals with backbones",
+      "Classification",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for classification.",
+    "originalFilename": "29 - Animals with backbones.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Animals with backbones.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/29%20-%20Animals%20with%20backbones.pdf"
+    },
+    "answer": {
+      "name": "Animals with backbones - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/29%20-%20Animals%20with%20backbones%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/9a9ff81ee305470d2b7a.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/29%20-%20Animals%20with%20backbones.pdf"
+  },
+  {
     "addedAt": "2026-11-13T11:02:27Z",
     "id": "github:uploads/science/year-7/biological-sciences/classification-and-identification-keys/Year 7 - Biological Sciences - Animals with backbones - Worksheet.pdf",
     "title": "Animals with Backbones",
@@ -943,6 +988,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/93beb69258a3f6185fd9.png",
     "previewUrl": "uploads/science/WK-%20Arctic%20Foodweb.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/28 - Animals without backbones (2).pdf",
+    "title": "Arthropod groups",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Classification",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Animals without backbones (2)",
+      "Classification",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for classification.",
+    "originalFilename": "28 - Animals without backbones (2).pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Arthropod groups.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/28%20-%20Animals%20without%20backbones%20%282%29.pdf"
+    },
+    "answer": {
+      "name": "Arthropod groups - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/28%20-%20Animals%20without%20backbones%20%282%29%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/63e92430756002bff6c6.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/28%20-%20Animals%20without%20backbones%20%282%29.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -1898,6 +1988,50 @@
     "source": "github",
     "thumbnail": "catalogue/previews/936a679cd15f09036a7b.png",
     "previewUrl": "uploads/science/Crosswords/Biology/Science%20Crosswords%201/Classification%20-%20Crossword.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/25 - Classification.pdf",
+    "title": "Classification",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Classification",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Classification",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for classification.",
+    "originalFilename": "25 - Classification.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Classification.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/25%20-%20Classification.pdf"
+    },
+    "answer": {
+      "name": "Classification - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/25%20-%20Classification%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/194d667e0bdc897b9469.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/25%20-%20Classification.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -7032,6 +7166,51 @@
     "previewUrl": "uploads/science/Additional_Books/Ecosystems/Student_Resources/Science/Years%207-10/Biological%20Sciences/Food%20and%20Ecosystems/Years%207-10%20-%20Biological%20Sciences%20-%20Food%20Chains%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/34 - Food chains.pdf",
+    "title": "Food chains",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Food chains and food webs",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Food chains",
+      "Food chains and food webs",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for food chains and food webs.",
+    "originalFilename": "34 - Food chains.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Food chains.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/34%20-%20Food%20chains.pdf"
+    },
+    "answer": {
+      "name": "Food chains - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/34%20-%20Food%20chains%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/df5a9dd869f38237bf61.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/34%20-%20Food%20chains.pdf"
+  },
+  {
     "addedAt": "2026-11-14T20:01:39Z",
     "id": "github:uploads/science/New folder/Worksheets/Pearson Science Activity Book 7/5.6 - Food Chains - Worksheet.pdf",
     "title": "Food Chains",
@@ -8844,6 +9023,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/9c645bebfc7ab3aec801.png",
     "previewUrl": "uploads/science/Additional_Books/Ecosystems/Student_Resources/Science/Years%207-10/Biological%20Sciences/Food%20and%20Ecosystems/Years%207-10%20-%20Biological%20Sciences%20-%20Food%20Webs%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/35 - Food webs.pdf",
+    "title": "Food webs",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Food chains and food webs",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Food webs",
+      "Food chains and food webs",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for food chains and food webs.",
+    "originalFilename": "35 - Food webs.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Food webs.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/35%20-%20Food%20webs.pdf"
+    },
+    "answer": {
+      "name": "Food webs - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/35%20-%20Food%20webs%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/87bd923388b66f03ca94.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/35%20-%20Food%20webs.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -10846,6 +11070,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/1cbe6ca1f61c527b2c47.png",
     "previewUrl": "uploads/science/year-7/biological-sciences/food-chains-food-webs-and-energy-flow/Year%207%20-%20Biological%20Sciences%20-%20Introduction%20to%20Ecosystems%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/27 - Animals without backbones (1).pdf",
+    "title": "Invertebrate groups",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Classification",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Animals without backbones (1)",
+      "Classification",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for classification.",
+    "originalFilename": "27 - Animals without backbones (1).pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Invertebrate groups.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/27%20-%20Animals%20without%20backbones%20%281%29.pdf"
+    },
+    "answer": {
+      "name": "Invertebrate groups - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/27%20-%20Animals%20without%20backbones%20%281%29%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/ebadd57f63500368626b.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/27%20-%20Animals%20without%20backbones%20%281%29.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -14151,6 +14420,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/34ab113441cf2916c9e1.png",
     "previewUrl": "uploads/science/year-7/biological-sciences/food-chains-food-webs-and-energy-flow/Year%207%20-%20Biological%20Sciences%20-%20Poison%20in%20Food%20Chains%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/36 - Poisoned food chains.pdf",
+    "title": "Poisoned food chains",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Food chains and food webs",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Poisoned food chains",
+      "Food chains and food webs",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for food chains and food webs.",
+    "originalFilename": "36 - Poisoned food chains.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Poisoned food chains.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/36%20-%20Poisoned%20food%20chains.pdf"
+    },
+    "answer": {
+      "name": "Poisoned food chains - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/36%20-%20Poisoned%20food%20chains%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/abe041248926cb4bd5a9.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/36%20-%20Poisoned%20food%20chains.pdf"
   },
   {
     "addedAt": "2026-11-13T12:27:19Z",
@@ -20292,6 +20606,51 @@
     "previewUrl": "catalogue/previews/60968d01b73c71fd9cc7.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/39 - Changes of state.pdf",
+    "title": "Changes of state and the particle model",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Particle model and states of matter",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Changes of state",
+      "Particle model and states of matter",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for particle model and states of matter.",
+    "originalFilename": "39 - Changes of state.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Changes of state and the particle model.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/39%20-%20Changes%20of%20state.pdf"
+    },
+    "answer": {
+      "name": "Changes of state and the particle model - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/39%20-%20Changes%20of%20state%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/2b7be4f074bfdbe9750d.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/39%20-%20Changes%20of%20state.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:27:19Z",
     "id": "github:uploads/science/t3-sc-206-changes-of-state-can-you-guess-cards.pdf",
     "title": "Changes of State Can You Guess Cards",
@@ -23360,6 +23719,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/8a52bcf636f85ceab6d0.png",
     "previewUrl": "uploads/science/WK-%28OS%29%20Going%20off%20the%20boil.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/45 - Changes of state.pdf",
+    "title": "Heating and cooling during changes of state",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Particle model and states of matter",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Changes of state",
+      "Particle model and states of matter",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for particle model and states of matter.",
+    "originalFilename": "45 - Changes of state.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Heating and cooling during changes of state.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/45%20-%20Changes%20of%20state.pdf"
+    },
+    "answer": {
+      "name": "Heating and cooling during changes of state - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/45%20-%20Changes%20of%20state%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/ccfc2a8ce996e5971677.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/45%20-%20Changes%20of%20state.pdf"
   },
   {
     "addedAt": "2026-11-13T11:02:27Z",
@@ -30544,6 +30948,50 @@
     "previewUrl": "catalogue/previews/393da41d9cedd93e6e29.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/43 - Separating mixtures.pdf",
+    "title": "Separating mixtures",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Separating mixtures",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Separating mixtures",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for separating mixtures.",
+    "originalFilename": "43 - Separating mixtures.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Separating mixtures.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/43%20-%20Separating%20mixtures.pdf"
+    },
+    "answer": {
+      "name": "Separating mixtures - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/43%20-%20Separating%20mixtures%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/64b7280331a1591ab233.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/43%20-%20Separating%20mixtures.pdf"
+  },
+  {
     "addedAt": "2026-11-13T11:02:27Z",
     "id": "github:uploads/science/year-7/chemical-sciences/particle-model-and-separating-mixtures/Year 7 - Chemical Sciences - Separating Mixtures - Concept Map - Worksheet.doc",
     "title": "Separating Mixtures - Concept Map",
@@ -32351,6 +32799,51 @@
     "previewUrl": "catalogue/previews/5bade5509ace0f695c38.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/38 - Solids, liquids and gases.pdf",
+    "title": "Solids, liquids and gases",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Particle model and states of matter",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Solids, liquids and gases",
+      "Particle model and states of matter",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for particle model and states of matter.",
+    "originalFilename": "38 - Solids, liquids and gases.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Solids, liquids and gases.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/38%20-%20Solids%2C%20liquids%20and%20gases.pdf"
+    },
+    "answer": {
+      "name": "Solids, liquids and gases - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/38%20-%20Solids%2C%20liquids%20and%20gases%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/65a3571e759eb391019d.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/38%20-%20Solids%2C%20liquids%20and%20gases.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:52:04Z",
     "id": "github:uploads/science/WK- solids, liquids and gases.pdf",
     "title": "Solids, Liquids and Gases - Worksheet - Set 1",
@@ -32577,6 +33070,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/77352d86ee5b4397c979.png",
     "previewUrl": "catalogue/previews/77352d86ee5b4397c979.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/46 - Solubility.pdf",
+    "title": "Solubility",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Mixtures and solutions",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Solubility",
+      "Mixtures and solutions",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for mixtures and solutions.",
+    "originalFilename": "46 - Solubility.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Solubility.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/46%20-%20Solubility.pdf"
+    },
+    "answer": {
+      "name": "Solubility - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/46%20-%20Solubility%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/ed4123badcf8b5c942e6.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/46%20-%20Solubility.pdf"
   },
   {
     "addedAt": "2026-11-13T12:27:19Z",
@@ -38830,6 +39368,51 @@
     "previewUrl": "catalogue/previews/3584129310444e031a01.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/82 - Day and night.pdf",
+    "title": "Day and night",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Earth and Space Sciences",
+    "topic": "Earth, Sun and Moon",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Day and night",
+      "Earth, Sun and Moon",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for earth, sun and moon.",
+    "originalFilename": "82 - Day and night.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Day and night.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/82%20-%20Day%20and%20night.pdf"
+    },
+    "answer": {
+      "name": "Day and night - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/82%20-%20Day%20and%20night%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/04033cf9433f0d42ee45.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/82%20-%20Day%20and%20night.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:27:19Z",
     "id": "github:uploads/science/WK- Day and Night.pdf",
     "title": "Day and Night",
@@ -40868,6 +41451,51 @@
     "previewUrl": "uploads/science/Crosswords/Earth%20and%20Space/Science%20Crosswords%202/Our%20Sun%20-%20Crossword.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/86 - The Moon and its phases.pdf",
+    "title": "Phases of the Moon",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Earth and Space Sciences",
+    "topic": "Earth, Sun and Moon",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "The Moon and its phases",
+      "Earth, Sun and Moon",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for earth, sun and moon.",
+    "originalFilename": "86 - The Moon and its phases.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Phases of the Moon.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/86%20-%20The%20Moon%20and%20its%20phases.pdf"
+    },
+    "answer": {
+      "name": "Phases of the Moon - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/86%20-%20The%20Moon%20and%20its%20phases%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/9b4ba78543254088bf8e.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/86%20-%20The%20Moon%20and%20its%20phases.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:27:19Z",
     "id": "github:uploads/science/WK-(CV) Phases of the moon.pdf",
     "title": "Phases of the Moon - Worksheet - Set 1",
@@ -41267,6 +41895,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/eb9fa3b97aca94427d5b.png",
     "previewUrl": "uploads/science/WK-%28CV%29%20Seasons.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/83 - The seasons.pdf",
+    "title": "Seasons and Earth’s axial tilt",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Earth and Space Sciences",
+    "topic": "Earth, Sun and Moon",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "The seasons",
+      "Earth, Sun and Moon",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for earth, sun and moon. The seasonal examples use Britain. Compare them with seasons in Western Australia.",
+    "originalFilename": "83 - The seasons.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Seasons and Earth’s axial tilt.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/83%20-%20The%20seasons.pdf"
+    },
+    "answer": {
+      "name": "Seasons and Earth’s axial tilt - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/83%20-%20The%20seasons%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/1a6199783ccda5b6e5e5.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/83%20-%20The%20seasons.pdf"
   },
   {
     "addedAt": "2026-11-19T09:28:34Z",
@@ -64463,6 +65136,51 @@
     "previewUrl": "catalogue/previews/9a02d0c6e132d44c8db9.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/71 - Force and movement.pdf",
+    "title": "Force and movement",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Forces and motion",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Force and movement",
+      "Forces and motion",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for forces and motion.",
+    "originalFilename": "71 - Force and movement.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Force and movement.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/71%20-%20Force%20and%20movement.pdf"
+    },
+    "answer": {
+      "name": "Force and movement - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/71%20-%20Force%20and%20movement%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/6d2c9e8ffae7ea43fede.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/71%20-%20Force%20and%20movement.pdf"
+  },
+  {
     "addedAt": "2026-11-14T20:01:39Z",
     "id": "github:uploads/science/Crosswords/General Science/Science Crosswords 1/Forces - Crossword.pdf",
     "title": "Forces",
@@ -66838,6 +67556,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/cb60cba985ec2fda3769.png",
     "previewUrl": "uploads/science/forces-motion-worksheet%20basic.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/72 - Friction.pdf",
+    "title": "Friction",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Forces and motion",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Friction",
+      "Forces and motion",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for forces and motion.",
+    "originalFilename": "72 - Friction.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Friction.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/72%20-%20Friction.pdf"
+    },
+    "answer": {
+      "name": "Friction - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/72%20-%20Friction%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/021ee1961ee97d703777.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/72%20-%20Friction.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
@@ -70574,6 +71337,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/4d28a63475d938874144.png",
     "previewUrl": "catalogue/previews/4d28a63475d938874144.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/67 - Magnets.pdf",
+    "title": "Magnets",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Magnetic forces",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Magnets",
+      "Magnetic forces",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for magnetic forces.",
+    "originalFilename": "67 - Magnets.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Magnets.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/67%20-%20Magnets.pdf"
+    },
+    "answer": {
+      "name": "Magnets - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/67%20-%20Magnets%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/14252b2236fdad92ba5e.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/67%20-%20Magnets.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
@@ -74906,6 +75714,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/3a19376d6f8d4583fdb6.png",
     "previewUrl": "uploads/science/Thinking%20about%20forces%20-%20SPICE.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/73 - Turning forces.pdf",
+    "title": "Turning forces",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Levers and turning forces",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Turning forces",
+      "Levers and turning forces",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 supporting practice for levers and turning forces.",
+    "originalFilename": "73 - Turning forces.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Turning forces.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/73%20-%20Turning%20forces.pdf"
+    },
+    "answer": {
+      "name": "Turning forces - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/73%20-%20Turning%20forces%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/d34ec71ac53ad2624a88.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/73%20-%20Turning%20forces.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
@@ -81186,6 +82039,51 @@
     "previewUrl": "uploads/science/New%20folder/Reflection%20Sheets/Pearson%20Science%20Activity%20Book%207/1.10%20-%20Working%20Scientifically%20-%20Thinking%20about%20My%20Learning%20-%20Reflection%20Sheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/05 - A balanced diet.pdf",
+    "title": "A balanced diet",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Digestion and nutrition",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "A balanced diet",
+      "Digestion and nutrition",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for digestion and nutrition.",
+    "originalFilename": "05 - A balanced diet.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "A balanced diet.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/05%20-%20A%20balanced%20diet.pdf"
+    },
+    "answer": {
+      "name": "A balanced diet - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/05%20-%20A%20balanced%20diet%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/2166af14bdc7c3ea72a7.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/05%20-%20A%20balanced%20diet.pdf"
+  },
+  {
     "addedAt": "2026-11-21T13:14:16Z",
     "id": "github:uploads/science/Scipad/Year 9 Book 1/Worksheets/141 - A Model Flower - Worksheet.pdf",
     "title": "A Model Flower",
@@ -81722,6 +82620,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/3d5fa196a2a19a267b81.png",
     "previewUrl": "uploads/science/Data%20Interpretation/Biology/Interpreting%20Data%20in%20Senior%20Biology/Angiosperms%20-%20Data%20Interpretation.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/03 - Animal and plant cells.pdf",
+    "title": "Animal and plant cells",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Living things and cells",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Animal and plant cells",
+      "Living things and cells",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for living things and cells.",
+    "originalFilename": "03 - Animal and plant cells.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Animal and plant cells.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/03%20-%20Animal%20and%20plant%20cells.pdf"
+    },
+    "answer": {
+      "name": "Animal and plant cells - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/03%20-%20Animal%20and%20plant%20cells%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/a38054cb48ba95b00474.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/03%20-%20Animal%20and%20plant%20cells.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
@@ -83408,6 +84351,51 @@
     "previewUrl": "uploads/science/Crosswords/Biology/Science%20Crosswords%202/Biotechnology%20-%20Crossword.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/08 - Blood.pdf",
+    "title": "Blood",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Circulatory system",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Blood",
+      "Circulatory system",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for circulatory system.",
+    "originalFilename": "08 - Blood.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Blood.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/08%20-%20Blood.pdf"
+    },
+    "answer": {
+      "name": "Blood - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/08%20-%20Blood%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/6fcf40f34625e6d87751.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/08%20-%20Blood.pdf"
+  },
+  {
     "addedAt": "2026-11-14T20:01:39Z",
     "id": "github:uploads/science/Worksheets/Biology/Understanding Biology - Human and Plant Life/Blood & blood flow circuits - Worksheet.pdf",
     "title": "Blood & blood flow circuits",
@@ -85010,6 +85998,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/b1edaec67163a756f814.png",
     "previewUrl": "catalogue/previews/b1edaec67163a756f814.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/16 - Breathing (1).pdf",
+    "title": "Breathing and the structure of the lungs",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Respiratory system",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Breathing (1)",
+      "Respiratory system",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for respiratory system.",
+    "originalFilename": "16 - Breathing (1).pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Breathing and the structure of the lungs.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/16%20-%20Breathing%20%281%29.pdf"
+    },
+    "answer": {
+      "name": "Breathing and the structure of the lungs - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/16%20-%20Breathing%20%281%29%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/d249f74a5eff0c9c8c78.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/16%20-%20Breathing%20%281%29.pdf"
   },
   {
     "addedAt": "2026-11-19T09:28:34Z",
@@ -90609,6 +91642,51 @@
     "previewUrl": "uploads/science/Student_Resources/Science/Years_7-8/Biological%20Sciences/Cells%20and%20Microscopy/Years%207-8%20-%20Biological%20Sciences%20-%20Development%20of%20Cell%20Theory%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/04 - Different cells for different jobs.pdf",
+    "title": "Different cells for different jobs",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Living things and cells",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Different cells for different jobs",
+      "Living things and cells",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for living things and cells.",
+    "originalFilename": "04 - Different cells for different jobs.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Different cells for different jobs.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/04%20-%20Different%20cells%20for%20different%20jobs.pdf"
+    },
+    "answer": {
+      "name": "Different cells for different jobs - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/04%20-%20Different%20cells%20for%20different%20jobs%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/5ae9acd5a54f101d1f75.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/04%20-%20Different%20cells%20for%20different%20jobs.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:52:04Z",
     "id": "github:uploads/science/WS Different cells for different jobs.pdf",
     "title": "Different Cells for Different Jobs",
@@ -94330,6 +95408,51 @@
     "previewUrl": "uploads/science/Additional_Books/Biology%20Understanding%20Years%207-8/Student_Resources/Science/Years%207-8/Biological%20Sciences/Reproductive%20Systems/Years%207-8%20-%20Biological%20Sciences%20-%20Flowering%20Plants%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/26 - Flowering plants.pdf",
+    "title": "Flowering plants",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Plant reproduction",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Flowering plants",
+      "Plant reproduction",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for plant reproduction.",
+    "originalFilename": "26 - Flowering plants.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Flowering plants.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/26%20-%20Flowering%20plants.pdf"
+    },
+    "answer": {
+      "name": "Flowering plants - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/26%20-%20Flowering%20plants%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/b277687f7207affee546.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/26%20-%20Flowering%20plants.pdf"
+  },
+  {
     "addedAt": "2026-11-21T13:14:16Z",
     "id": "github:uploads/science/Scipad/Year 9 Book 1/Worksheets/139 - Flowers - Worksheet.pdf",
     "title": "Flowers",
@@ -94742,6 +95865,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/7d74ec15839543ece09c.png",
     "previewUrl": "uploads/science/Crosswords/Biology/Science%20Crosswords%201/Food%20and%20digestion%20-%20Crossword.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/06 - Food and digestion.pdf",
+    "title": "Food and digestion",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Digestion and nutrition",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Food and digestion",
+      "Digestion and nutrition",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for digestion and nutrition.",
+    "originalFilename": "06 - Food and digestion.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Food and digestion.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/06%20-%20Food%20and%20digestion.pdf"
+    },
+    "answer": {
+      "name": "Food and digestion - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/06%20-%20Food%20and%20digestion%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/52f74c3b93385a0948c3.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/06%20-%20Food%20and%20digestion.pdf"
   },
   {
     "addedAt": "2026-11-21T13:14:16Z",
@@ -96392,6 +97560,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/ed52639d8f23f8630599.png",
     "previewUrl": "uploads/science/Worksheets/General%20Science/Science%20Topics%20for%20Senior%20Students%203/Growing%20Plants%20Cloze%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/11 - Growing up.pdf",
+    "title": "Growing up",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Human reproduction and development",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Growing up",
+      "Human reproduction and development",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for human reproduction and development. Puberty timing varies between individuals.",
+    "originalFilename": "11 - Growing up.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Growing up.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/11%20-%20Growing%20up.pdf"
+    },
+    "answer": {
+      "name": "Growing up - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/11%20-%20Growing%20up%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/048b837b12c7e088e8f2.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/11%20-%20Growing%20up.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -99899,6 +101112,51 @@
     "previewUrl": "uploads/science/Worksheets/General%20Science/A-Z%20of%20Science%203/Joints%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/18 - Keeping the lungs clean.pdf",
+    "title": "Keeping the lungs clean",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Respiratory system",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Keeping the lungs clean",
+      "Respiratory system",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for respiratory system.",
+    "originalFilename": "18 - Keeping the lungs clean.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Keeping the lungs clean.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/18%20-%20Keeping%20the%20lungs%20clean.pdf"
+    },
+    "answer": {
+      "name": "Keeping the lungs clean - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/18%20-%20Keeping%20the%20lungs%20clean%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/5e9cb37c176031f149b2.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/18%20-%20Keeping%20the%20lungs%20clean.pdf"
+  },
+  {
     "addedAt": "2026-11-19T09:28:34Z",
     "id": "github:uploads/science/Oxford/Year  8/Oxford/SCI8WA_9.6_Experiment_worksheet.docx",
     "title": "Kidney dissection",
@@ -101348,6 +102606,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/38d5994b429206afdaa7.png",
     "previewUrl": "uploads/science/levels_of_structural_organization_in_the_human_body_reading.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/01 - Life processes.pdf",
+    "title": "Life processes",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Living things and cells",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Life processes",
+      "Living things and cells",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for living things and cells.",
+    "originalFilename": "01 - Life processes.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Life processes.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/01%20-%20Life%20processes.pdf"
+    },
+    "answer": {
+      "name": "Life processes - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/01%20-%20Life%20processes%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/1c76ea7b646ccbb715e9.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/01%20-%20Life%20processes.pdf"
   },
   {
     "addedAt": "2026-11-13T12:16:16Z",
@@ -105509,6 +106812,51 @@
     "previewUrl": "uploads/science/Worksheets/General%20Science/Science%20Topics%20for%20Senior%20Students%203/Our%20Skeleton%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/14 - Ovulation and fertilisation.pdf",
+    "title": "Ovulation and fertilisation",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Human reproduction and development",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Ovulation and fertilisation",
+      "Human reproduction and development",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for human reproduction and development. Ovulation timing varies. Cycle dates shown are illustrative.",
+    "originalFilename": "14 - Ovulation and fertilisation.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Ovulation and fertilisation.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/14%20-%20Ovulation%20and%20fertilisation.pdf"
+    },
+    "answer": {
+      "name": "Ovulation and fertilisation - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/14%20-%20Ovulation%20and%20fertilisation%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/88fb50c4dc9087a83493.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/14%20-%20Ovulation%20and%20fertilisation.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:16:16Z",
     "id": "github:uploads/science/p05-06_What_are_cells.doc",
     "title": "P05 06 What Are Cells",
@@ -106903,6 +108251,51 @@
     "previewUrl": "uploads/science/Data%20Interpretation/Chemistry/Interpreting%20Data%20in%20Senior%20Chemistry/Photosynthesis%20-%20Data%20Interpretation.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/23 - Photosynthesis.pdf",
+    "title": "Photosynthesis",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Plant systems and processes",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Photosynthesis",
+      "Plant systems and processes",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for plant systems and processes.",
+    "originalFilename": "23 - Photosynthesis.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Photosynthesis.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/23%20-%20Photosynthesis.pdf"
+    },
+    "answer": {
+      "name": "Photosynthesis - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/23%20-%20Photosynthesis%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/3626c7b865b2f668696a.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/23%20-%20Photosynthesis.pdf"
+  },
+  {
     "addedAt": "2026-11-21T13:14:16Z",
     "id": "github:uploads/science/Scipad/Year 9 Book 1/Worksheets/133 - Photosynthesis - continued - Worksheet.pdf",
     "title": "Photosynthesis - continued",
@@ -108201,6 +109594,51 @@
     "previewUrl": "uploads/science/Plant%20and%20Animal%20Cells%20Venn%20Diagram.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/02 - Plant and animal organs.pdf",
+    "title": "Plant and animal organs",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Living things and cells",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Plant and animal organs",
+      "Living things and cells",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for living things and cells.",
+    "originalFilename": "02 - Plant and animal organs.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Plant and animal organs.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/02%20-%20Plant%20and%20animal%20organs.pdf"
+    },
+    "answer": {
+      "name": "Plant and animal organs - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/02%20-%20Plant%20and%20animal%20organs%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/dab7f66164e5d0fde2c4.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/02%20-%20Plant%20and%20animal%20organs.pdf"
+  },
+  {
     "addedAt": "2026-11-13T11:02:27Z",
     "id": "github:uploads/science/year-8/biological-sciences/plant-and-animal-systems/Year 8 - Biological Sciences - Plant and Animal Systems - Summary - Worksheet.docx",
     "title": "Plant and Animal Systems - Summary",
@@ -108961,6 +110399,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/2eb4bfecbb3dc670f379.png",
     "previewUrl": "uploads/science/Worksheets/General%20Science/Science%20Topics%20for%20Senior%20Students%203/Plant%20Growth%20and%20van%20Helmont%20Experiment%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/24 - Plant nutrition.pdf",
+    "title": "Plant nutrition",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Plant systems and processes",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Plant nutrition",
+      "Plant systems and processes",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for plant systems and processes.",
+    "originalFilename": "24 - Plant nutrition.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Plant nutrition.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/24%20-%20Plant%20nutrition.pdf"
+    },
+    "answer": {
+      "name": "Plant nutrition - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/24%20-%20Plant%20nutrition%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/ba51bd31efbfec81c121.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/24%20-%20Plant%20nutrition.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
@@ -115871,6 +117354,51 @@
     "previewUrl": "uploads/science/New%20folder/Worksheets/Pearson%20Science%20Activity%20Book%208/3.10%20-%20Spray-on%20Skin%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/07 - Stages of digestion.pdf",
+    "title": "Stages of digestion",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Digestion and nutrition",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Stages of digestion",
+      "Digestion and nutrition",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for digestion and nutrition.",
+    "originalFilename": "07 - Stages of digestion.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Stages of digestion.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/07%20-%20Stages%20of%20digestion.pdf"
+    },
+    "answer": {
+      "name": "Stages of digestion - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/07%20-%20Stages%20of%20digestion%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/105e3527fc676dafc0c6.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/07%20-%20Stages%20of%20digestion.pdf"
+  },
+  {
     "addedAt": "2026-11-13T11:02:27Z",
     "id": "github:uploads/science/year-8/biological-sciences/plant-and-animal-systems/Year 8 - Biological Sciences - Stages of Pregnancy - Worksheet.pdf",
     "title": "Stages of Pregnancy",
@@ -116517,6 +118045,51 @@
     "previewUrl": "uploads/science/Scipad/Year%209%20Book%201/Worksheets/191%20-%20Testing%20for%20Simple%20Sugars%20-%20the%20Benedicts%20Test%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/09 - The blood system.pdf",
+    "title": "The blood system",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Circulatory system",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "The blood system",
+      "Circulatory system",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for circulatory system.",
+    "originalFilename": "09 - The blood system.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "The blood system.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/09%20-%20The%20blood%20system.pdf"
+    },
+    "answer": {
+      "name": "The blood system - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/09%20-%20The%20blood%20system%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/2b26af0ff64c9f1afe30.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/09%20-%20The%20blood%20system.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:52:04Z",
     "id": "github:uploads/science/The Cell how it works clickview questions.docx",
     "title": "The Cell How It Works Clickview Questions",
@@ -117043,6 +118616,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/350d60d8b47a5925e9be.png",
     "previewUrl": "catalogue/previews/350d60d8b47a5925e9be.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/15 - The developing baby.pdf",
+    "title": "The developing baby",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Human reproduction and development",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "The developing baby",
+      "Human reproduction and development",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for human reproduction and development.",
+    "originalFilename": "15 - The developing baby.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "The developing baby.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/15%20-%20The%20developing%20baby.pdf"
+    },
+    "answer": {
+      "name": "The developing baby - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/15%20-%20The%20developing%20baby%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/052ca7813a4a35c13a8e.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/15%20-%20The%20developing%20baby.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
@@ -118511,6 +120129,51 @@
     "previewUrl": "uploads/science/Worksheets/Biology/Understanding%20Biology%20-%20Human%20and%20Plant%20Life/The%20human%20heart%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/12 - The human reproductive system.pdf",
+    "title": "The human reproductive system",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Human reproduction and development",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "The human reproductive system",
+      "Human reproduction and development",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for human reproduction and development.",
+    "originalFilename": "12 - The human reproductive system.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "The human reproductive system.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/12%20-%20The%20human%20reproductive%20system.pdf"
+    },
+    "answer": {
+      "name": "The human reproductive system - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/12%20-%20The%20human%20reproductive%20system%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/776e791f07ff17709000.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/12%20-%20The%20human%20reproductive%20system.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:16:16Z",
     "id": "github:uploads/science/34257-the-human-skeleton.docx",
     "title": "The Human Skeleton",
@@ -118815,6 +120478,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/bb1adf887283ceaa4663.png",
     "previewUrl": "uploads/science/Additional_Books/Biology%20Understanding%20Years%207-8/Student_Resources/Science/Years%207-8/Biological%20Sciences/Reproductive%20Systems/Years%207-8%20-%20Biological%20Sciences%20-%20The%20Malleefowl%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/13 - The menstrual cycle.pdf",
+    "title": "The menstrual cycle",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Human reproduction and development",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "The menstrual cycle",
+      "Human reproduction and development",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for human reproduction and development. Menstrual cycle length varies. The diagram illustrates an example cycle.",
+    "originalFilename": "13 - The menstrual cycle.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "The menstrual cycle.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/13%20-%20The%20menstrual%20cycle.pdf"
+    },
+    "answer": {
+      "name": "The menstrual cycle - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/13%20-%20The%20menstrual%20cycle%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/d968e67074f058940ff5.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/13%20-%20The%20menstrual%20cycle.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
@@ -121715,6 +123423,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/a868cb518d2d90882127.png",
     "previewUrl": "catalogue/previews/a868cb518d2d90882127.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/17 - Breathing (2).pdf",
+    "title": "Ventilation and breathing movements",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Respiratory system",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Breathing (2)",
+      "Respiratory system",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for respiratory system.",
+    "originalFilename": "17 - Breathing (2).pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Ventilation and breathing movements.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/17%20-%20Breathing%20%282%29.pdf"
+    },
+    "answer": {
+      "name": "Ventilation and breathing movements - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/17%20-%20Breathing%20%282%29%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/83d62a6b012192242a9e.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/17%20-%20Breathing%20%282%29.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
@@ -139073,6 +140826,51 @@
     "previewUrl": "uploads/science/WK-%20Chemical%20Physical%20Properties%20%28cut%20and%20sort%29.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/51 - Chemical reactions.pdf",
+    "title": "Chemical reactions",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Physical and chemical change",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Chemical reactions",
+      "Physical and chemical change",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for physical and chemical change.",
+    "originalFilename": "51 - Chemical reactions.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Chemical reactions.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/51%20-%20Chemical%20reactions.pdf"
+    },
+    "answer": {
+      "name": "Chemical reactions - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/51%20-%20Chemical%20reactions%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/b49309ca46cad49d47d4.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/51%20-%20Chemical%20reactions.pdf"
+  },
+  {
     "addedAt": "2026-11-19T09:28:34Z",
     "id": "github:uploads/science/Oxford/Year  8/Oxford/SCI8WA_6.7_Differentiation_worksheet_Consolidate.docx",
     "title": "Chemical reactions - Consolidate",
@@ -140061,6 +141859,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/aef6e62e4b42c06140cc.png",
     "previewUrl": "catalogue/previews/aef6e62e4b42c06140cc.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/42 - Compounds.pdf",
+    "title": "Compounds",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Elements and compounds",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Compounds",
+      "Elements and compounds",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for elements and compounds.",
+    "originalFilename": "42 - Compounds.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Compounds.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/42%20-%20Compounds.pdf"
+    },
+    "answer": {
+      "name": "Compounds - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/42%20-%20Compounds%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/ea4e4b96f2e9569bf936.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/42%20-%20Compounds.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
@@ -141480,6 +143323,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/449ba1792b4a9ea2447e.png",
     "previewUrl": "uploads/science/Assignments_Collection/Assignments%20in%20Chemistry%201/Student_Resources/Science/Years%2011-12/Chemical%20Sciences/Atomic%20Structure%20and%20Periodicity/Years%2011-12%20-%20Chemical%20Sciences%20-%20Elements%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/40 - Elements.pdf",
+    "title": "Elements",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Elements and compounds",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Elements",
+      "Elements and compounds",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for elements and compounds.",
+    "originalFilename": "40 - Elements.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Elements.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/40%20-%20Elements.pdf"
+    },
+    "answer": {
+      "name": "Elements - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/40%20-%20Elements%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/b897dda6585678ae6386.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/40%20-%20Elements.pdf"
   },
   {
     "addedAt": "2026-11-13T13:19:37Z",
@@ -146108,6 +147996,50 @@
     "source": "github",
     "thumbnail": "catalogue/previews/524769b65e538211a859.png",
     "previewUrl": "uploads/science/Additional_Books/Chemistry%20Understanding%20Years%207-8/Student_Resources/Science/Years%207-8/Chemical%20Sciences/Metals%20and%20Non-metals/Years%207-8%20-%20Chemical%20Sciences%20-%20Metals%20and%20Non-metals%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/44 - Metals and non-metals.pdf",
+    "title": "Metals and non-metals",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Metals and non-metals",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Metals and non-metals",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for metals and non-metals.",
+    "originalFilename": "44 - Metals and non-metals.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Metals and non-metals.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/44%20-%20Metals%20and%20non-metals.pdf"
+    },
+    "answer": {
+      "name": "Metals and non-metals - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/44%20-%20Metals%20and%20non-metals%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/94b720b800626989b4bd.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/44%20-%20Metals%20and%20non-metals.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
@@ -162039,6 +163971,51 @@
     "previewUrl": "uploads/science/Rocks%20and%20the%20Rock%20Cycle%20ws.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/48 - Rocks and weathering.pdf",
+    "title": "Rocks and weathering",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Earth and Space Sciences",
+    "topic": "Rocks and the rock cycle",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Rocks and weathering",
+      "Rocks and the rock cycle",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for rocks and the rock cycle.",
+    "originalFilename": "48 - Rocks and weathering.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Rocks and weathering.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/48%20-%20Rocks%20and%20weathering.pdf"
+    },
+    "answer": {
+      "name": "Rocks and weathering - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/48%20-%20Rocks%20and%20weathering%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/6e6350caa448551160a0.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/48%20-%20Rocks%20and%20weathering.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:52:04Z",
     "id": "github:uploads/science/WS Rocks and weathering.pdf",
     "title": "Rocks and Weathering",
@@ -165123,6 +167100,51 @@
     "previewUrl": "uploads/science/Assignments_Collection/Junior%20Science%202%20-%20Tectonics/Student_Resources/Science/Year%208/Earth%20and%20Space%20Sciences/Rocks%20and%20Earth%20Structure/Year%208%20-%20Earth%20and%20Space%20Sciences%20-%20The%20Rock%20Cycle%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/49 - The rock cycle.pdf",
+    "title": "The rock cycle",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Earth and Space Sciences",
+    "topic": "Rocks and the rock cycle",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "The rock cycle",
+      "Rocks and the rock cycle",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for rocks and the rock cycle.",
+    "originalFilename": "49 - The rock cycle.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "The rock cycle.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/49%20-%20The%20rock%20cycle.pdf"
+    },
+    "answer": {
+      "name": "The rock cycle - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/49%20-%20The%20rock%20cycle%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/35d03793b80569d8f06e.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/49%20-%20The%20rock%20cycle.pdf"
+  },
+  {
     "addedAt": "2026-11-14T20:01:39Z",
     "id": "github:uploads/science/New folder/Worksheets/Pearson Science Activity Book 8/8.5 - The Rock Cycle - Worksheet.pdf",
     "title": "The Rock Cycle",
@@ -166169,6 +168191,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/375b07267d3006298d90.png",
     "previewUrl": "uploads/science/Worksheets/General%20Science/A-Z%20of%20Science%204/Tsunamis%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/50 - Types of rock.pdf",
+    "title": "Types of rock",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Earth and Space Sciences",
+    "topic": "Rocks and the rock cycle",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Types of rock",
+      "Rocks and the rock cycle",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for rocks and the rock cycle.",
+    "originalFilename": "50 - Types of rock.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Types of rock.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/50%20-%20Types%20of%20rock.pdf"
+    },
+    "answer": {
+      "name": "Types of rock - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/50%20-%20Types%20of%20rock%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/2c52b55fa5980d1cb82c.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/50%20-%20Types%20of%20rock.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
@@ -176270,6 +178337,51 @@
     "previewUrl": "uploads/science/New%20folder/Worksheets/Pearson%20Science%20Activity%20Book%208/5.3%20-%20Energy%20Changes%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/90 - Energy changes.pdf",
+    "title": "Energy changes",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Energy transfers and transformations",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Energy changes",
+      "Energy transfers and transformations",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for energy transfers and transformations.",
+    "originalFilename": "90 - Energy changes.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Energy changes.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/90%20-%20Energy%20changes.pdf"
+    },
+    "answer": {
+      "name": "Energy changes - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/90%20-%20Energy%20changes%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/f8324f5907f2d88e7ffd.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/90%20-%20Energy%20changes.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:52:04Z",
     "id": "github:uploads/science/WS Energy changes.pdf",
     "title": "Energy Changes",
@@ -184100,6 +186212,51 @@
     "previewUrl": "uploads/science/Assignments_Collection/Junior%20Science%201%20-%20Electricity/Student_Resources/Science/Year%209/Physical%20Sciences/Electrical%20Circuits%20and%20Applications/Year%209%20-%20Physical%20Sciences%20-%20Series%20and%20Parallel%20Circuits%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/65 - Series and parallel circuits.pdf",
+    "title": "Series and parallel circuits",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Electrical circuits",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Series and parallel circuits",
+      "Electrical circuits",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 supporting practice for electrical circuits.",
+    "originalFilename": "65 - Series and parallel circuits.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Series and parallel circuits.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/65%20-%20Series%20and%20parallel%20circuits.pdf"
+    },
+    "answer": {
+      "name": "Series and parallel circuits - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/65%20-%20Series%20and%20parallel%20circuits%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/8ce478bd0f400becf9b0.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/65%20-%20Series%20and%20parallel%20circuits.pdf"
+  },
+  {
     "addedAt": "2026-11-14T14:04:15Z",
     "id": "github:uploads/science/Assignments_Collection/Junior Science 1 - Electricity/Student_Resources/Science/Year 9/Physical Sciences/Electrical Circuits and Applications/Year 9 - Physical Sciences - Short Circuits and Fuses - Part 1 - Worksheet.pdf",
     "title": "Short Circuits and Fuses - Part 1",
@@ -189039,6 +191196,51 @@
     "previewUrl": "uploads/science/Scipad/Year%209%20Book%201/Worksheets/177%20-%20A%20Model%20Food%20Chain%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/32 - A place to live.pdf",
+    "title": "A place to live",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "9",
+    "years": [
+      "9"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Adaptations and habitats",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "A place to live",
+      "Adaptations and habitats",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 9 supporting practice for adaptations and habitats.",
+    "originalFilename": "32 - A place to live.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "A place to live.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/32%20-%20A%20place%20to%20live.pdf"
+    },
+    "answer": {
+      "name": "A place to live - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/32%20-%20A%20place%20to%20live%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/3af42585db35d587bb1d.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/32%20-%20A%20place%20to%20live.pdf"
+  },
+  {
     "addedAt": "2026-11-13T13:19:37Z",
     "id": "github:uploads/science/Abiotic and Biotic Factors.doc",
     "title": "Abiotic and Biotic Factors",
@@ -192902,6 +195104,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/b9b2c9c45a4f70ec7474.png",
     "previewUrl": "uploads/science/Additional_Books/Ecosystems/Student_Resources/Science/Years%207-10/Biological%20Sciences/Living%20Things%20and%20Ecosystems/Years%207-10%20-%20Biological%20Sciences%20-%20Changing%20Behaviour%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/33 - Changing habitats.pdf",
+    "title": "Changing habitats",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "9",
+    "years": [
+      "9"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Adaptations and habitats",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Changing habitats",
+      "Adaptations and habitats",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 9 supporting practice for adaptations and habitats.",
+    "originalFilename": "33 - Changing habitats.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Changing habitats.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/33%20-%20Changing%20habitats.pdf"
+    },
+    "answer": {
+      "name": "Changing habitats - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/33%20-%20Changing%20habitats%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/6eea1cc0e6a751ad9ac5.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/33%20-%20Changing%20habitats.pdf"
   },
   {
     "addedAt": "2026-11-21T13:14:16Z",
@@ -201105,6 +203352,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/3661c8372c2727cb4b03.png",
     "previewUrl": "uploads/science/year-9/biological-sciences/ecosystems-populations-and-interactions/Year%209%20-%20Biological%20Sciences%20-%20Population%20overload%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/37 - Populations.pdf",
+    "title": "Populations",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "9",
+    "years": [
+      "9"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Populations and ecosystems",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Populations",
+      "Populations and ecosystems",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 9 supporting practice for populations and ecosystems.",
+    "originalFilename": "37 - Populations.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Populations.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/37%20-%20Populations.pdf"
+    },
+    "answer": {
+      "name": "Populations - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/37%20-%20Populations%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/dc92df65992c8dfcf95a.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/37%20-%20Populations.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -224123,6 +226415,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/95ca74dda2f673a2ea98.png",
     "previewUrl": "uploads/science/Crosswords/General%20Science/Science%20Crosswords%202/The%20Periodic%20Table%20-%20Crossword.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/41 - The periodic table.pdf",
+    "title": "The periodic table",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "9",
+    "years": [
+      "9"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Periodic table",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "The periodic table",
+      "Periodic table",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 9 supporting practice for periodic table.",
+    "originalFilename": "41 - The periodic table.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "The periodic table.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/41%20-%20The%20periodic%20table.pdf"
+    },
+    "answer": {
+      "name": "The periodic table - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/41%20-%20The%20periodic%20table%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/11f71caef2793759732e.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/41%20-%20The%20periodic%20table.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -252674,6 +255011,51 @@
     "previewUrl": "uploads/science/t3-sc-758-coloured-filters-investigation-instruction-sheet-printout-english_ver_3.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/78 - Coloured objects in coloured lights.pdf",
+    "title": "Coloured objects in coloured lights",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "9",
+    "years": [
+      "9"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Light and optics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Coloured objects in coloured lights",
+      "Light and optics",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 9 supporting practice for light and optics.",
+    "originalFilename": "78 - Coloured objects in coloured lights.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Coloured objects in coloured lights.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/78%20-%20Coloured%20objects%20in%20coloured%20lights.pdf"
+    },
+    "answer": {
+      "name": "Coloured objects in coloured lights - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/78%20-%20Coloured%20objects%20in%20coloured%20lights%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/14553842315dc3c81272.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/78%20-%20Coloured%20objects%20in%20coloured%20lights.pdf"
+  },
+  {
     "addedAt": "2026-11-13T13:19:37Z",
     "id": "github:uploads/science/IN-Colours.docx",
     "title": "Colours",
@@ -258010,6 +260392,51 @@
     "previewUrl": "catalogue/previews/03735e1fc4a8bccc8834.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/79 - Hearing.pdf",
+    "title": "Hearing",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "9",
+    "years": [
+      "9"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Sound and waves",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Hearing",
+      "Sound and waves",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 9 supporting practice for sound and waves.",
+    "originalFilename": "79 - Hearing.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Hearing.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/79%20-%20Hearing.pdf"
+    },
+    "answer": {
+      "name": "Hearing - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/79%20-%20Hearing%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/8c43a844a7e611ee3cd6.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/79%20-%20Hearing.pdf"
+  },
+  {
     "addedAt": "2026-11-14T14:04:15Z",
     "id": "github:uploads/science/Assignments_Collection/Junior Science 5 - Waves/Student_Resources/Science/Year 9/Physical Sciences/Light Sound and Waves/Year 9 - Physical Sciences - Hearing - The Ear - Worksheet.pdf",
     "title": "Hearing - The Ear",
@@ -263311,6 +265738,51 @@
     "previewUrl": "catalogue/previews/a5d0b5eefab31835456e.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/75 - Reflection.pdf",
+    "title": "Reflection",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "9",
+    "years": [
+      "9"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Light and optics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Reflection",
+      "Light and optics",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 9 supporting practice for light and optics.",
+    "originalFilename": "75 - Reflection.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Reflection.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/75%20-%20Reflection.pdf"
+    },
+    "answer": {
+      "name": "Reflection - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/75%20-%20Reflection%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/1939ad0b0abfc2ed9efb.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/75%20-%20Reflection.pdf"
+  },
+  {
     "addedAt": "2026-11-13T11:02:27Z",
     "id": "github:uploads/science/year-9/physical-sciences/light-sound-and-waves/Year 9 - Physical Sciences - Reflection - Worksheet.doc",
     "title": "Reflection",
@@ -264315,6 +266787,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/8b532750ed8f4f6ec7ca.png",
     "previewUrl": "uploads/science/New%20folder/Worksheets/Pearson%20Science%20Activity%20Book%209/4.7%20-%20Refraction%20of%20Light%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/76 - Refraction of light.pdf",
+    "title": "Refraction of light",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "9",
+    "years": [
+      "9"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Light and optics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Refraction of light",
+      "Light and optics",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 9 supporting practice for light and optics.",
+    "originalFilename": "76 - Refraction of light.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Refraction of light.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/76%20-%20Refraction%20of%20light.pdf"
+    },
+    "answer": {
+      "name": "Refraction of light - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/76%20-%20Refraction%20of%20light%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/9612b42b8835900de00f.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/76%20-%20Refraction%20of%20light.pdf"
   },
   {
     "addedAt": "2026-11-19T09:28:34Z",
@@ -266445,6 +268962,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/5c45ff34a38e0097dd25.png",
     "previewUrl": "uploads/science/Multiple%20Choice%20Tests/Physics/Multiple%20Choice%20Test%20Topics%20-%20Physics/Sound%20-%20Multiple%20Choice%20Test.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/80 - Sound.pdf",
+    "title": "Sound",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "9",
+    "years": [
+      "9"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Sound and waves",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Sound",
+      "Sound and waves",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 9 supporting practice for sound and waves.",
+    "originalFilename": "80 - Sound.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Sound.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/80%20-%20Sound.pdf"
+    },
+    "answer": {
+      "name": "Sound - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/80%20-%20Sound%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/624b58da332257e9eaed.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/80%20-%20Sound.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -269977,6 +272539,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/823a853214dc5ba2e660.png",
     "previewUrl": "uploads/science/Assignments_Collection/Junior%20Science%205%20-%20Waves/Student_Resources/Science/Year%209/Physical%20Sciences/Light%20Sound%20and%20Waves/Year%209%20-%20Physical%20Sciences%20-%20The%20Optometrist%20Is%20In%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/77 - The spectrum.pdf",
+    "title": "The spectrum",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "9",
+    "years": [
+      "9"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Light and optics",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "The spectrum",
+      "Light and optics",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 9 supporting practice for light and optics.",
+    "originalFilename": "77 - The spectrum.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "The spectrum.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/77%20-%20The%20spectrum.pdf"
+    },
+    "answer": {
+      "name": "The spectrum - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/77%20-%20The%20spectrum%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/a5328f0923e10834036e.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/77%20-%20The%20spectrum.pdf"
   },
   {
     "addedAt": "2026-11-13T13:19:37Z",
@@ -298024,6 +300631,51 @@
     "previewUrl": "uploads/science/Scipad/Year%2010%20Book%202/Worksheets/142%20-%20Using%20Punnett%20Squares%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/30 - Variation.pdf",
+    "title": "Variation",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Variation and inheritance",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Variation",
+      "Variation and inheritance",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 supporting practice for variation and inheritance.",
+    "originalFilename": "30 - Variation.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Variation.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/30%20-%20Variation.pdf"
+    },
+    "answer": {
+      "name": "Variation - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/30%20-%20Variation%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/55ef6368cc45811c141f.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/30%20-%20Variation.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:16:16Z",
     "id": "github:uploads/science/19221-variation-and-classification-the-five-kingdoms.doc",
     "title": "Variation and Classification the Five Kingdoms",
@@ -299729,6 +302381,51 @@
     "previewUrl": "uploads/science/year-10/chemical-sciences/patterns-of-chemical-reactions/Year%2010%20-%20Chemical%20Sciences%20-%20Acids%20-%20Equations%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/59 - Acids and alkalis.pdf",
+    "title": "Acids and alkalis",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Acid reactions",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Acids and alkalis",
+      "Acid reactions",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 supporting practice for acid reactions. Use indicators or pH measurements to identify acids and alkalis. Taste and touch are not identification methods.",
+    "originalFilename": "59 - Acids and alkalis.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Acids and alkalis.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/59%20-%20Acids%20and%20alkalis.pdf"
+    },
+    "answer": {
+      "name": "Acids and alkalis - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/59%20-%20Acids%20and%20alkalis%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/0b0bc3328145590432b7.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/59%20-%20Acids%20and%20alkalis.pdf"
+  },
+  {
     "addedAt": "2026-11-13T13:19:37Z",
     "id": "github:uploads/science/Sc 1.4 #3 Questions-acids & alkalis.doc",
     "title": "Acids and Alkalis",
@@ -300017,6 +302714,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/9ccb7af65357e7d9211b.png",
     "previewUrl": "uploads/science/WS%20Acids%20and%20alkilis.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/61 - Acids and bases.pdf",
+    "title": "Acids and bases",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Acid reactions",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Acids and bases",
+      "Acid reactions",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 supporting practice for acid reactions.",
+    "originalFilename": "61 - Acids and bases.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Acids and bases.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/61%20-%20Acids%20and%20bases.pdf"
+    },
+    "answer": {
+      "name": "Acids and bases - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/61%20-%20Acids%20and%20bases%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/ac79b15bfcc51dcfaa53.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/61%20-%20Acids%20and%20bases.pdf"
   },
   {
     "addedAt": "2026-11-21T13:14:16Z",
@@ -305316,6 +308058,51 @@
     "previewUrl": "uploads/science/Additional_Books/Chemistry%20Understanding%20Years%209-10/Student_Resources/Science/Years%209-10/Chemical%20Sciences/Reactions%20of%20Acids%20and%20Bases/Years%209-10%20-%20Chemical%20Sciences%20-%20Neutralisation%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/62 - Neutralisation.pdf",
+    "title": "Neutralisation",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Acid reactions",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Neutralisation",
+      "Acid reactions",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 supporting practice for acid reactions.",
+    "originalFilename": "62 - Neutralisation.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Neutralisation.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/62%20-%20Neutralisation.pdf"
+    },
+    "answer": {
+      "name": "Neutralisation - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/62%20-%20Neutralisation%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/d94ae0987692a9521fe7.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/62%20-%20Neutralisation.pdf"
+  },
+  {
     "addedAt": "2026-11-21T13:14:16Z",
     "id": "github:uploads/science/Scipad/Year 10 Book 2/Worksheets/034 - Neutralisation - Worksheet.pdf",
     "title": "Neutralisation",
@@ -308982,6 +311769,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/78829310b6c9d428474d.png",
     "previewUrl": "uploads/science/Types%20Of%20Bonding%20Sudoku.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/52 - Types of chemical reaction.pdf",
+    "title": "Types of chemical reaction",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Types of chemical reactions",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Types of chemical reaction",
+      "Types of chemical reactions",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 supporting practice for types of chemical reactions.",
+    "originalFilename": "52 - Types of chemical reaction.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Types of chemical reaction.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/52%20-%20Types%20of%20chemical%20reaction.pdf"
+    },
+    "answer": {
+      "name": "Types of chemical reaction - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/52%20-%20Types%20of%20chemical%20reaction%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/fff151faf5190b348bf7.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/52%20-%20Types%20of%20chemical%20reaction.pdf"
   },
   {
     "addedAt": "2026-11-13T12:16:16Z",
@@ -338537,6 +341369,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/8dea21065e47bdb9b2f0.png",
     "previewUrl": "uploads/science/Data%20Interpretation/Physics/Interpreting%20Data%20in%20Senior%20Physics/Some%20physics%20and%20aircraft%20-%20Data%20Interpretation.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/70 - Speed.pdf",
+    "title": "Speed",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Motion and speed",
+    "supportingTopic": "",
+    "collection": "curriculum",
+    "description": "",
+    "keywords": [
+      "Speed",
+      "Motion and speed",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 supporting practice for motion and speed.",
+    "originalFilename": "70 - Speed.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Speed.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/70%20-%20Speed.pdf"
+    },
+    "answer": {
+      "name": "Speed - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/70%20-%20Speed%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/3c6b2b6b8750f12937d8.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/70%20-%20Speed.pdf"
   },
   {
     "addedAt": "2026-11-13T13:19:37Z",
@@ -434850,6 +437727,51 @@
     "previewUrl": "catalogue/previews/c2b60f01c230110b88cc.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/47 - Expansion.pdf",
+    "title": "Expansion",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Thermal expansion",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Expansion",
+      "Thermal expansion",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 enrichment for thermal expansion.",
+    "originalFilename": "47 - Expansion.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Expansion.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/47%20-%20Expansion.pdf"
+    },
+    "answer": {
+      "name": "Expansion - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/47%20-%20Expansion%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/5b163445c0fb6393ae02.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/47%20-%20Expansion.pdf"
+  },
+  {
     "addedAt": "2026-11-14T14:04:15Z",
     "id": "github:uploads/science/Assignments_Collection/Junior Science 2 - Tectonics/Student_Resources/Science/Year 8/Earth and Space Sciences/Fossil Fuels/Year 8 - Earth and Space Sciences - About Fossil Fuels - Worksheet.pdf",
     "title": "About Fossil Fuels",
@@ -435802,6 +438724,95 @@
     "previewUrl": "uploads/mathematics/Achieve%20Maths%20-%20Decimals%20and%20Fractions/1.2%20-%20Understanding%20place%20value%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/74 - Pressure.pdf",
+    "title": "Pressure",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "7",
+    "years": [
+      "7"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Pressure",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Pressure",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 7 enrichment for pressure.",
+    "originalFilename": "74 - Pressure.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Pressure.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/74%20-%20Pressure.pdf"
+    },
+    "answer": {
+      "name": "Pressure - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/74%20-%20Pressure%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/24262fa053716252e5d4.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/74%20-%20Pressure.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/20 - Drugs and health.pdf",
+    "title": "Drugs and health",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Health and disease",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Drugs and health",
+      "Health and disease",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 enrichment for health and disease. Legacy UK context. Use for general health discussion and verify any legal statements separately.",
+    "originalFilename": "20 - Drugs and health.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Drugs and health.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/20%20-%20Drugs%20and%20health.pdf"
+    },
+    "answer": {
+      "name": "Drugs and health - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/20%20-%20Drugs%20and%20health%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/fe8df747d1365745cd33.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/20%20-%20Drugs%20and%20health.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:52:04Z",
     "id": "github:uploads/science/Optimum Conditions for Enzymes.docx",
     "title": "Enzyme Activity - Optimum Conditions",
@@ -435857,6 +438868,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/0112defd388046185a9b.png",
     "previewUrl": "catalogue/previews/0112defd388046185a9b.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/22 - Fighting germs.pdf",
+    "title": "Fighting germs",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Health and disease",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Fighting germs",
+      "Health and disease",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 enrichment for health and disease.",
+    "originalFilename": "22 - Fighting germs.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Fighting germs.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/22%20-%20Fighting%20germs.pdf"
+    },
+    "answer": {
+      "name": "Fighting germs - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/22%20-%20Fighting%20germs%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/e7841fe26ca2981055cf.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/22%20-%20Fighting%20germs.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
@@ -435916,6 +438972,51 @@
     "previewUrl": "catalogue/previews/b8e6947e48707be5d420.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/21 - Germs and health.pdf",
+    "title": "Germs and health",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Health and disease",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Germs and health",
+      "Health and disease",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 enrichment for health and disease.",
+    "originalFilename": "21 - Germs and health.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Germs and health.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/21%20-%20Germs%20and%20health.pdf"
+    },
+    "answer": {
+      "name": "Germs and health - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/21%20-%20Germs%20and%20health%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/ac8343e20fe80ba8e39e.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/21%20-%20Germs%20and%20health.pdf"
+  },
+  {
     "addedAt": "2026-11-13T13:19:37Z",
     "id": "github:uploads/science/Microbe Passports.docx",
     "title": "Microbe Passports",
@@ -435966,6 +439067,96 @@
     "source": "github",
     "thumbnail": "catalogue/previews/f7f5e9e0fd2749529543.png",
     "previewUrl": "catalogue/previews/f7f5e9e0fd2749529543.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/10 - Moving the body.pdf",
+    "title": "Moving the body",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Musculoskeletal system",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Moving the body",
+      "Musculoskeletal system",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 enrichment for musculoskeletal system.",
+    "originalFilename": "10 - Moving the body.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Moving the body.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/10%20-%20Moving%20the%20body.pdf"
+    },
+    "answer": {
+      "name": "Moving the body - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/10%20-%20Moving%20the%20body%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/fecfce2f9920f81becf1.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/10%20-%20Moving%20the%20body.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/19 - Respiration.pdf",
+    "title": "Respiration",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Cellular respiration",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Respiration",
+      "Cellular respiration",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 enrichment for cellular respiration.",
+    "originalFilename": "19 - Respiration.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Respiration.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/19%20-%20Respiration.pdf"
+    },
+    "answer": {
+      "name": "Respiration - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/19%20-%20Respiration%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/074b6a0bd01b90514e79.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/19%20-%20Respiration.pdf"
   },
   {
     "addedAt": "2026-11-13T11:02:27Z",
@@ -441865,6 +445056,185 @@
     "previewUrl": "uploads/humanities-and-social-sciences/Achieve%21%20-%20Achieve%21%20History%20The%20Vikings/Worksheets/04%20-%20Who%20were%20the%20Vikings%20%28book%20p%2010%29.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/66 - Electrical resistance.pdf",
+    "title": "Electrical resistance",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Electrical resistance",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Electrical resistance",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 enrichment for electrical resistance.",
+    "originalFilename": "66 - Electrical resistance.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Electrical resistance.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/66%20-%20Electrical%20resistance.pdf"
+    },
+    "answer": {
+      "name": "Electrical resistance - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/66%20-%20Electrical%20resistance%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/05e13548b4aba7ea7f4d.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/66%20-%20Electrical%20resistance.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/68 - Electromagnets.pdf",
+    "title": "Electromagnets",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Electromagnetism",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Electromagnets",
+      "Electromagnetism",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 enrichment for electromagnetism.",
+    "originalFilename": "68 - Electromagnets.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Electromagnets.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/68%20-%20Electromagnets.pdf"
+    },
+    "answer": {
+      "name": "Electromagnets - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/68%20-%20Electromagnets%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/aaae6211a4206a67c0db.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/68%20-%20Electromagnets.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/87 - Energy resources.pdf",
+    "title": "Energy resources",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Energy resources and electricity",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Energy resources",
+      "Energy resources and electricity",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 enrichment for energy resources and electricity.",
+    "originalFilename": "87 - Energy resources.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Energy resources.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/87%20-%20Energy%20resources.pdf"
+    },
+    "answer": {
+      "name": "Energy resources - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/87%20-%20Energy%20resources%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/e7918ab737bf86d52b70.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/87%20-%20Energy%20resources.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/89 - Generating electricity.pdf",
+    "title": "Generating electricity",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Energy resources and electricity",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Generating electricity",
+      "Energy resources and electricity",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 enrichment for energy resources and electricity. The diagrams depict turbine-driven generation. Photovoltaic cells generate electricity directly from light.",
+    "originalFilename": "89 - Generating electricity.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Generating electricity.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/89%20-%20Generating%20electricity.pdf"
+    },
+    "answer": {
+      "name": "Generating electricity - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/89%20-%20Generating%20electricity%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/44686cc52cd368ba3bb8.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/89%20-%20Generating%20electricity.pdf"
+  },
+  {
     "addedAt": "2026-11-14T14:04:15Z",
     "id": "github:uploads/science/Assignments_Collection/Junior Science 8 - Energy and Matter/Student_Resources/Science/Years 7-10/Physical Sciences/Energy and Heat Transfer/Years 7-10 - Physical Sciences - The Three Laws of Thermodynamics - Worksheet.pdf",
     "title": "The Three Laws of Thermodynamics",
@@ -441926,6 +445296,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/bc8942266cf3fcca0e0a.png",
     "previewUrl": "uploads/science/Assignments_Collection/Junior%20Science%208%20-%20Energy%20and%20Matter/Student_Resources/Science/Years%207-10/Physical%20Sciences/Energy%20and%20Heat%20Transfer/Years%207-10%20-%20Physical%20Sciences%20-%20The%20Three%20Laws%20of%20Thermodynamics%20-%20Worksheet.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Physical Processes/Worksheets/69 - Uses of electromagnets.pdf",
+    "title": "Uses of electromagnets",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "8",
+    "years": [
+      "8"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Physical Sciences",
+    "topic": "Electromagnetism",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Uses of electromagnets",
+      "Electromagnetism",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 8 enrichment for electromagnetism.",
+    "originalFilename": "69 - Uses of electromagnets.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Uses of electromagnets.pdf",
+      "url": "uploads/science/Physical%20Processes/Worksheets/69%20-%20Uses%20of%20electromagnets.pdf"
+    },
+    "answer": {
+      "name": "Uses of electromagnets - Answers.pdf",
+      "url": "uploads/science/Physical%20Processes/Answers/69%20-%20Uses%20of%20electromagnets%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/ed74b742d9d942009baf.png",
+    "previewUrl": "uploads/science/Physical%20Processes/Worksheets/69%20-%20Uses%20of%20electromagnets.pdf"
   },
   {
     "addedAt": "2026-11-13T12:16:16Z",
@@ -453534,6 +456949,50 @@
     "previewUrl": "uploads/science/extra-worksheets/biological-sciences/beyond-monohybrid-inheritance/Year%2010%20-%20Biological%20Sciences%20-%20Incomplete%20Dominance%20and%20Co-dominance%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Life Processes and Living Things/Worksheets/31 - Selective breeding.pdf",
+    "title": "Selective breeding",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Biological Sciences",
+    "topic": "Selective breeding",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Selective breeding",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 enrichment for selective breeding.",
+    "originalFilename": "31 - Selective breeding.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Selective breeding.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/31%20-%20Selective%20breeding.pdf"
+    },
+    "answer": {
+      "name": "Selective breeding - Answers.pdf",
+      "url": "uploads/science/Life%20Processes%20and%20Living%20Things/Answers/31%20-%20Selective%20breeding%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/ca56c2acb4a88f472043.png",
+    "previewUrl": "uploads/science/Life%20Processes%20and%20Living%20Things/Worksheets/31%20-%20Selective%20breeding.pdf"
+  },
+  {
     "addedAt": "2026-11-13T13:19:37Z",
     "id": "github:uploads/science/worksheet sex linked crosses 2009.pdf",
     "title": "Sex Linked Crosses 2009",
@@ -453705,6 +457164,96 @@
     "previewUrl": "catalogue/previews/039804bd086e02139245.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/63 - Acid rain.pdf",
+    "title": "Acid rain",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Acids and the environment",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Acid rain",
+      "Acids and the environment",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 enrichment for acids and the environment.",
+    "originalFilename": "63 - Acid rain.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Acid rain.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/63%20-%20Acid%20rain.pdf"
+    },
+    "answer": {
+      "name": "Acid rain - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/63%20-%20Acid%20rain%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/1c8c4934e61e0272ea69.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/63%20-%20Acid%20rain.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/53 - Burning.pdf",
+    "title": "Burning",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Combustion and chemical reactions",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Burning",
+      "Combustion and chemical reactions",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 enrichment for combustion and chemical reactions.",
+    "originalFilename": "53 - Burning.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Burning.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/53%20-%20Burning.pdf"
+    },
+    "answer": {
+      "name": "Burning - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/53%20-%20Burning%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/daa27051d100483a6f78.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/53%20-%20Burning.pdf"
+  },
+  {
     "addedAt": "2026-11-13T11:02:27Z",
     "id": "github:uploads/science/extra-worksheets/chemical-sciences/chemical-calculations/Year 10 - Chemical Sciences - Chemical Calculations and Formula Mass - Worksheet.pdf",
     "title": "Chemical Calculations and Formula Mass",
@@ -453829,6 +457378,96 @@
     "previewUrl": "uploads/science/Worksheets/Chemistry/Senior%20Chemistry%20Exam%20Skills%202/Cyclic%20Hydrocarbons%20-%20Worksheet.pdf"
   },
   {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/58 - Displacement reactions.pdf",
+    "title": "Displacement reactions",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Reactivity and displacement",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Displacement reactions",
+      "Reactivity and displacement",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 enrichment for reactivity and displacement.",
+    "originalFilename": "58 - Displacement reactions.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Displacement reactions.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/58%20-%20Displacement%20reactions.pdf"
+    },
+    "answer": {
+      "name": "Displacement reactions - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/58%20-%20Displacement%20reactions%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/70bc8e83b53a8bb1507b.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/58%20-%20Displacement%20reactions.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/56 - Energy from chemical reactions.pdf",
+    "title": "Energy from chemical reactions",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Energy changes in reactions",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Energy from chemical reactions",
+      "Energy changes in reactions",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 enrichment for energy changes in reactions.",
+    "originalFilename": "56 - Energy from chemical reactions.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Energy from chemical reactions.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/56%20-%20Energy%20from%20chemical%20reactions.pdf"
+    },
+    "answer": {
+      "name": "Energy from chemical reactions - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/56%20-%20Energy%20from%20chemical%20reactions%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/1a5e5301f25676aa1430.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/56%20-%20Energy%20from%20chemical%20reactions.pdf"
+  },
+  {
     "addedAt": "2026-11-13T12:52:04Z",
     "id": "github:uploads/science/WS Energy from chemical reactions.pdf",
     "title": "Energy from Chemical Reactions",
@@ -453884,6 +457523,51 @@
     "source": "github",
     "thumbnail": "catalogue/previews/f8dbfa68e4cfda4d4617.png",
     "previewUrl": "uploads/science/WS%20Energy%20from%20chemical%20reactions.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/55 - Harmful chemical reactions.pdf",
+    "title": "Harmful chemical reactions",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Combustion and chemical reactions",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Harmful chemical reactions",
+      "Combustion and chemical reactions",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 enrichment for combustion and chemical reactions.",
+    "originalFilename": "55 - Harmful chemical reactions.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Harmful chemical reactions.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/55%20-%20Harmful%20chemical%20reactions.pdf"
+    },
+    "answer": {
+      "name": "Harmful chemical reactions - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/55%20-%20Harmful%20chemical%20reactions%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/245e94fe751c12d06d74.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/55%20-%20Harmful%20chemical%20reactions.pdf"
   },
   {
     "addedAt": "2026-11-14T20:01:39Z",
@@ -454485,6 +458169,96 @@
     "source": "github",
     "thumbnail": "catalogue/previews/86ee510d3f7fc314b272.png",
     "previewUrl": "uploads/science/Data%20Interpretation/Chemistry/Interpreting%20Data%20in%20Senior%20Chemistry/Organic%20chemistry%20II%20Boiling%20points%20of%20some%20organic%20compounds%20-%20Data%20Interpretation.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/54 - Products from chemical reactions.pdf",
+    "title": "Products from chemical reactions",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Combustion and chemical reactions",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Products from chemical reactions",
+      "Combustion and chemical reactions",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 enrichment for combustion and chemical reactions.",
+    "originalFilename": "54 - Products from chemical reactions.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Products from chemical reactions.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/54%20-%20Products%20from%20chemical%20reactions.pdf"
+    },
+    "answer": {
+      "name": "Products from chemical reactions - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/54%20-%20Products%20from%20chemical%20reactions%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/455e0fd74f4ef9cac9e2.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/54%20-%20Products%20from%20chemical%20reactions.pdf"
+  },
+  {
+    "addedAt": "2026-12-03T09:18:40Z",
+    "id": "github:uploads/science/Materials and Their Properties/Worksheets/57 - Reactivity of metals.pdf",
+    "title": "Reactivity of metals",
+    "publisher": "Uncredited source",
+    "publisherCategory": "Uncredited source",
+    "resourceTypes": [
+      "Worksheet"
+    ],
+    "reviewStatus": "Reviewed",
+    "year": "10",
+    "years": [
+      "10"
+    ],
+    "area": "Science",
+    "subject": "Science",
+    "pathway": "",
+    "unit": "",
+    "strand": "Chemical Sciences",
+    "topic": "Reactivity and displacement",
+    "supportingTopic": "",
+    "collection": "extra",
+    "description": "",
+    "keywords": [
+      "Reactivity of metals",
+      "Reactivity and displacement",
+      "Life Processes and Living Things"
+    ],
+    "searchText": "",
+    "curriculumSource": "SCSA Western Australian Curriculum Science P–10 (2026)",
+    "classificationNote": "Year 10 enrichment for reactivity and displacement. Use the results as supplied data for interpretation. The diagrams depict specialist school laboratory demonstrations.",
+    "originalFilename": "57 - Reactivity of metals.pdf",
+    "resourceType": "Worksheet",
+    "worksheet": {
+      "name": "Reactivity of metals.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/57%20-%20Reactivity%20of%20metals.pdf"
+    },
+    "answer": {
+      "name": "Reactivity of metals - Answers.pdf",
+      "url": "uploads/science/Materials%20and%20Their%20Properties/Answers/57%20-%20Reactivity%20of%20metals%20-%20Answers.pdf"
+    },
+    "source": "github",
+    "thumbnail": "catalogue/previews/2f6029c408ba434348cc.png",
+    "previewUrl": "uploads/science/Materials%20and%20Their%20Properties/Worksheets/57%20-%20Reactivity%20of%20metals.pdf"
   },
   {
     "addedAt": "2026-11-13T12:52:04Z",
