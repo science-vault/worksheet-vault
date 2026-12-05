@@ -1,0 +1,174 @@
+"""Review the explicitly listed December worksheet PDFs during the catalogue build."""
+from concurrent.futures import ThreadPoolExecutor
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+
+AREAS = {
+    'english': 'English', 'health-and-physical-education': 'Health and Physical Education',
+    'humanities-and-social-sciences': 'Humanities and Social Sciences', 'languages': 'Languages',
+    'mathematics': 'Mathematics', 'science': 'Science', 'technologies': 'Technologies',
+    'the-arts': 'The Arts',
+}
+MATH_SOURCE = 'SCSA Mathematics Years 7–10 Scope and Sequence (2026)'
+SCIENCE_SOURCE = 'SCSA Science Years 7–10 Scope and Sequence (2026)'
+NUMBER = 'Number and Algebra'
+GEOMETRY = 'Measurement and Geometry'
+STATISTICS = 'Probability and Statistics'
+CHEMISTRY = 'Chemical Sciences'
+EARTH = 'Earth and Space Sciences'
+MATH_RULES = (
+    (r'systems of equations|simultaneous equations', '10', NUMBER, 'Simultaneous Linear Equations'),
+    (r'quadratic equations|quadratics factoring|quadratic formula', '10', NUMBER, 'Solving Quadratic Equations'),
+    (r'pythagor', '8', GEOMETRY, 'Pythagoras’ Theorem'),
+    (r'stem and leaf|stem and-leaf|outliers', '8', STATISTICS, 'Data Displays and Outliers'),
+    (r'mean median|mean mode|mean, median|mean, mode', '7', STATISTICS, 'Mean, Median, Mode and Range'),
+    (r'geometry (?:identify|naming|comsup) angles?|complementary.*supplementary|angles.*parallel lines', '7', GEOMETRY, 'Shapes, Angles and Geometric Constructions'),
+    (r'integers (?:0[346]|multiplication|division|all)|negative fractions', '8', NUMBER, 'Operations with Rational Numbers'),
+    (r'integers (?:0[125]|addition|subtraction|compare|order)', '7', NUMBER, 'Integers and the Number Line'),
+    (r'linear equations.*(?:combining terms|both sides)|variables on both sides', '8', NUMBER, 'Linear Equations'),
+    (r'linear equations.*(?:one step|two step)', '7', NUMBER, 'Linear Equations'),
+    (r'order (?:\d+ ?)?fractions|compare fractions', '7', NUMBER, 'Comparing Fractions and Rational Numbers'),
+)
+SCIENCE_RULES = (
+    (r'eclipses?', '7', EARTH, 'Earth, Sun and Moon'),
+    (r'rate of (?:a )?reaction|reaction rates?', '10', CHEMISTRY, 'Rates of Reaction'),
+    (r'balancing chemical equations', '9', CHEMISTRY, 'Chemical Equations'),
+    (r'periodic trends|mendeleev', '9', CHEMISTRY, 'Periodic Table'),
+    (r'covalent bonding|covalent structure|structure and bonding|spot the bonding', '10', CHEMISTRY, 'Chemical Bonding'),
+    (r'acids and bases student', '10', CHEMISTRY, 'Patterns of Chemical Reactions'),
+    (r'representing elements and compounds|understanding of atoms molecules and elements', '8', CHEMISTRY, 'Elements and Compounds'),
+)
+EXTRA_RULES = {
+    'Mathematics': (
+        (r'fraction|decimal|percent|integer|multipli|divis|money|coin|addition|subtraction|rounding|number|place value|arithmetic', NUMBER, 'Number Skills'),
+        (r'algebra|equation|expression|polynomial|quadratic|factoring', NUMBER, 'Algebra Practice'),
+        (r'geometry|angle|circle|metric|perimeter|area|volume|shape|measurement', GEOMETRY, 'Measurement and Geometry Practice'),
+        (r'probability|spinner|plots?|data', STATISTICS, 'Probability and Statistics Practice'),
+    ),
+    'English': (
+        (r'characteri[sz]ation|theme|poetry|poem|figurative|simile|metaphor', 'Literature', 'Literary Analysis'),
+        (r'grammar|punctuation|sentence|noun|adjective|verb|spelling|vocabulary', 'Language', 'Grammar and Vocabulary'),
+        (r'writing|persua|essay', 'Literacy', 'Writing'),
+        (r'comprehension|inferences?|main idea|reading|context clues', 'Literacy', 'Reading Comprehension'),
+    ),
+    'Science': (
+        (r'atom|metallic|bond|titration|organic|acid|ph |mole|equilibrium|electrolysis|polymer', CHEMISTRY, 'Chemistry Practice'),
+        (r'planet|astronomy|atmospher|space|cryosphere|ozone|heat dome|energy budget', EARTH, 'Earth and Space Science Practice'),
+    ),
+}
+LANGUAGES = ('French', 'German', 'Indonesian', 'Italian', 'Japanese', 'Mandarin', 'Spanish', 'Chinese', 'Korean')
+MATCH_TASK = re.compile(r'\b(?:students? (?:will|should|must|can)|calculate|explain|solve|identify|describe|compare|complete|write|draw|circle|worksheet|exercises?|questions?|activities|match|answer key|true or false)\b|[=?]', re.I)
+NON_WORKSHEET = re.compile(r'worksheet pack|deed of consent|teacher.s notes|teacher handbook|interpretive guide|lesson plan|online learning resource|answer sheet template', re.I)
+ANSWER_SUFFIX = re.compile(r'\s*(?:teacher answers?|answer keys?|answer sheets?|solutions|answers)\s*$', re.I)
+
+def clean_title(path):
+    title = re.sub(r'\s+[0-9a-f]{7}$', '', path.stem, flags=re.I)
+    return re.sub(r'\s+', ' ', re.sub(r'[_-]+', ' ', title)).strip()
+
+def placement(area, title, text):
+    label = title.lower()
+    if area == 'Mathematics':
+        rules, source = MATH_RULES, MATH_SOURCE
+    elif area == 'Science':
+        rules, source = SCIENCE_RULES, SCIENCE_SOURCE
+        if re.search(r'atomic structure|atom model|atom structure|structure of the atom|atoms and ions', label):
+            if re.search(r'atomic number|mass number|isotope|electron shells?', text, re.I):
+                return area, '9', CHEMISTRY, 'Atomic Structure', SCIENCE_SOURCE
+            if re.search(r'protons?|neutrons?|electrons?', text, re.I):
+                return area, '8', CHEMISTRY, 'Atoms, Elements and Compounds', SCIENCE_SOURCE
+    else:
+        rules, source = (), ''
+    for pattern, year, strand, topic in rules:
+        if re.search(pattern, label):
+            return area, year, strand, topic, source
+    for pattern, strand, topic in EXTRA_RULES.get(area, ()):
+        if re.search(pattern, label):
+            return area, '', strand, topic, ''
+    subject = area
+    if area == 'Languages':
+        subject = next((language for language in LANGUAGES if re.search(r'\b' + language + r'\b', title, re.I)), area)
+    elif area == 'Humanities and Social Sciences':
+        for pattern, name in ((r'econom|inflation|market|budget', 'Economics and Business'),
+                              (r'ballot|electorat|election|human rights|democra', 'Civics and Citizenship'),
+                              (r'museum|histor|heritage', 'History')):
+            if re.search(pattern, label):
+                subject = name
+                break
+    elif area == 'The Arts' and re.search(r'art|paint|drawing|renaissance|photograph', label):
+        subject = 'Visual Arts'
+    return subject, '', 'Extra Worksheets', subject + ' Practice', ''
+
+def inspect(root, relative):
+    path = root / relative
+    title = clean_title(path)
+    digest = hashlib.sha256(path.read_bytes()).hexdigest()[:20]
+    if NON_WORKSHEET.search(title):
+        return relative, dict(hash=digest, included=False, qualityNote='Teacher material, template or multi-resource pack held for separate review.')
+    try:
+        extracted = subprocess.run(
+            ['pdftotext', '-f', '1', '-l', '4', '-layout', str(path), '-'],
+            capture_output=True, check=True, timeout=30,
+        ).stdout.decode('utf-8', errors='replace')
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+        return relative, dict(hash=digest, included=False, qualityNote='PDF did not pass text extraction. Visual review required.')
+    text = re.sub(r'\s+', ' ', extracted).strip()
+    if len(text) < 75 or not MATCH_TASK.search(text):
+        return relative, dict(hash=digest, included=False, qualityNote='Worksheet task could not be confirmed from the first four pages. Visual review required.')
+    area = AREAS[Path(relative).parts[1]]
+    subject, year, strand, topic, source = placement(area, title, text)
+    if year == '10' and topic in {'Solving Quadratic Equations', 'Simultaneous Linear Equations'}:
+        note = 'Topic practice supporting Year 10 content, including optional algebraic methods where applicable.'
+    elif year:
+        note = 'Topic-level placement based on worksheet content and the SCSA scope and sequence.'
+    else:
+        note = 'Supplementary practice. A specific SCSA year has not been assigned.'
+    answer = bool(ANSWER_SUFFIX.search(title))
+    title = ANSWER_SUFFIX.sub('', title).strip() if answer else title
+    contains_answers = not answer and re.search(r'answer (?:key|page)|math-drills.com.*?answers', text, re.I)
+    if contains_answers:
+        note += ' The original PDF includes an answer section.'
+    return relative, dict(hash=digest, included=True, title=title,
+                          area=area, subject=subject, strand=strand, topic=topic, year=year,
+                          years=[year] if year else [], collection='curriculum' if year else 'extra',
+                          classificationNote=note, curriculumSource=source,
+                          searchText=text[:850], resourceType='Answer Key' if answer else 'Worksheet',
+                          resourceTypes=['Answer Key'] if answer else ['Worksheet'], isAnswer=answer,
+                          reviewStatus='Screened', useOriginalPreview=True,
+                          downloadName=path.name)
+
+def review(root, existing):
+    manifest = root / 'catalogue' / 'reviewed-uploads' / '2026-12-05-paths.txt'
+    batch_path = root / 'catalogue' / 'metadata-batches' / 'zz-2026-12-05-reviewed.json'
+    if not manifest.exists() or batch_path.exists():
+        return
+    paths = [path for path in manifest.read_text().splitlines()
+             if path not in existing and (root / path).is_file()]
+    hashes = {metadata['hash'] for metadata in existing.values()
+              if metadata.get('included') and metadata.get('hash')}
+    batch = {}
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for path, metadata in pool.map(lambda path: inspect(root, path), paths):
+            digest = metadata['hash']
+            if metadata['included'] and digest in hashes:
+                metadata.update(included=False, qualityNote='Byte-identical duplicate of another included resource.')
+            if metadata['included']:
+                hashes.add(digest)
+            batch[path] = metadata
+    groups = {}
+    for path, metadata in batch.items():
+        if not metadata['included']:
+            continue
+        key = (metadata['area'], re.sub(r'\s+worksheet$', '', metadata['title'], flags=re.I).casefold())
+        groups.setdefault(key, []).append((path, metadata))
+    for entries in groups.values():
+        keys = [path for path, metadata in entries if metadata['isAnswer']]
+        students = [path for path, metadata in entries if not metadata['isAnswer']]
+        if len(keys) == len(students) == 1:
+            for _, metadata in entries:
+                metadata.update(pairId=students[0], answerPath=keys[0])
+    batch_path.write_text(json.dumps(batch, ensure_ascii=False, separators=(',', ':')) + '\n')
+    existing.update(batch)
+    print(f'December upload review: {len(batch)} checked, {sum(row["included"] for row in batch.values())} included.')

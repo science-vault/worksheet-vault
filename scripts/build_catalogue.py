@@ -24,6 +24,8 @@ if NAMES_FILE.exists():
  for path,naming in json.loads(NAMES_FILE.read_text()).items():
   if path in META and META[path].get('hash')==naming.get('hash'):
    META[path].update({k:naming[k] for k in ('title','downloadName')})
+from review_december_uploads import review
+
 STOP=set('the and for are with this that from your you name date class worksheet what which how when where these they have will into using their each write answer answers students student page year science biological sciences question questions following below above activity sheet not can all has was were its use one two three www com https http org pdf doc school label labels john wiley sons australia workbook chapter copyright'.split())
 def url(p):return '/'.join(quote(s,safe='') for s in p.relative_to(ROOT).parts)
 def digest(p):return hashlib.sha256(p.read_bytes()).hexdigest()[:20]
@@ -81,6 +83,7 @@ def write_pages_config(rows, withheld):
  (ROOT/'_config.yml').write_text(config)
 
 def main():
+ review(ROOT, META)
  dates_file=ROOT/'catalogue/resource-added-dates.json'
  added_dates=json.loads(dates_file.read_text()) if dates_file.exists() else {}
  indexed_at=datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00','Z')
@@ -115,6 +118,9 @@ def main():
   rows.append(dict(addedAt=resource_added_date(e['path'],e['h'],added_dates,indexed_at),id='github:'+e['path'],title=m['title']+(' - Answer Key'if m.get('isAnswer')else ''),publisher=m.get('publisher','Uncredited source'),publisherCategory=m.get('publisherCategory','Uncredited source'),resourceTypes=m.get('resourceTypes',['Worksheet']),reviewStatus=m.get('reviewStatus','Reviewed'),year=m.get('year','7–10'),years=m.get('years',[m.get('year','')]),area=m.get('area','Science'),subject=m.get('subject','Science'),pathway=m.get('pathway',''),unit=m.get('unit',''),strand=m.get('strand','Extra Worksheets'),topic=m.get('topic','Extra Worksheets'),supportingTopic=m.get('supportingTopic',''),collection=m.get('collection','extra'),description=m.get('description',''),keywords=kws,searchText=text[:60000],curriculumSource=m.get('curriculumSource',''),classificationNote=m.get('classificationNote',''),originalFilename=Path(m.get('originalPath',e['path'])).name,resourceType=m.get('resourceType','Worksheet'),worksheet=dict(name=m.get('downloadName',e['p'].name),url=url(e['p'])),answer=dict(name=answer['meta'].get('downloadName',answer['p'].name),url=url(answer['p']))if answer else None,source='github',_entry=e))
  def render(row):
   e=row.pop('_entry')
+  if e['meta'].get('useOriginalPreview'):
+   row['previewUrl']=url(e['p'])
+   return row
   try:row.update(document_assets(e['p'],e['h']))
   except Exception as exc:
    failures.append(dict(path=e['path'],error=str(exc)))

@@ -26,9 +26,10 @@ header{padding:14px 24px}main{width:100%;max-width:none;padding:22px 24px 36px}.
 <button type="button" class="secondary" id="curriculumMapView" aria-pressed="false" aria-controls="curriculumPanel">Curriculum map</button>
 </div>
 <section id="curriculumPanel" aria-labelledby="curriculumHeading" hidden>
-<h3 id="curriculumHeading">SCSA Science curriculum</h3>
-<p class="muted">Years 7–10 · 2026 syllabus. Select a syllabus dot point to see worksheets matched by year, topic and content.</p>
+<h3 id="curriculumHeading">SCSA curriculum map</h3>
+<p class="muted">2026 WA curriculum. Science covers Years 7–10. Mathematics shows selected syllabus topics with worksheet practice.</p>
 <div class="curriculum-fields">
+<div class="filter-field"><label for="curriculumSubject">Subject</label><select id="curriculumSubject"><option>Science</option><option>Mathematics</option></select></div>
 <div class="filter-field"><label for="curriculumYear">Year</label><select id="curriculumYear"></select></div>
 <div class="filter-field"><label for="curriculumStrand">Strand or sub-strand</label><select id="curriculumStrand"></select></div>
 <div class="filter-field curriculum-point"><label for="curriculumPoint">Syllabus dot point</label><select id="curriculumPoint"></select></div>
@@ -40,7 +41,7 @@ header{padding:14px 24px}main{width:100%;max-width:none;padding:22px 24px 36px}.
 <div class="modal" id="modal"><div class="dialog"><div class="top"><h2>Add a worksheet</h2><button class="close" id="closeBtn">✕</button></div><form id="form"><div class="field"><label>Worksheet title *</label><input name="title" required maxlength="140" placeholder="e.g. Word Equations"></div><div class="formgrid"><div class="field"><label>Subject</label><select name="subject"><option>English</option><option>Mathematics</option><option>Science</option><option>History</option><option>Geography</option><option>Civics and Citizenship</option><option>Economics and Business</option><option>Health Education</option><option>Physical Education</option><option>Design and Technologies</option><option>Digital Technologies</option><option>Dance</option><option>Drama</option><option>Media Arts</option><option>Music</option><option>Visual Arts</option><option>Chinese</option><option>French</option><option>German</option><option>Indonesian</option><option>Italian</option><option>Japanese</option><option>Korean</option><option>Auslan</option><option>Accounting and Finance</option><option>Ancient History</option><option>Applied Information Technology</option><option>Biology</option><option>Business Management and Enterprise</option><option>Chemistry</option><option>Chinese</option><option>Computer Science</option><option>Dance</option><option>Design</option><option>Drama</option><option>Earth and Environmental Science</option><option>Economics</option><option>Engineering Studies</option><option>English</option><option>English as an Additional Language or Dialect</option><option>Food Science and Technology</option><option>French</option><option>Geography</option><option>German</option><option>Health Studies</option><option>Human Biology</option><option>Indonesian</option><option>Integrated Science</option><option>Italian</option><option>Japanese</option><option>Literature</option><option>Materials Design and Technology</option><option>Mathematics Applications</option><option>Mathematics Essential</option><option>Mathematics Foundation</option><option>Mathematics Methods</option><option>Mathematics Specialist</option><option>Media Production and Analysis</option><option>Modern History</option><option>Music</option><option>Other SCSA languages</option><option>Physical Education Studies</option><option>Physics</option><option>Politics and Law</option><option>Visual Arts</option><option>Other Languages</option></select></div><div class="field"><label>Year level</label><select name="year"><option>7</option><option>8</option><option>9</option><option selected>10</option><option>11</option><option>12</option></select></div><div class="field"><label>Learning area</label><select name="area" id="areaSelect"></select></div><div class="field"><label>Senior secondary pathway (Years 11–12)</label><select name="pathway"><option value="">Years 7–10 / not applicable</option><option>ATAR</option><option>General</option><option>Foundation</option><option>Preliminary</option><option>VET / endorsed programs</option></select></div><div class="field"><label>Strand</label><select name="strand" id="topicSelect"></select></div></div><div class="field"><label>Topic / subtopic</label><input name="topic" id="topicInput" placeholder="e.g. Chemical reactions, ecosystems, persuasive writing"></div><div class="field"><label>Suggested repository folder (for publishing shared files)</label><input id="folderPath" readonly aria-label="Suggested repository folder"></div><div class="field"><label for="keywordsInput">Keywords (comma separated)</label><input id="keywordsInput" name="keywords" placeholder="e.g. ecosystems, food chains, producers"></div><div class="field"><label>Description / preview text</label><textarea name="description" rows="4" placeholder="Worksheet instructions or questions"></textarea></div><div class="formgrid"><div class="field"><label>Worksheet file (PDF, DOCX, TXT)</label><input type="file" name="worksheet" accept=".pdf,.doc,.docx,.txt"></div><div class="field"><label>Answer key (optional)</label><input type="file" name="answer" accept=".pdf,.doc,.docx,.txt"></div></div><p class="note">Uploads here are stored in this browser only. The suggested repository folder is for manually publishing files; this form cannot upload to GitHub. Large files may exceed browser storage limits.</p><button type="submit">Save worksheet</button></form></div></div><div class="modal" id="previewModal" role="dialog" aria-modal="true" aria-labelledby="previewTitle"><div class="dialog preview-dialog"><div class="top"><h2 id="previewTitle">Preview</h2><button class="close" id="previewClose">✕</button></div><div class="preview" id="previewText"></div></div></div>
 <script type="module">
 import { organiseWorksheets, worksheetYears, worksheetQuery, worksheetScore } from "./worksheet-catalogue.mjs?v=1";
-import { curriculumPoints, matchesCurriculumPoint } from "./curriculum-map.mjs";
+import { curriculumPoints, matchesCurriculumPoint } from "./curriculum-map.mjs?v=2";
 function folderSlug(s){return String(s||'general').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'general'}
 function updateFolderPath(){const form=document.getElementById('form');const area=folderSlug(form.elements.area.value);const subject=folderSlug(form.elements.subject.value);const year=form.elements.year.value;const pathway=folderSlug(form.elements.pathway.value||"course-not-selected");const strand=folderSlug(form.elements.strand.value);const topic=folderSlug(form.elements.topic.value||"general");document.getElementById('folderPath').value=Number(year)>=11?`uploads/senior-secondary/year-${year}/${pathway}/${area}/${subject}/unit-or-topic/${strand}/${topic}/worksheets/`:`uploads/${area}/${subject}/year-${year}/${strand}/${topic}/worksheets/`}
 document.getElementById('form').addEventListener('input',updateFolderPath);document.getElementById('form').addEventListener('change',updateFolderPath);updateFolderPath();
@@ -139,10 +140,14 @@ function refreshHierarchy(){
 function renderTypeCounts(){const counts=new Map();for(const resource of data){const type=resource.resourceType||(resource.resourceTypes||[])[0]||'Worksheet';if(/answer[ -]?key/i.test(type))continue;counts.set(type,(counts.get(type)||0)+1)}$('typeCounts').innerHTML=[...counts].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([type,count])=>`<div class="type-count"><span>${safe(type)}</span><strong>${count.toLocaleString()}</strong></div>`).join('');const chosen=$('resourceTypeFilter').value;const tagCounts=new Map();for(const resource of data)for(const type of new Set(resource.resourceTypes?.length?resource.resourceTypes:[resource.resourceType||'Worksheet']))tagCounts.set(type,(tagCounts.get(type)||0)+1);$('resourceTypeFilter').innerHTML='<option value="">All resource types ('+data.length.toLocaleString()+')</option>'+[...tagCounts].sort((a,b)=>a[0].localeCompare(b[0])).map(([type,count])=>`<option value="${safe(type)}">${safe(type)}${/answer[ -]?key/i.test(type)?'':' ('+count.toLocaleString()+')'}</option>`).join('');$('resourceTypeFilter').value=tagCounts.has(chosen)?chosen:''}
 function refreshFilters(){setFilterOptions('areaFilter',Object.keys(CURRICULUM),'All learning areas');refreshHierarchy();for(const [id,values,label] of [['resourceTypeFilter',data.flatMap(x=>x.resourceTypes||[x.resourceType||'Worksheet']),'All resource types'],['publisherFilter',data.map(x=>x.publisher),'All publishers'],['publisherCategoryFilter',data.map(x=>x.publisherCategory),'All source categories']])setFilterOptions(id,values,label)}
 function clearResourceFilters(){filterIds.forEach(id=>$(id).value='')}
+function subjectCurriculumPoints() {
+  return curriculumPoints.filter(point => point.subject === $('curriculumSubject').value);
+}
+
 function refreshCurriculumPoints() {
   const year = $('curriculumYear').value;
   const strand = $('curriculumStrand').value;
-  const points = curriculumPoints.filter(point => String(point.year) === year && point.strand === strand);
+  const points = subjectCurriculumPoints().filter(point => String(point.year) === year && point.strand === strand);
   $('curriculumPoint').replaceChildren(new Option('Select a syllabus dot point', ''), ...points.map(point =>
     new Option(point.statement, point.id)));
   $('curriculumStatement').textContent = '';
@@ -150,10 +155,10 @@ function refreshCurriculumPoints() {
 
 function refreshCurriculumStrands() {
   const year = $('curriculumYear').value;
-  const strands = new Map(curriculumPoints.filter(point => String(point.year) === year)
+  const strands = new Map(subjectCurriculumPoints().filter(point => String(point.year) === year)
     .map(point => [point.strand, point.group]));
   $('curriculumStrand').replaceChildren(...Array.from(strands, ([strand, group]) =>
-    new Option(`${group} · ${strand}`, strand)));
+    new Option(group ? `${group} · ${strand}` : strand, strand)));
   refreshCurriculumPoints();
 }
 
@@ -166,9 +171,15 @@ function setCurriculumView(enabled) {
   render();
 }
 
-$('curriculumYear').replaceChildren(...[...new Set(curriculumPoints.map(point => point.year))].sort()
-  .map(year => new Option(`Year ${year}`, year)));
-refreshCurriculumStrands();
+function refreshCurriculumYears() {
+  const previous = $('curriculumYear').value;
+  const years = [...new Set(subjectCurriculumPoints().map(point => point.year))].sort((a, b) => a - b);
+  $('curriculumYear').replaceChildren(...years.map(year => new Option(`Year ${year}`, year)));
+  if (years.includes(Number(previous))) $('curriculumYear').value = previous;
+  refreshCurriculumStrands();
+}
+refreshCurriculumYears();
+$('curriculumSubject').onchange = () => { refreshCurriculumYears(); render(); };
 $('curriculumMapView').onclick = () => setCurriculumView(true);
 $('worksheetFiltersView').onclick = () => setCurriculumView(false);
 $('curriculumYear').onchange = () => { refreshCurriculumStrands(); render(); };
