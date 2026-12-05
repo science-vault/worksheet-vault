@@ -654,6 +654,7 @@ const source = [
 
 const mathematics = [
   [7, 'Number and Algebra', 'Compare and order fractions and other rational numbers.', 'Comparing Fractions and Rational Numbers'],
+  [7, 'Number and Algebra', 'Convert between fractions, decimals and percentages.', 'Fractions, Decimals and Percentages'],
   [7, 'Number and Algebra', 'Add and subtract integers, including negative integers.', 'Integers and the Number Line'],
   [7, 'Number and Algebra', 'Solve linear equations in one or two steps.', 'Linear Equations'],
   [7, 'Measurement and Geometry', 'Name angles and use angle relationships to solve problems.', 'Shapes, Angles and Geometric Constructions'],
