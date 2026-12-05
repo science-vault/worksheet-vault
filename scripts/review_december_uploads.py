@@ -33,6 +33,9 @@ MATH_RULES = (
     (r'order (?:\d+ ?)?fractions|compare fractions', '7', NUMBER, 'Comparing Fractions and Rational Numbers'),
 )
 SCIENCE_RULES = (
+    (r'igneous rocks|sedimentary rocks', '8', EARTH, 'Rocks and the Rock Cycle'),
+    (r'convergent and divergent boundaries', '8', EARTH, 'Plate Tectonics'),
+    (r'parallel and series circuits|series and parallel circuits', '8', 'Physical Sciences', 'Electrical Circuits'),
     (r'metamorphic rocks|rock testing sorting', '8', EARTH, 'Rocks and the Rock Cycle'),
     (r'energy stores transfers', '8', 'Physical Sciences', 'Energy Transfers and Transformations'),
     (r'forces motion', '7', 'Physical Sciences', 'Forces and Motion'),

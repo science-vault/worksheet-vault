@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Index committed worksheets, using upload review manifests and retaining cached previews."""
+"""Index committed worksheets, retaining reviewed SCSA placements and cached previews."""
 import collections,concurrent.futures,hashlib,json,re,subprocess,tempfile
 from datetime import datetime,timezone
 from pathlib import Path
@@ -25,6 +25,7 @@ if NAMES_FILE.exists():
   if path in META and META[path].get('hash')==naming.get('hash'):
    META[path].update({k:naming[k] for k in ('title','downloadName')})
 from review_december_uploads import review
+from worksheet_titles import apply_catalogue_titles
 
 STOP=set('the and for are with this that from your you name date class worksheet what which how when where these they have will into using their each write answer answers students student page year science biological sciences question questions following below above activity sheet not can all has was were its use one two three www com https http org pdf doc school label labels john wiley sons australia workbook chapter copyright'.split())
 def url(p):return '/'.join(quote(s,safe='') for s in p.relative_to(ROOT).parts)
@@ -128,6 +129,7 @@ def main():
   return row
  # Separate office profiles permit parallel conversion without locking a shared process.
  with concurrent.futures.ThreadPoolExecutor(max_workers=4)as pool:rows=list(pool.map(render,rows))
+ apply_catalogue_titles(rows)
  rows.sort(key=lambda r:(r['collection']=='extra',int(r['year'])if r['year'].isdigit()else 99,r['strand'],r['title'].lower()))
  OUTPUT.parent.mkdir(exist_ok=True,parents=True)
  if not failures:write_pages_config(rows,withheld)
