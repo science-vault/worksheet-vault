@@ -45,6 +45,21 @@ def document_assets(p,h):
    pdf.write_bytes(converted.read_bytes())
  if not image.exists():subprocess.run(['pdftoppm','-f','1','-singlefile','-scale-to','700','-png',str(pdf),str(image.with_suffix(''))],check=True,capture_output=True,timeout=90)
  return dict(thumbnail=url(image),previewUrl=url(pdf))
+def original_pdf_thumbnail(pdf, content_hash):
+ """Cache a small first-page image while retaining the original PDF for the viewer."""
+ assets=ROOT/'catalogue/previews'
+ assets.mkdir(parents=True,exist_ok=True)
+ image=assets/(content_hash+'.jpg')
+ if not image.is_file():
+  with tempfile.TemporaryDirectory(dir=assets) as temporary:
+   prefix=Path(temporary)/'page'
+   subprocess.run([
+    'pdftoppm','-f','1','-l','1','-singlefile','-scale-to','320',
+    '-jpeg','-jpegopt','quality=78,optimize=y',str(pdf),str(prefix),
+   ],check=True,capture_output=True,timeout=45)
+   prefix.with_suffix('.jpg').replace(image)
+ return url(image)
+
 def resource_added_date(path,h,dates,now):
  # A stable path retains its date after edits; the content hash carries it through renames.
  by_path=dates.setdefault('byPath',{});by_hash=dates.setdefault('byHash',{})
@@ -88,7 +103,7 @@ def main():
  dates_file=ROOT/'catalogue/resource-added-dates.json'
  added_dates=json.loads(dates_file.read_text()) if dates_file.exists() else {}
  indexed_at=datetime.now(timezone.utc).isoformat(timespec='seconds').replace('+00:00','Z')
- entries=[];failures=[];withheld=[]
+ entries=[];failures=[];thumbnail_failures=[];withheld=[]
  for p in sorted(UPLOADS.rglob('*'),key=lambda p:str(p).lower()):
   if not p.is_file()or p.suffix.lower()not in EXTENSIONS:continue
   path=p.relative_to(ROOT).as_posix();h=digest(p);m=META.get(path,{})
@@ -121,6 +136,9 @@ def main():
   e=row.pop('_entry')
   if e['meta'].get('useOriginalPreview'):
    row['previewUrl']=url(e['p'])
+   try:row['thumbnail']=original_pdf_thumbnail(e['p'],e['h'])
+   except (OSError,subprocess.SubprocessError) as exc:
+    thumbnail_failures.append(dict(path=e['path'],error=str(exc)))
    return row
   try:row.update(document_assets(e['p'],e['h']))
   except Exception as exc:
@@ -135,7 +153,7 @@ def main():
  if not failures:write_pages_config(rows,withheld)
  if not failures:dates_file.write_text(json.dumps(added_dates,indent=2,sort_keys=True)+'\n')
  OUTPUT.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+'\n')
- (ROOT/'catalogue/preview-status.json').write_text(json.dumps(dict(worksheets=len(rows),linkedAnswerKeys=len(matched),failures=failures,withheldFiles=len(withheld)),indent=2)+'\n')
+ (ROOT/'catalogue/preview-status.json').write_text(json.dumps(dict(worksheets=len(rows),linkedAnswerKeys=len(matched),failures=failures,thumbnailFailures=sorted(thumbnail_failures,key=lambda item:item["path"]),withheldFiles=len(withheld)),indent=2)+'\n')
  (ROOT/'catalogue/withheld-resources.json').write_text(json.dumps(dict(files=withheld),ensure_ascii=False,indent=2)+'\n')
  # Mark a batch complete only after every catalogue preview has validated.
  if not failures:
