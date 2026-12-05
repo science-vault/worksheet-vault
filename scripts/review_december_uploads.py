@@ -1,4 +1,5 @@
 """Review the explicitly listed December worksheet PDFs during the catalogue build."""
+from senior_uploads import attach_physics_keys, senior_metadata
 from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
@@ -122,6 +123,12 @@ def inspect(root, relative):
     except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
         return relative, dict(hash=digest, included=False, qualityNote='PDF did not pass text extraction. Visual review required.')
     text = re.sub(r'\s+', ' ', extracted).strip()
+    if Path(relative).parts[1] in {'physics', 'chemistry'} and len(text) >= 75:
+        result = senior_metadata(Path(relative), extracted)
+        result_type = 'Answer Key' if result['isAnswer'] else ('Worksheet' if MATCH_TASK.search(text) else 'Information Sheet')
+        return relative, dict(result, hash=digest, included=True, searchText=text[:1500],
+                              resourceType=result_type, resourceTypes=[result_type],
+                              reviewStatus='Screened', useOriginalPreview=True, downloadName=path.name)
     if len(text) < 75 or not MATCH_TASK.search(text):
         return relative, dict(hash=digest, included=False, qualityNote='Worksheet task could not be confirmed from the first four pages. Visual review required.')
     area = AREAS[Path(relative).parts[1]]
@@ -188,6 +195,7 @@ def review_batch(root, existing, manifest, batch_path):
         if len(keys) == len(students) == 1:
             for _, metadata in entries:
                 metadata.update(pairId=students[0], answerPath=keys[0])
+    attach_physics_keys(root, batch)
     batch_path.write_text(json.dumps(batch, ensure_ascii=False, separators=(',', ':')) + '\n')
     existing.update(batch)
     print(f'Worksheet upload review ({manifest.stem}): {len(batch)} checked, {sum(row["included"] for row in batch.values())} included.')

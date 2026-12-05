@@ -117,6 +117,7 @@ def main():
   entries.append(dict(path=path,p=p,h=h,meta=m))
  groups=collections.defaultdict(list)
  for e in entries:groups[e['meta'].get('pairId',e['path'])].append(e)
+ entries_by_path={e['path']:e for e in entries}
  rows=[];matched=set()
  for e in entries:
   m=e['meta'];group=groups[m.get('pairId',e['path'])]
@@ -124,10 +125,13 @@ def main():
   if m.get('isAnswer') and students:continue
   keys=[a for a in group if a['meta'].get('isAnswer')]
   answer=None
-  if not m.get('isAnswer')and keys and m.get('answerPath'):
-   preferred=m.get('answerPath')
-   answer=next((k for k in keys if k['path']==preferred),None) or sorted(keys,key=lambda k:(k['p'].suffix.lower()!='.pdf',k['path']))[0]
-   matched.add(answer['path'])
+  if not m.get('isAnswer') and m.get('answerPath'):
+   preferred=entries_by_path.get(m['answerPath'])
+   if preferred and preferred['meta'].get('isAnswer'):
+    answer=preferred
+   elif keys:
+    answer=sorted(keys,key=lambda k:(k['p'].suffix.lower()!='.pdf',k['path']))[0]
+   if answer:matched.add(answer['path'])
   text=m.get('searchText','')
   words=[w for w,c in collections.Counter(re.findall(r'[a-z]{4,}',text.lower())).most_common(120)if w not in STOP][:14]
   kws=list(dict.fromkeys(m.get('keywords',[])+words))[:32]
