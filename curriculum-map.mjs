@@ -652,15 +652,33 @@ const source = [
   }
 ];
 
-export const curriculumPoints = source.map(({ topics, evidence, ...point }, index) => ({
+const mathematics = [
+  [7, 'Number and Algebra', 'Compare and order fractions and other rational numbers.', 'Comparing Fractions and Rational Numbers'],
+  [7, 'Number and Algebra', 'Convert between fractions, decimals and percentages.', 'Fractions, Decimals and Percentages'],
+  [7, 'Number and Algebra', 'Add and subtract integers, including negative integers.', 'Integers and the Number Line'],
+  [7, 'Number and Algebra', 'Solve linear equations in one or two steps.', 'Linear Equations'],
+  [7, 'Measurement and Geometry', 'Name angles and use angle relationships to solve problems.', 'Shapes, Angles and Geometric Constructions'],
+  [7, 'Probability and Statistics', 'Calculate and interpret the mean, median, mode and range.', 'Mean, Median, Mode and Range'],
+  [8, 'Number and Algebra', 'Use multiplication and division with negative integers and other rational numbers.', 'Operations with Rational Numbers'],
+  [8, 'Number and Algebra', 'Solve more complex linear equations.', 'Linear Equations'],
+  [8, 'Measurement and Geometry', 'Apply Pythagoras’ theorem to find unknown lengths.', 'Pythagoras'],
+  [8, 'Probability and Statistics', 'Analyse data displays and consider how outliers affect summary measures.', 'Data Displays and Outliers'],
+  [10, 'Number and Algebra', 'Solve simultaneous linear equations, including algebraic methods (optional).', 'Simultaneous Linear Equations'],
+  [10, 'Number and Algebra', 'Solve quadratic equations using graphical or algebraic methods (optional).', 'Solving Quadratic Equations'],
+].map(([year, strand, statement, topics]) => ({
+  year, strand, statement, topics, subject: 'Mathematics',
+}));
+
+export const curriculumPoints = [...source, ...mathematics].map(({ topics, evidence, ...point }, index) => ({
   ...point,
-  id: `science-${point.year}-${index + 1}`,
+  subject: point.subject || 'Science',
+  id: `${(point.subject || 'Science').toLowerCase()}-${point.year}-${index + 1}`,
   topics: new RegExp(topics, 'i'),
   evidence: evidence ? new RegExp(`\\b(?:${evidence})`, 'i') : null
 }));
 
 export function matchesCurriculumPoint(row, point) {
-  if (row.subject !== 'Science' || (row.collection || 'curriculum') !== 'curriculum' ||
+  if (row.subject !== point.subject || (row.collection || 'curriculum') !== 'curriculum' ||
       !row.worksheet || !worksheetYears(row).includes(String(point.year))) return false;
 
   const types = row.resourceTypes?.length ? row.resourceTypes : [row.resourceType || 'Worksheet'];
