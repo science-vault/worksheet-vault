@@ -13,6 +13,7 @@ def clean_title(text):
     title = re.sub(r'\.(?:pdf|docx?|odt|rtf|txt)$', '', str(text).strip(), flags=re.I)
     title = ' '.join(title.replace('_', ' ').split())
     title = HASH_SUFFIX.sub('', title).strip()
+    title = re.sub(r'\s*\(pdf\)$', '', title, flags=re.I).strip()
     return re.sub(r'^P\d{1,3}(?:\s+\d{1,3})?\s+(?=[A-Za-z])', '', title, flags=re.I)
 
 def heading_from_text(text):
@@ -53,6 +54,12 @@ def descriptive_title(item):
     title = clean_title(item.get('title', ''))
     topic = clean_title(item.get('supportingTopic') or item.get('topic') or '')
     subject = item.get('subject') or item.get('area') or 'Classroom'
+    if GENERIC.fullmatch(title):
+        chapter = re.search(r'/Scipad/[^/]+?\s+[-–]\s+([^/]+)/', item.get('id', ''), re.I)
+        if chapter:
+            return f'{clean_title(chapter.group(1))} – {title}'
+        if title.casefold() == 'practice exam':
+            return f'{subject} Practice Exam'
     weak = not title or CODE.fullmatch(title) or GENERIC.fullmatch(title)
     if weak and title and not CODE.fullmatch(title) and topic and 'practice' not in topic.lower() and not GENERIC.fullmatch(topic):
         return f'{topic} – {title}'
