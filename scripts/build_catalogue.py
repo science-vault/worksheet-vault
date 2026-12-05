@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Index committed worksheets, retaining reviewed SCSA placements and cached previews."""
+"""Index committed worksheets, using upload review manifests and retaining cached previews."""
 import collections,concurrent.futures,hashlib,json,re,subprocess,tempfile
 from datetime import datetime,timezone
 from pathlib import Path

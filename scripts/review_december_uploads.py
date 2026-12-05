@@ -33,6 +33,10 @@ MATH_RULES = (
     (r'order (?:\d+ ?)?fractions|compare fractions', '7', NUMBER, 'Comparing Fractions and Rational Numbers'),
 )
 SCIENCE_RULES = (
+    (r'metamorphic rocks|rock testing sorting', '8', EARTH, 'Rocks and the Rock Cycle'),
+    (r'energy stores transfers', '8', 'Physical Sciences', 'Energy Transfers and Transformations'),
+    (r'forces motion', '7', 'Physical Sciences', 'Forces and Motion'),
+    (r'waves sound', '9', 'Physical Sciences', 'Sound Waves'),
     (r'eclipses?', '7', EARTH, 'Earth, Sun and Moon'),
     (r'rate of (?:a )?reaction|reaction rates?', '10', CHEMISTRY, 'Rates of Reaction'),
     (r'balancing chemical equations', '9', CHEMISTRY, 'Chemical Equations'),
@@ -60,12 +64,12 @@ EXTRA_RULES = {
     ),
 }
 LANGUAGES = ('French', 'German', 'Indonesian', 'Italian', 'Japanese', 'Mandarin', 'Spanish', 'Chinese', 'Korean')
-MATCH_TASK = re.compile(r'\b(?:students? (?:will|should|must|can)|calculate|explain|solve|identify|describe|compare|complete|write|draw|circle|worksheet|exercises?|questions?|activities|match|answer key|true or false)\b|[=?]', re.I)
+MATCH_TASK = re.compile(r'\b(?:students? (?:will|should|must|can)|find each|find the|fill in|simplify|graph each|order each|round each|subtract each|add each|multiply each|divide each|colou?r the|unjumble|tick all|tick the|calculate|explain|solve|identify|describe|compare|complete|write|draw|circle|worksheet|exercises?|questions?|activities|match|answer key|true or false)\b|[=?]', re.I)
 NON_WORKSHEET = re.compile(r'worksheet pack|deed of consent|teacher.s notes|teacher handbook|interpretive guide|lesson plan|online learning resource|answer sheet template', re.I)
 ANSWER_SUFFIX = re.compile(r'\s*(?:teacher answers?|answer keys?|answer sheets?|solutions|answers)\s*$', re.I)
 
 def clean_title(path):
-    title = re.sub(r'\s+[0-9a-f]{7}$', '', path.stem, flags=re.I)
+    title = re.sub(r'\s+[0-9a-f]{7,9}$', '', path.stem, flags=re.I)
     return re.sub(r'\s+', ' ', re.sub(r'[_-]+', ' ', title)).strip()
 
 def placement(area, title, text):
@@ -118,6 +122,14 @@ def inspect(root, relative):
     if len(text) < 75 or not MATCH_TASK.search(text):
         return relative, dict(hash=digest, included=False, qualityNote='Worksheet task could not be confirmed from the first four pages. Visual review required.')
     area = AREAS[Path(relative).parts[1]]
+    label = title
+    if area == 'Mathematics' and not re.search(r'[a-z]{5}', title, re.I):
+        headings = (line.strip() for line in extracted.splitlines())
+        heading = next((line for line in headings if re.fullmatch(
+            r"[A-Za-z][A-Za-z0-9 ,’'().–-]{7,65}", line) and not line.lower().startswith(('name', 'date'))), '')
+        if heading:
+            label = heading + ' – ' + title
+    title = label
     subject, year, strand, topic, source = placement(area, title, text)
     if year == '10' and topic in {'Solving Quadratic Equations', 'Simultaneous Linear Equations'}:
         note = 'Topic practice supporting Year 10 content, including optional algebraic methods where applicable.'
@@ -140,9 +152,13 @@ def inspect(root, relative):
                           downloadName=path.name)
 
 def review(root, existing):
-    manifest = root / 'catalogue' / 'reviewed-uploads' / '2026-12-05-paths.txt'
-    batch_path = root / 'catalogue' / 'metadata-batches' / 'zz-2026-12-05-reviewed.json'
-    if not manifest.exists() or batch_path.exists():
+    for manifest in sorted((root / 'catalogue' / 'reviewed-uploads').glob('*-paths.txt')):
+        batch_name = manifest.stem.removesuffix('-paths')
+        batch_path = root / 'catalogue' / 'metadata-batches' / f'zz-{batch_name}-reviewed.json'
+        review_batch(root, existing, manifest, batch_path)
+
+def review_batch(root, existing, manifest, batch_path):
+    if batch_path.exists():
         return
     paths = [path for path in manifest.read_text().splitlines()
              if path not in existing and (root / path).is_file()]
@@ -171,4 +187,4 @@ def review(root, existing):
                 metadata.update(pairId=students[0], answerPath=keys[0])
     batch_path.write_text(json.dumps(batch, ensure_ascii=False, separators=(',', ':')) + '\n')
     existing.update(batch)
-    print(f'December upload review: {len(batch)} checked, {sum(row["included"] for row in batch.values())} included.')
+    print(f'Worksheet upload review ({manifest.stem}): {len(batch)} checked, {sum(row["included"] for row in batch.values())} included.')
