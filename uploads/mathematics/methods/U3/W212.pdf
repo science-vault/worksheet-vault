@@ -1,0 +1,5611 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 7
+/Kids [ 4 0 R 26 0 R 30 0 R 34 0 R 36 0 R 38 0 R 40 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0
+>>
+/gRLs1 <<
+/ca 1
+>>
+>>
+/XObject <<
+/FormXob.03cecfc2622045fbb15ce4638aff479f 6 0 R
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 7 0 R
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 8 0 R
+/FormXob.e975b530158eafc4010de277080e8515 9 0 R
+>>
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+/F2-0 14 0 R
+/F3 15 0 R
+/F3-0 16 0 R
+/F4+0 17 0 R
+/F5+0 21 0 R
+/F6 25 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 9854
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .662745 .627451 rg
+n 0 756 612 36 re f*
+q
+.13 0 0 .13 25.2 761 cm
+.121569 .435294 .419608 RG
+0 0 0 rg
+/gRLs0 gs
+6 w
+n
+44 30 m
+156 30 l
+163.7392 30 170 36.2608 170 44 c
+170 156 l
+170 163.7392 163.7392 170 156 170 c
+44 170 l
+36.2608 170 30 163.7392 30 156 c
+30 44 l
+30 36.2608 36.2608 30 44 30 c
+h
+S
+.121569 .435294 .419608 RG
+18 w
+1 J
+1 j
+n 62 48 m 62 150 l 138 48 l 138 150 l
+S
+.886275 .419608 .172549 rg
+/gRLs1 gs
+n
+164 152 m
+164 155.3137 161.3137 158 158 158 c
+154.6863 158 152 155.3137 152 152 c
+152 148.6863 154.6863 146 158 146 c
+161.3137 146 164 148.6863 164 152 c
+f*
+Q
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 57.2 768 Tm (Numberbender) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 531.81 768 Tm (Worksheet) Tj T* ET
+.4 .4 .4 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 189.952 25.2 Tm (Discrete Random Variables  \267  youtu.be/uzYEcIDTKQM  \267  Page 1) Tj T* ET
+q
+52 0 0 52 527.6 8.64 cm
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 Do
+Q
+BT /F1 6.5 Tf 7.8 TL ET
+.4 .4 .4 rg
+BT 1 0 0 1 533.1868 62.64 Tm (Scan to watch) Tj T* ET
+Q
+q
+1 0 0 1 45.6 647.2 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 34 Tm /F2 22 Tf 28 TL (Mean and Standard Deviation of a Discrete) Tj T* (Random Variable) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 628.2 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL (Statistics Worksheet \267 Grade 11\22612) Tj T* ET
+Q
+Q
+q
+1 0 0 1 39.6 606.2 cm
+q
+.101961 .101961 .180392 rg
+BT /F1 11 Tf 12 TL ET
+BT 1 0 0 1 6 1 Tm (Name: _________________________________) Tj T* ET
+BT 1 0 0 1 325.68 1 Tm (Date: ___________________) Tj T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 45.6 596.2 cm
+Q
+q
+1 0 0 1 39.6 512.2 cm
+q
+.960784 .960784 .960784 rg
+n 0 84 532.8 -84 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 66 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (Learning Objectives) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 45 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 6 4 Tm /F1 9 Tf 13 TL (\177 Calculate the mean \(expected value\) of a discrete random variable using the formula E\(X\) = ) Tj /F3 9 Tf 13 TL (S) Tj /F1 9 Tf 13 TL ([x \267 P\(x\)]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 24 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 6 4 Tm /F1 9 Tf 13 TL (\177 Compute the variance and standard deviation of a discrete random variable using ) Tj /F3 9 Tf 13 TL (s) Tj /F1 9 Tf 13 TL (\262 = ) Tj /F3 9 Tf 13 TL (S) Tj /F1 9 Tf 13 TL ([\(x ) Tj /F3 9 Tf 13 TL (-) Tj /F1 9 Tf 13 TL ( ) Tj /F3 9 Tf 13 TL (m) Tj /F1 9 Tf 13 TL (\)\262 \267 P\(x\)]) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 3 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 6 4 Tm /F1 9 Tf 13 TL (\177 Interpret the mean and standard deviation in the context of real-world probability distributions) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 84 m 532.8 84 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 84 l S
+n 532.8 0 m 532.8 84 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 502.2 cm
+Q
+q
+1 0 0 1 45.6 478.2 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 5 Tm /F2 13 Tf 18 TL (Problems) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 474.7 cm
+q
+1.5 w
+1 J
+0 .662745 .627451 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 438.7 cm
+q
+BT 1 0 0 1 0 19 Tm -0.006105 Tw 15 TL /F2 11 Tf .101961 .101961 .180392 rg (1.) Tj /F1 11 Tf ( The table below shows the probability distribution of X, the number of heads when a coin is flipped twice.) Tj T* 0 Tw (Find the mean \(expected value\) of X.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 432.7 cm
+Q
+q
+1 0 0 1 45.6 340.7 cm
+q
+0 .662745 .627451 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 79.5749 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -79.5749 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 71.34004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -71.34004 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 62.73408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -62.73408 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 57.5 cm
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.50) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 34.5 cm
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 11.5 cm
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 92 m 532.8 92 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 92 l S
+n 532.8 0 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 177.6 0 m 177.6 92 l S
+n 355.2 0 m 355.2 92 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 69 m 532.8 69 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 314.7 cm
+Q
+q
+1 0 0 1 45.6 313.3 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 277.3 cm
+q
+BT 1 0 0 1 0 19 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (2.) Tj /F1 11 Tf ( A discrete random variable X has the probability distribution shown below. Verify that the probabilities) Tj T* (sum to 1, then find the mean of X.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 271.3 cm
+Q
+q
+1 0 0 1 45.6 133.3 cm
+q
+0 .662745 .627451 rg
+n 0 138 532.8 -23 re f*
+1 1 1 rg
+n 0 115 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 79.5749 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -79.5749 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 71.34004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -71.34004 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 62.73408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -62.73408 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 103.5 cm
+Q
+q
+1 0 0 1 6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.20) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 80.5 cm
+Q
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (3) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.40) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 57.5 cm
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.20) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 34.5 cm
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (5) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 11.5 cm
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 138 m 532.8 138 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 138 l S
+n 532.8 0 m 532.8 138 l S
+n 0 115 m 532.8 115 l S
+n 0 92 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 177.6 0 m 177.6 138 l S
+n 355.2 0 m 355.2 138 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 115 m 532.8 115 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 107.3 cm
+Q
+q
+1 0 0 1 45.6 105.9 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 69.9 cm
+q
+BT 1 0 0 1 0 19 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (3.) Tj /F1 11 Tf ( The number of absences per week X for students has the distribution below. Find the mean number of) Tj T* (absences per week.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 63.9 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+30 647.646 540 54 re
+f*
+0.102 0.102 0.1804 rg
+BT
+/F2-0 18.11347 Tf
+21.73616 TL
+ET
+BT
+1 0 0 1 45.6 667.1252 Tm
+(Mean and Standard Deviation of a Discrete Random Variable) Tj
+T*
+ET
+1 1 1 rg
+n
+0 0 612 74 re
+f*
+0.796078 0.835294 0.882353 RG
+0.75 w
+n
+36 72 m
+576 72 l
+S
+q
+90 0 0 24 36 40 cm
+/FormXob.e975b530158eafc4010de277080e8515 Do
+Q
+0.392157 0.454902 0.545098 rg
+BT
+/F3-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 36 29 Tm
+(Math is hard\056 So we made it human\056) Tj
+T*
+ET
+BT
+1 0 0 1 36 20 Tm
+(Labanan ang agwat\056) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 36 8 Tm
+(Free to print \046 share \050CC BY 4\0560\051) Tj
+T*
+ET
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 54 Tm
+(Mean and Standard Deviation of a Discrete Random Variable Worksheet) Tj
+T*
+ET
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 140 42 Tm
+(More free worksheets\054 video lessons \046 courses\072) Tj
+T*
+ET
+0.145098 0.388235 0.921569 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 31 Tm
+(numberbender\056com\057math\055worksheets) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 140 12 Tm
+(Page 1 of 7  \267  Video\072 youtu\056be\057uzYEcIDTKQM) Tj
+T*
+ET
+q
+52 0 0 52 448 16 cm
+/FormXob.03cecfc2622045fbb15ce4638aff479f Do
+Q
+q
+52 0 0 52 524 16 cm
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 Do
+Q
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 6 Tf
+7.2 TL
+ET
+BT
+1 0 0 1 449.328 7 Tm
+(Watch the lesson) Tj
+T*
+ET
+BT
+1 0 0 1 526.159 7 Tm
+(More free sheets) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 370
+/Subtype /Image
+/Type /XObject
+/Width 370
+/Length 7196
+>>
+stream
+Gb"/cZ*c/<NWVWcF*!`Ho:'m;e`ZY$WXFtd8$5AoK_3%ZPu:4'V3FkM.A`8,8h$U$;G&C7PYt+&V3FkM.A`8,8h$U$;G&C7PYt+&V3FkM.A`8,8h"QNci<t<Y[br$p!)9qV/"GF;jDVfYNk1-o5]78pM6aso]9%`*mUfIq9?QWhou%&W[<-S<LJX6W_S"!0@r.(^Qtlk?VXV`iOl1Shos::c.oM!C=8GIQ$G?mlJsnqEd]b<CT3cpj]#e4cDs#%c+I<=bl(_F-@ImSR>:C6:4=uPf/IccQE!M`:0$H8]W.1Qbff\(gomPhd[*mtGrW"mj>Z[NI5CV5WLEJ@<+R,rX,3%+Wb4(EB<&8Yr#%7I:WV%UWTomFc'bR_qQ#!2VWLQPcX^e9<+XHajVos4B<$8);fefcMuG3`OJt6=eMEV^1K@TM=8@SEc'bT'ajci[b+cYn2e6[K<:rq^k"JbjrDgQT;feh9B/2>WWj:ilndV"U1K?T%WB!nB7=US@aOH`ZlBt>jRAqh7X*d:3Ao8!?PH"AKZZ"K9$_46@b+'qS1WO?-EiLJQ\-5W-An=`&V4$@%-TP0?G2*.s.^Ln.b0nLRS!0AB#s3$U;jCLR;e9\*\BRT?eV"sP^o>JXbc.m)F55n'VeX)/>MrIl<p!@aRQ58,P#F5Ha";811+RFG/Bo0D3Q\7hYi?KY<LK+4<L.6WgRR>(:"XFnS>sfUS17/fa)+RlW[@)B"\r'0APSMeRA3N+;jh,cbnDkAJ)4Cs:aa#Wbd!r*$(9O4mk%53PM]@%fMV6nbjD%s(+.PQD^ohpW-L_lp<S'n'C+X;PrX$;4<\eCkIlQUFn2$E*'7o,OLb>]hSOq,q+YF\*ApX6h#;S;@7$O_VD?2PRO;W`s1GfpTh^&8R:Ab3'/I%HhHQ@D-blY)Z(pFfRG0sp/PN+,]48Bk?JiJN<Rf.H3U_)pIJXd\;($SN][q#nm9<[]S_Te-?FSIoDdaB'Ed,fUh,`FIKiQXEh)XqH>CHAa<`(5gkIfD`p$Gsc7@i5)o3SoV[r5[iF`M]OHeh`[^4fS:ak\uGF^':k(06QslC#l`B<#_(hr-&+A89Choh8th1KCjOmr4OP1,W^EH6tGoRB#!8GIYd8R@5p34d2;s9NCKW4'Z?W9[0!*T#o2tVQ0@g*Nh.fVWLQPcXc/u;cW_o%Tf&C;feh9B/9(KWN(ArLTAX]WB!o-1RWO6<7S^t_c>j?e=<N'RERd+WbUGKi@8nZC<ffO9P0kP<OM;aE0WF=208Z&c=GegmG3uOo=Q(>i#b&6]=n*N]/uVIGrbN55Ba>VHhVH&G<F4CEp/.*lt#SYmbdI#Gb4*[cj0U'aklF@^YR`94O;3E&,rht^"^/K]=[*KSsMedr*q+$[s.jqGK9;;08Dada%l>Gn,D_BNot[o%Xmi-Sa>1hrS--Kch"dhqVWGWft4rp\%=_nkBY60AFA&IF^*a$#Vu"!g[!/?67IC/1XEPDm`[8Ini&>qI,!u4gd3H>,;[ZT^$a)rPk$ago6f<YcJ1`8Ij6bq\%V4R/X5fb1@onJld"9P.=WQucaUUUbUo(M2_suPg[!/?6MVX>qj(i0U<L"%esD#YBZE'QWQInNJ!F"ImF[c#^WQ$33)P0jhmojB7t6f]fl<bc._g%/?]P+8^U)rgrDe=0[_<a[<IST$M>F:Nc>@tiqQ'P>NYD(eq46::EqEH/SK0*CYOXcap#YD@niJp.e6h<]DX5Kn?fcKTS>a3Fn(cK\UVFr1AGXMMT)9NhT(CaqZGBQ'k05/m$X@9A;1*c:F+_X?=.,O:PKYUtQ1[Z;nN"o)/fS&,DVe&B\%l"p+2u:`4?'cdE0[tZ1WeDR=':"e+.r/[i3L1!k2so6Esl5arD@ric?"W]#$74^2j;H;E0^)dnaSWc%5&T)AT$?u1:P&!efVlOk<(]5CiGZMGr*Rt!`rNS'H`t=gu,KS<T`Gg,]a>uAc5JRI*Qecb6D%9S!V#jQ+;='bf"OMXa)^D[A2jjR@2:K4MaYV.fF;_p4_q;GsZ*i1Gqt4'"^d9gV/*0]5+""RE8.I'<K-Tdf6ao?g-pH-Y-gE;tC,BZ)dN3mFrGg]B0EfREX/C_+O&DrGVT,L$l*h6=qQ#2,CFh]1W+X^3u]eCS$WUa\9qmXMh9is0ciQkjFleA7dSqo)pSKX7X0ogD@H5jp@HDbg\bk9'e&+Du96^m]LiPA7"\C':n;Uk$;cZ8`^uUSP6u<H'Pr=oA%F"CX"r?]]6YgM)[Ju1:Mb))jtoPGpel$S9H_##No+Lp<Re)o<'t>V"0Q;:+"uY]ZT%/H#@0L[H=#ZhJqDo6l_^uRG0sPNQf#c]T^K"c9%GMKC^R6qrbMPH.SL/;L-<.-PLK=?=e$S4?#%a>4YK=ml9cH+qDo!bjD%c7cmulhFZfLkFG;b_0M<VrU\gc]PGbRWP%9(PDM':gb3k1;cT\6<aX,]/+)-)R92Xc^*?9NVAiQCc4);kgq9%W5%hSS93%i.<aX,]/+)-)R92Xc^*?9NVAiQCc4);kgq9%W5%hSS93%i.<aX,]/+)-)R92Xc^*?9NVAiQCc4);kgq9%W5%hSS93%i.<aX,]/+)-)R92Xc^*?9NVAiQCc4);kgq9%W5%hSS93%i.<aX,]/+)-)R92Xc^*?9NVAiQCc4);kgq4DmP<2h-qDOPp^u^GPQ'n-KgdF5)k5&97fJ/R'\6O$R16XMFRqTjb>[K!#4(`L7QRbg2Ao]5;'CAnilYC'Aa%T7dElG$#9[3cYU)bb*IB@>PR)oY>XuKFLadKq=Zt![MYEb(f1HC$0'rNN;3>8oZG-&p\[Bd&I-7<cCi`'J9B*($>Ng7/h<]5-Fj9.):S>sfo9].8OYqjq_b/TI0SA=6D;jEc@$/@p1<p'6^g"8$C'=_:eW\TcJ9pBo_YH5m[]4q]ecH@K2lFb#[AQA0S<Eki0?7%[4k8hhuX)d[3g;8O71<HLVmr2T9Q$[`*(+,Q<8P[f]L\&Zggq0Vq0]BZ<EiRDHS6&bQhHdOC$0Pl_;g$sU]Ws$]m]%j43%pJcWq-_`PuYA==)DB_H(!_mSTd&sXNJ5gC't^#b9X"N]Yf#+<US[C>F9A9-95)]RAdFRjYU20j<h2/AgZ)LdXp3T[j,Zp:31"oGO1fe=Na8DD@>6[XEchNR@2j8De<H1-S;h[E'(AfjYUU^ElYn^M7&k\i3pGgaI8IES=.J>qdq2+EmfQo!k0Ci?;>QR-?ngGR97X($Z6@-Ni[Ldc'b!TZ#=5`/LN-[/T<eWk2eF4Aobr+R>J>A[,AC.mDt`_e!uiJ*W'FqeoK2jgB+i/CL0bWAgV`gS!dC%8IK;A4)3(5lF(scR^m](c'FP,c:\YF3Rb%`k+-2Jk2eF(:/3c%3Lo5*YAThRU7%L;dqh$)iOn5jRPVXgD;L+]DI-)EjlD*dP/D"Zo]il1-^qSk3R*kR'@'5\V`E5,gZG&?k2tb^>>@pQ00,Qb9Wr?'GG:LpQd]b23T7X3E1/Sr\o$;\Ao:pMZfU8$o9."*cLgD1Gpf&kGra-8P7u57%];>9X4ud-B]eI=1g<^Mi3m$milHM@R;[YWCi+`m-r]^?DI,sNLQr>:=Di(a=d:@_1Gqtdk-\0.=P;VmjTan5<I*"O;tC-0?:u#gPn!.`DK&obPp^u92,E/m[8_-Jg#.nP#3V7OH."WMo)rr;9,35I%IR>9E*c\4-[dd.:Z1BC<,l$ni/Zn'kET%mdPk+r"E%O='o/%`mT=@G?<NO@I5<`Vi9%FHEELoPNo^K.PuW+X2cK;NDI,sNLQr>:=Di(a=d:@_1Gqrf0,rKT*"s^%@ngM0S6:-s`e<r,ABi:`]KZ0o'3RM3<h?fUiOg16o5YDGO$;,_QHtta-Z2U;Db&Bk*5q0<O#<']F(XNj)\^NOOYncsnbVHZ9k='i=aB#HK_'@tc-&Dc55J@p=[$J!T"$N6]H(/HEY,F851W,fc^C%GDG3$.8(P<m`9X1Z23I!AB'"jg'@,?p2(o4)qWME`AGM`uH/chso6+Zhb<`d)qH+D65%dof\1o-_FkfAc?d$R_md?H'b=RW\?\,grX0:XGH$=I+S`QZdpTMBgYLV6Fo";RrVTs51iqlg8map`>3I0K;*E-T2C%;-PE;+/@[@BAJmZ+9QS@&(j'tF.KqH?XcGB_*W=\`.JrsIQ[>(%tMcb$f!l7=;7^4-=SI]^>MPNUcX0m/eG(>lk.GJ@0cbK9ADm[-&Y8W3%EJ\,9iYN=hjGBZ`OjeTliYMdo/TC\,OUNQ$J&+i:4F6[iGZ$*MB^$^Hck[RA9c9Km?f"KZuckh,SWR(C\g<mM+\d/)+O#ckns&_?dpKmSZ?h?(N53F#'8*f$t*pAMGk1&SlA*mscHeedPdDqdRS:@U\Xa@6uTJ-//;kNZB[A.m5FV"+5+*6^gripXRm_,2fVU&N)bWKs3\\=JUGHB#fZJ[L[WT#CKfrur1Bt*Nu=IE*!_.Ad.`Du'+@9'baDVa-R18i9Hb9X!CX3>.mWbeNf]";H`:6c!L8PU"%REL=bfh/l!GK7jr.LRkmS1:ZsQOU"$Q$2K]Ng2V)(0i1H<Es)f)cgN#mFL)6.s%^A\4gqC\B8&7XNFStXh-Yqk#>K&RH.=eQ+:^5Q*%DtGB^.4WNtG;af48LF4mcI>A:S7mT>lU21`pcf@SGe9uO#72>c.B'32MeQ)T&'b1[t^<r)IN7%C8WZbPlh;0A@0R@5M'X:92_Q#C#)`2QotqqJgu<O[7=WHk5\g)tT?q=`o<S>oSq^[4*[FdlI#RO>,:%<?*HDdQ8XWEM1VgV+>$[s=7<H(rI8+Epl^p>n]4W`?C?m5n0fRoc#H-`X6WEbCYU?V\P==uH33^(XMUH'P@SU<;14G?4P5j[>W=<O9I-4&L-i=.,L)WiQYMB9dCB:;j,82>c.B'32MeQ)T&'b1[t^<r)IN7%C8WZbPlh;0A@0R@5]_GEhp7\Qi:&1Xhr+rCkJ(=S$.="g2cUjik)EDEh'@-J#htDh75D=ZJ;*RG6';S;B+Ak$-d?Ald2NHfk#X2.pCCS,!i0^6t6Be"4,K9[/u-o4G]?Y&@q6bd;##5>uVMf"@DhJa8e.3A^&jgX"B>M)B56>N#?i<mFBck4USgB4B,Tq%gKSR?]SWT"4enc'_]*B"eGODeA+TZtF8@;tC,BPEm[kF6:+TerFW0X7iq:DBeL$kOWQ^E`bE7mB#$n>.BF!]:@3Vc-'P_kdIg4?YeUIipLhNh_m-C[A2L%WdV"'Ru"]"q0^r0*7g-f40/(_(2b>a0'DhCo5[qp]'ZTQf35\@\@\9W\'<*)mHD!bC0tc8-K=H652S7OLUEo3cDl;pKq!n1bP?P?]H#L_DEFom[2*X(mOm\oD=_dM41ag\g/j]8a'a0NFR^<@<@N7+"g5-gDtt24fMSW[mArq-gF[B0Xa/+)keW9Oh/-e)MV`6%X)-$br^@?@<9e?_X&AS5$X@7YhXW=GYbP*?gKBf9[p.c?>P"/1d=WI)]%bN1'YW<(=4s%Or/2W_W79XH<i,$I(:_N<]]EMm?q7'][^.GPDn!M^[cT1AU'Eb0FgmoA.=/T0Y-Kp'q%l3H;5q1pX@gmp/T?uWGra-;LRWKXT-p)<M(DZXh=J(iUDo_eerDNAYU6YT=a/3Hrf1l8:0Ka%FMjQg;J"ZIDu2W-_)Z5s.+8W@,"n2DpUon^kQ^4G[A-DSXGJK.f%or+^S;a<PLbaLh6863<*=Fkg]!4NE)'Rub&kOiaAQU*4`C3Z]"pC@m3pEmCEcE:Fn`Q9n)su=UpZsk2lqie<S$!t[_JRVS<MNa1>T/]Z;atNceJH;%855-S7ZPhR=0:lCZTi^%<?!ZHKMZfSXIUD]2kMIg`T+aWb63rh3j\T]PHVS`sm'"Wd<g9f:A>Obe$oIGMF<2VQ+9HHek*Xbe.`QH,gA7A?'t<[b%(<aiq@tSp/s48#E;!DL:3-REW<Zja"lUEb)1rk-im4RE<[b<h=Nj+@i</B5W(PR@2:3CZTi^%<?!ZHKMZfSXIUD]2kMIg`VB[?Rq<R1Ab6MB&:cpcP'$WqJrU;/_meN9IDXbAtJ1B-<P[V<Rqq'gL-nBR<LI5o0a7n^76Zg$b't,e&fhGRHJji$!(D.Q*l>#2ON`>k2"8Q4OF;40;ltH_JL79F>EH*k'<P3K%62dASpD7%;%YhGrP=W:GfoQbGheUE8(RQS]na9H(HCP@.iV\=^/CQK:,JHhT\1/'2>_-EiQ2mgpY$m-St4'T'(qW=FE20eeU4m1NShL*/i%j2&iSqAaYn+UWH(M1Ngs^.TMo6jkONi'$*aPZa!,&k'f<LR[aL9;qGie;O+e"cAa.uJ]uV$)llqLm[&!ia[mU2Fj7oU<LNaGgh:^@a@omGYtA$YIQ9?US-1TGf5.NdQ+:8IN@$$(bg\KhX&NZuQZJqD8K]g3c,M55RJZ)&>H53F'/DFLQ*!_`gRh.r\SH&5dql#CmS:jQCfRo!Bl/>TdH%I<"\uD#MRtqn;mTKWb+uHDa[D?)eeU6iQ7D=jKM9WkALitqp*UMJmTNiQ1g?ui]+ZqW>Eu<a>2,ZC1q@C=J^\G7ipKR_e8/-n121TT1=>0c[09=3V2DlH+]G^Ifug+urQ.Hk]@I`Wc'BjImY"9Y<b3eFf(LI):$u1hi&"Z<\@WD02-Z?J9Np2C9Jj:qD1U/PWT*>@aOG$+[PDQ6Ikm._lC#lW1`P?E4`C4uI*5s=H-aZ6jq]LJQ<1Q_QXe']cc]>N(+`IO=1@R`A&il@b>m[?/6/!;\*]Mla*H"S<TY&J<L-^qm?_>'H-aZ6jq]LJQ<1Q_QXe']cc]>N(+`IO=1@R`A&il@b>m[?/6/!;\*]Mla*H"S<TY&J<L-^qm?_>'H-aZ6jq]LJQ<1Q_QU?6X+7JF+m9:683gi"3V.rnr;mkZEk5Am:Dop50j^dMdQE!Mf:=YA[S+iD3]HoA[QBRa.>,ip73E8-^DVf:ins7K^>>AeUCT3b%k#C_m\9YjBaBLFkCcRnDYGGu3R8^NRiTC)N,B(]JZfP`[]U#QhAPUd9LR\%-NP$Pnc^'c_o3/.@PrVi+*cBhQ2Y*0X4BkQmc>0DJ<9@0IGdr%6fuRAQo5$FT3No8o;OLIkj5K/!Ag;69bd6DAk.I"[8``iB.A`8,8h$U$;G&C7PYt+&V3FkM.A`8,8h$U$;G&C7PYt+&V3FkM.A`8,8h$U$;G&D"?iD.qrMa]~>
+endstream
+endobj
+7 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 93
+/Subtype /Image
+/Type /XObject
+/Width 93
+/Length 624
+>>
+stream
+Gb"/cd<3>\$j67F&D_iJFF`X2!(],YH?fFH5S?2uI_QI]1O?``3_sg_Q06:A^]Kf%9=CMd9=@T(*oCG>+]t%1a()@e=ttmH<`JB_R^9d2Q9/JgN[R"t!R"&:MQ/"0Y^khT=;4n<;`'qfXY%<i(4?ShKAZt2atM!k^]Kf%bIB*X;b-Qu=I(uMbLG:K*#7V;.e@34?s.fkZLehQ#HOOrDB11g.6_,?MghJk;5.5KPWXi)(sQ9&Fp?.+=:0,([g6T6/`;qr57(GX*j@1Y;m5@JR*&:7"^&Rg_9u<6H0PU9Wi>KF^p;Ih=ILt5GEIlhNga#L(9i/pDahpL.O1D2XV_h5B!CV-/E/_"`M,2*Y%-j1j\[.&6brhih*^pFRCWHX(g+Qd@*(<,*\3q9:@V#G_#fo7Eu'4>pZ>a07p#*^Q@lGE*c"d\WgP6HPjoSZ+0[<n4;uD-'J,YTR?cmE!$,2$(n"NpQ/sIk=RYKR_l9RPB<Znt':-C'KpiI?TVb1h$YECHq,^\(?q$=aTp[TM#SsZ"!K/hb_IAMG1+OTbZ8@2FC!NrAUW`@/_Ij1k;GRNj4Y*Se#:dpP%)8u%=I,O+@`][lO-9!a%u=3h(9i1f63q0!"]IAOgA~>
+endstream
+endobj
+8 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 450
+/Subtype /Image
+/Type /XObject
+/Width 450
+/Length 10986
+>>
+stream
+Gb"/c]<MOM%0]+\W>q.PI_2a6epR^nkluqr\g5Q+1]RBZ/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=Mb;,^ir:b]Y:+hNd8QO9\AOWjqr][gOa^qkOhFaPQP*IkE=]'!u^X):lE`m7B\'jK-A0m4?<YV%amrLR^>ZR?TXY`'c=\0j)'u_NqqqR2ZQdmF..ufQ\<mo'#7BoG`5.BRoA[P+d8u#mZPr*Ma;/DE1cg>st=`'>2dcd'/-&l/1'V"1PF$#su<h&0P1ccsd8L'Q:`?tEXgl<bKeL#PlNK-S2d`>ugYt=pY\)YSA[7T4IULTIP1ic_rCm)QZm<EYS<Ka.WSZ-;Jq5)ehm\Ec]7C2UIH)f.L2*4g/WG$JS2lO9jWN'WT^-#3A)5h)EW\YC7cMn)+pGGqcc-D[=WB0(hlr8,)U=oA"T]WtcWhS2BniTobS=6"Kc;ZV^ru9JCf2Pa,4("SWlASZJ;q7:nB'4YrRerPRMIu%po2M9#C3HU<;pjt0DbtL^;cV63I!M<`1JZ1i<G*eMSc9.6mVAgPR[l+X;g$*Zfr=717C2U#6-XgP<CO7cja!lO3&NctSZ-:Gr\pddYGnO8G.p(7eJY:IMCRmaESet9Xl/QEj)/u*Qb)ML2of]*G4]"TfhofGkh%P2f@b)&f95La[t:r]Nk<]D?g=f#h]/gGg!O^AB1EtdULV'g?"^o4?;%T!h[7Yh3poJXI]9s)IWN/fA4OBLS/lb-NK3s8GFe]pGV.$tIOdB>lF7cRqk`^Aqp"Y7OraL%E-B`N2`gY*h0&F\j0^-oqQ8]BW8hc;m$G<Llo2t#8Ts`1_:_]+h<<KEFk>;bNn9H\kgrDH1idXd^TW%ncL9u),WkjFdP6a:>fuMNhh(G]H7d7!I[tRS,<(t[qqAO;r/P)VZD1bS*Ri*SV>S($/NCM?f95Laf1F">EcW\EYC-f(n*%/)48O*J0oasnb3s-'K(D'M/]j$%STIOM2ja+4g:-#<Na>AaUL,Ahe&]e1r4_kV35;6?P3hDa8]NZ.F"+l-I1+?hkd;ZtqK:4@NSId]mq^g4o/kYO^NhgEQ,^K1.l^bSC#8Q%WLB0LZ_K<U)Y;[di+sR7H/$*1C0m(KNm:I8b\OtFZ\=q3D?#p%GtC%Y3^]_uYPegR(35kQrEH;a-0ad[%$eiFp+&+,aD'N)DlK1lUpHgP<#YA^YMa4?Vg7%3V.s>"cAp1HC!:A-K!U0$k&(-aWd./s4$#a*0sCN_c5(Gh\,BO2jsB9YkR<`r]_3j8>KCO8p2?q!Q_^s_1K5:ag99FN+fBV?pT$>BC$rKR3E=SP3N/IIQ^o^uEGBZs3^[VYr[QDV8GTAIW^,Z>^$KRoN)R&]eJUt8oiIj$6-=,b;$AF^l=FT9B:PE]Wm4G0WP8f5%8qX*N[djc;_L4:39/NT<-<rD9`7tiDijNoEE%M3R<mQ>_AT7`VlDP;B'QQdI=mdAMPCMXcIC%_(="ls4&qiF1fJl=l5QPs<ZG,4Ei*/d[W'6cfr=6FV4%1\:u<DW\)O=fPr&*=Z\:21bt_8O.*^7KL&)!&^D06RW19iRSLp@OC3HU<6YWFs.b$CJq5lWV5ik\QltkX>;fhBmVG>,!hVGej\*l?Sc%-i636AkGGPCMYG<;D&h]0/rO-AA2H["rXEjt'hqos[2s#A-6]6F#;06]LLZelb4nW/mh]6ebjrc5L.3W%'P)uhn>]t8L_mOrcGT!R;o\FGWDgq.oWn,@@:j#R"]JK+VKah><1p[0\Y4.`e9*4YO"PMEcsGOPNO\)TLGc%-i636AkGGPCMYG<;D&hrPWaNcP(rS)`;eGr\r*3AiIrftZaQ\P?/MQZK0sR[;^o?hDoSV^glQ3E8i!bA?l*H>BZ^Q1O+-.];E?2Z"<(2:nhMq/T5q;tDc6rJTO$lVutn3N($!H'uqV7;pFnWcGhD;ruNAb\$mL\)o_O3FC(2Eb\omZ[^A,F.K>$0BZ:p2(u;h^Z_f1:0#T+F/kb!?__*=eA#nXh:rh3e4f\?]M)lo:K<G,2"07=p=ZF5nlpC-b%dNJ*3X)5]AMt];`!OEnhQK\4B4CJe%Bn>fk73pb&?BQ.][ipEkJ8pms_Uh:<f$\b0*abo2Ogr:%R6?AtPW_.DM.7WN>6]b41q_^&-&<4#Krc.kah(bu9nf29gLBRsfHpVYjJ$VQuYg.`Z=np[1!;m*n`)Xh7>=2,@54f/2sPDt_k`RIXR-REB99.LLQG5OLIS\+6hGY#CU,Y&inYF/]pm\bhQF=4XW$8sOJ#;jDF,F6b;sW>9B^qi]`9f!-GlQ#j*,Q#j*LlRHtT(2g\[P2'-iYp2l+F08H,F09TM.W_R)DRoY-gfN(3,>+5BY#CU,Y&inYF/]pm\bhQF=4XW$8sOJ#;jDF,F6b;sW>9B^qi]`9f!-GlQ#j*,Q#j*LlRHtT(2g\[P2'-iYp2l+F08H,F09TM.W_R)DRoY-gfN(3,>+5BY#CU,Y&inYF/]pm\bhQF=4XW$8sOJ#;jDF,F6b;sW>9B^qi^p#%!-KiS68ikjmH$HW0a&r4#674m5R&&b*c6u<UMK9ML*r9[j1LYd#N0gWgm3l<9<OGWi28TF#u/G$gfo4VokE-79/b.V2BTP3O^7)^<hm]F/ka5<E/)J;Q?[^ST?kJmgJMB2lFfd<CKpU/u=GOff?Mdo=iS3F*"@O=]JG_mS^'`Q^r1Z1@GV<3&dbXR8l[UmOk>nHJ(<f,P/XrNcT9AS68ikjmH$HW0a&r4#674m5R&&b*c6u<UMK9ML*r9GPQ`eYFAEImlS[kWjL,m/u=Fd'u-"Zk<\J\V(1ZL\TPHaW/dg9c)IF4`G['EGu-RoWQI5ADI"kFWZu7gF/l0;nQSS**n3q_WcF,i>F3NjlA40HS1<f'r)SuN#ITb[Wgk<sf&a333heMjVi!MM^Qg)-61#qo.d+m`Fh+TPNi7r^WM3/,D^EMN:ch7JauOK[>qRY-,AL_0Wi/kd>=iiVe4roAEfQYoQck9OLt^LO.dC"2<g&sX[?HiTS0R4Jjg(UAU,Fp-ME2KePpGNYm3JMXkK(2V\ZD`iW/]'$U/&[G,tWu>RkrB/j^k?%kM1qEk?LXNCNTJPEdQp?>C"o$ff?O9auPg:r#-TjPh]S*rDm6JC3In)W,g1[1quN#0.")/:;<'\SXQ*j/#o+\.F#'DnOq!kQ.'[5AZ'/'gkmTE>Y=U'FSo$WHfam(H.f1M3Oba*3LA1l)BHSWgg3#><aKraG0[4gEmCL<^IH6s-+?rN^Qk.VR[nLMWgn,Zc*,Ob9?HRddr4>ZVe5,IMCRdo9(Qh?r).Q^jn)c&fr<Xb\"_#*QdS!Wb"bjTR7;(so59Rn$b<m6Au?kdK/rGJY3/KTOdk[LRj6NOmOk?hl,_Oc%Qq,a3E'YQjuVtnaL.,A95/Q1E]09e&++\g<#W<XcFZ)W/`c=tR[oJ/%HbGn]:LgD7W,C#DN7s0\\")<V^#i,3UkCuk=h_7S*R_V,M,9M/u@7caOsr24LFE7;eb=T3q)4P[?/!nBm)OX2OFRWm<[&W)S*E(]/am`jR,p7SW93Lk.j?rShlX$DQ`SKNa)t&]9Hp*,A2WhnBe?$9Vml@lb&]3f0\mXV:k+SfjKi1hi=`+'iOk0]M.j!<k6IpDQFLa)U?*ToAogM?D_s!X5)hs2qEgA%Hh*;H#e?a02oNL<GllJ)sbG1L@_V.4?:0AQRQ7a.^qF`NHO5S_tdARSt+]\b7q-kQ.m;A`]A+:iV]`9:X3n?AW#*Fb&*/[A">U.E;ik--g.u01<"$3jYk/iYtgg'3<(JRPOi"(RGtWUEgu+E==;BNS:;::an`'O9^u:e\]o,3X:o4bcG,8.jSW%bVKa\ngu^RTf#_\Z3$%*[<O0cD6+re`j2O,[3Vtu"r"eG&:ZYj'.[LA4EfQ/!lW!!4pPe]JR+FNeF![kl)Uuqj3c;#tQ*]@(c>R,tqc(k+XE&#O0B_Q/Yte<EIa:!gKmE&a3ENN/V*VebUZ9?T<B9q>j89\T[85mhaXWV]ol?(Q)s^Jbm.ZJ1>F=#+Q#e7P>T2,83BD&Z;jF]H1X9oI?Md^IQ)o"?:bV"q\?Se/c@4)!^P-t#;`Rpbb,%D;S>5,a3`S3;4lcGUk-\"H>feI^#5*"sNZ7:`jm9HC`NQVaS6sF$o.+l;n,(?iReN(E<;]WG:jsi`c7d/Y]^IfBB\lf[;=R;e5l%5r3PQ7Uo=j+PUNp2a7E$q1!p,bhjSVoGbklj1Nokb$'G\A^$^>#@On24c1@P+b3L]]-;,mHk/PpmF8'Wd,ah7($k@i^R7T&\K[6XPa*'(bJ-hG(0S>1@:)+DLteH4j!Eod-rSBUkZF,oC2AJ>lo<""ptb)u9gEAI"[brM6ePu1NY;Ct^o.7_Z:`Q>d]2s4l2=-b(tZSO,pDKO*[En%?[V^c>oPr'sD;lZ?JkPS@eSsL2RW+1HT<R-%DBiJE9<&o$Fq5q:l0.Y1B`s/*7SGcL:W4Yg'Eorn`>BtL#<g9A>%6@KLqlQYkH'qRlbW4jqo('Gp-q>9sFK0BT>=kU\18W-]F3\^cj`t!+N]K)^<9<JUP"+PE8sM3qSDVK4o<P)1F_oF(b1U\ZNQTG/.VI$e^Qk/KAOSWEfUu0.Zen@nQ'Wq"cCAs).kf5lMK74O6)Q2F^QgW*02nm@3Tp<@?CmJujeu[A:0#Sg.qqshG*:$oqu(rGoAog1moEb<cCNR='<26!:0(](b]TMI?g$7fbKdZi>&Zg9i7uGsbE]W`POn+Q>C"m^G?tYPW"tmb=a@P5f6MCcSTcS;46On)_$SYDF!iIk=6;P>cEHhWj^mW1GqD"L>&`n?jlOWikK3OBhQ=HWS3*nX-WCK!SZKJ/RHlsq^WsHVQ^r3\[GZ^Q_7>bpQRd-J-g0*,\+6hGm^s=*:b=YNZLW$IY4L`P3q$*UG0ZZ1JeP-fk>#&aY0;$[S6tI8b0/)@o3/)S99Sl3S=A9'GqH\+q6d:R02m=@R[nnuF)t^2]G=i&r*!-dQRT[0btc%!\[aA)?43rNIP%VCbEUnSAuB#!gt\5OYD(Rb^Qqm]A]epdZdZ+!DXL/cf>;<l?d#J?1?CHmg$.*K2ts/mCZ..qY@U^ZRIZirm.BV6S,6+G[IBXIf<VEh9_lqIG5?@,c$_&4>'Nd5CKXYDVYoR548h5'k.[(*/\ItV[B(i2;greVSUR,NF'm)&(1,Jf>#poT.DHVBQ+OR`EcX<#Qm:3[jfWZGEbS?'k>XI*X>"Q?WH56V$e2V/gmhUfeB9jPc6OpagI^\clbik4m2\,5QNm,':6dWW$M/G(3qk\?5](kgc,leJ]pr$_9X;OJSYXQE:+T5rhJmUWBi$JG<&p/D0Q/><F0?5be@'SVS6Qu^b;iSJ,V.*n8a>*s_ud@6*B,@4#5*"3Pr$Mho6-9XpH#QED0s=Jae_;:S5\NCZGO8FUs?YK/5Y*XEH?/7:bV!23KpNuD^VN*Y7h;n[WgMs>T2,83E=?MF3I:pfg<`_gY&5UX.5s->Y5amLgj\Rc3=s^KQIUI#+\oY**)-!W[L@Oo9+2RR.r&)>AuLabUVeS17(m-3MMn-UpInU59\j7ZU&5)3Cf@FPUaff`OmIe%4;&\kn]cu3jZshWm%;=;3!'e-0]5"nP;]bi,$c.<R+HQ/u=GG6np>dB7l%j6Fm>5K?gQ=N[f*!<Kn_cGtC%99`,RP/N=\kAsIF:R7jNR*)XpQdb/$fT9*s,fq:.%S>4538epHD@U>5C"r%#iF:6@uSQY%o<T[2Z-q>!+YMh*Vrmo4nN[h%WbuDtf)O7l)E$guOjh+6W^U<WtUP^Nn1R0b]7V2!MS4VjB3U]l/DlnEKW1o0t9]\sE;40KVB9G8TcF_U%>:X&@Wi2XK;`Rcj<9DKDR:K'Xo.G1bf#h'S.]OoA<6eG]Q+?L*-CIfo]M"g1[ITTXMCM4SPr"[pAaV[N8`iu4mo&=eXaK6/U5IAmj\2LJR6(plOuZOf]@?X\.pk<:W1l+I3E'Wkk0Cl4A58E]/p70Eb#aTQW[Q+kc;Y^I\asbeR8`4[9:`i*ns,u-.S;L^1R1F@mQ>M]c>0'+/#oA8qb=g?c+1HN.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%S;sP.W3)Pu3R3sAF$$DE3L\QKKoVXdF%#E8]ZkH1>aa>D<R0")p+(7?S=Cg=2s+t;oB"-MNiI,[k-\Qij6#DB;7eQ$F.=mbk&s^hF#:*!$6;&QkD7iOH(3iA\MCXhWgoi0m8rM]3B9UZDTpiTkKB.$*ED2@c"k'\a3D^dU3:&'ju?_NbjD>Yk@e3!'fp5-c4RH'o/=YbEb0,Y<B3S@g98kCF)m;>h3bZ3cBg&&40$F`Rb*"BNgl5R7.&",c#LI&RG1S=cI';uSTNXYkK>laDm5u$QM8/>mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX])WcC,gbJ1f>^.XS]_l:f3rbG`),F?E_Sa?.Bq(>)g%At[gqlajBNa*LoG-^/OkIVG=1n:S9mD$)P3HAiXgW>I/TC5\=dVu4,[f>(4jiF8QD^RW\I(i799>daOg&>bkQQqj:]UeEao(an,/e+^.BD\lL?&i/.o6.G"bNHJO\MThVSF+)"FZFJVbhL7"0;%]2jO/"IEjl#%f&auL0lJF$^3mXfO\<Tkb1Zc0>F-S$`k7l/q""5574o%I.VJX^D;@<8ma\skYKr[t2<Rq]C_0rZ<>lR^XE&OJSU5eA`2PbpWag\VlDi:*aCUXK47Ctjo-R5W3E7(=`)g$*#":/Fgtd8=?Cs/rC<igDfH@o>W\c,E=lo(s488TaM,SIj<Q>=6eQ&G3Oio4uGM]m^k=qJ8F/h8ZLp*s2%>nCk\\%IY]fpAoe=9IfYsEb[<G>:jZHD!oGOG-L';su_Wf@PJX/ejF,*u<tm_!VEc^QmOk>ZS?&78^C)AK``Ed-];H[XbhWB$lV@tXRA5*?,HWq%pAfm.UP:j;*!5rkC3\Ur:KDQZpEoAn>mm`nIXE\pR5"fL85>c22sae_;ZSX0QBBV+>n:;=?M:<h(J97sf;0+H(O4O"V2IWKS$R[kgm#'G,r)O."BRO^Ark2n]^4&7I<lL);A-qEkc=)e#\c#mcESm32`h0E^2Nok&Yi:NM.ldY8`\MU7so?s9Oc-oq6kr1QQWS)Q;Bi'$:V*R,1Vn%E.Df2^VZh*8+T^L)uK5reEEs:`5Fkl/M?fta<CbY$cc`KRB?QnUAj':k%Pt$If%H\Yt\TOkE/*-VOS4h\7d\tNt_478`[gpr;Kq.%\F/ccN)AP:kQufXtetLg$ORq4H/p3LQUI*!*F,otL3`PtkEdg*qV=%5q<9VtBcI&4fLMFRjc>Ub6e6OP`$6:)03SJQ?;!h?*q<^/.\kAksTjr^87sf+oWr38b^E)K8GH!DKFDNYoB[<eJ[9k*?\)U`Y/sSn[NXb+jmC@A<p+&sR3&OW`kN,C:Eo*qVeD)bf8l`q#LcUcq>H,nEjh+g6WOZLWPcBc$&ToKl[o/cjb'CIJ;ffu9-rh;&,O/*cDP]B]Q1JksVrj"R:oZR*8(=4Ph+DgE.d,Up:<ag.TN$(3Ni5<*\s;Oh<R/2kS=2O:6)j/E*DqT4F=YlZWgn8`3&PnRK2U7i4/*5HkZ4]><&sDJE,+g.#,S?[G=3IodB-A\W,gasi7-O:%8'X@mta#hUKa_C;!#>o_5XtT)R$-_;>E$/%cunTWde$6Rp3^sA4:S$DXM)YD[r\F*0ndj*Qld3<<&sJ2n+Apabo6'h;$2<h],Bk3@^M^4-ZLEWW#mtDJfVjOql6,]=F7W^H%gaE`=qEG:5tj;Z3YrgtW7^,V,<6GB5E9IWIJKjeuujmSJp]V>=7n\[`HF8QIZLmcIiQr8qsub#-i^gn>_D9(fBfEcW`jPH8H#gs*N+q9@ktQ(tWF\O/BgQ0M^VjlTT_-<\`$\XRr6nsdOr.S"&kEee[W/(MD7b0@'H9X:D'E]<_JjYqrn<K>5aj::;8<iUXLQ()!oR:Ja-j_jKtb&7cfWZ7;KaW8OOX]5>#.Q=hg1WbO:b2(jrPi!H$^[B7fe="oTc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWo)nWSF&E,3k)f_f:C*1?42[`NaJ4'dCer"q=8;Q/:KX/APPbe^0g'HYI1V0l1gN(*R4J1SM.b/_W%KR=6=T]n,%7Ar)sJdT8m9He'YhsfD4uQ/M)?3IUu8Eo=eSpbHJ=Xq!%R=3??BAI[r.,f#$FEj&bAb2"1<a^AM.BMk?#:RFBQrn(7C+CFsX]l?D+IjR20OWLDFWa&DMtbN`DD(@\%_hOIhO\[skBWoj!/nPoGKZF\YT"ha&[2^aqlmV\&TWd4Pd4;GWAXR7rX!AF<0c,jO^]:1%CC0nXq:W76)X*]h/^l/2:F)kFFmcMTiRb)Ju;t6@#l<[s9n=i/(S6T+*]/ao3k4RL!<;bma]%<;Q]]bD8-^Rj$DN:6eH2VnK'u.;\mPSSW0Da_Ra^paLRj4hG?G@LV`G[B0H];1DMuIsBE`qMlk/aNjf5J].nXI_e?=Oc?U-IM)>ZSDI3HD.^p"T"9r8t;rf9h8PIWLtJ[JtJ!F)sG2<J?GR3E8*<<]!aTc8[bK3gAOEb8&8s3d0R`jn)d)9W:)5gfWi<IOd'Q1cssSO].OoDacIYlATdoWC-K`]NikNUglni<DL:Dc'54acAeY1jgXf$7C/2<*B@+[rDkaRWm3R_Q9(8fb0(OE:-*RZ<9<aVd7gN#j4mc%:jsoJ=#<#'fTB*tdr.Z2V<X"\A#VikXh7odm%e,]:/t'((!VuC1X:uV%ct1jE^d<uNZC,[3W2u8;l\,&2jQLhhoa+Wbt^<CjAb75>L?]dg[PYo3hd,7!eo)8^'<1J-g15)k'&[amcMr:2X!i?@g`uG8,+!-hjg4o>FFC!>e-=s_qC\=ac7rL3$$snE.)eJIW&eH=**J@/e)HGc6PK[5iHg<YJKnVan`W8q-D71]=Bbg%6B^>fE-cU&\\J$2^de_<p"T`=755!E&QoRZ==7V:.P't>i2'AhclN+eQfYS9>fGU1WbY/:cKKSCN+]CEdhq<ITLUPDCuB2K?b`([QrenKWi5bc,odpQ2+_1Q+OR`S..NCm+;Andh0:uf/G)?pK$F#2-95.dVq,.9X8.9'M_0n)I20iSDRP=hpkuBRnLZPi&\G,Qcb2+PZ-[kGuafl\)V\>NkTMob_gG*;rrCP<W.BUj*.kj^2`5XMK4q[ja;>RrI269GI3CEETG?$Eg0MaI!J`jI^e?][#Vk?jNNL%PZ-[kGuafl\)V\>NkTMob_gG*;rrCP<W.BUj*.kj^2`5XMK4q[ja;>RrI269GI3CEETG?$Eg0MaI!J`jI^e?][#Vk?jNNL%PZ-[kGuafl\)V\>NkTMob_gG*;rrCP<W.Aj^E^Lg*)mhU8']r3C!QPALpNkHjpL]"je1%p3caXX:34^!8":U]1fp(--jQ"AeWFo3Egh&u46#TTVn'Z,7ldM)W/dC[OjfilgC\'g3R&<$3QaXa6$;8DNL].$hi9ZXb%\"4cVY0%%B:Z9DWEY;r-$$3;,21dH&coABi#g1G9a"GkI2\]NcLR=b]B#$8qZEM\JmQR3PQSSG*LH\@@j56<#S_+cJ?QUcM?j`Z_O&Q$M,8!T[KJoEpcClF3\\o3r7*8VS356KoW13\^%9)W2uLL4&qinBr9U^>3MoBRd81TK$)6(ZW#DBS7\dLWeHJ5W4C3T.&a5;3BL63a_@X+Vcr;_MONkTMLs!nRBoiBR@IlhIB&!]Wi3JRX=1$KS2iZ2S]PTCg8A-<W/@&0b_h"pb*fS7eX;q>WdUn$NiK%gcE&FmXIM:4<Lq6GVV7qOkbsB-lcb6<b0$-Y;q7;+Au^9ZKoW13\^%9)W2uLL4&qinBr9U^>3MoBRd81TK$)6(F"Rpe<;\duG0Zp@kPTL>Te_t_SF]C9gH+V!r&SnBcD<A\r,unM17-FZo1P5#3pK]B3cfJiV)7B5G&3j-QdVDq99Isil;[[BF*>j*2!=d[CnWVNd[]o%OkVq^<;\duG0Zp@kPTL>Te_t_SF]C9gH+V!r&SnBcD<A\r,unM17-FZo1P5#3pK]B3cfJiV)7B5G&3j-QdVDq99Isil;[[BF*>j*2!=d[CnWVNd[]o%OkVq^<;\duG0Zp@kPTL>Te_t_SF]C9gH+V!r&SnBcD<A\r,unM17-FZo=HQsZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2i!ri<5PB#@~>
+endstream
+endobj
+9 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 133
+/SMask 10 0 R
+/Subtype /Image
+/Type /XObject
+/Width 500
+/Length 6989
+>>
+stream
+Gb"/lrKA5?H,oY\i:ck]G#k-Ph$P/^PT>C9?)]*XbDo<><H2#DUp,iZquVmiF>(7QV`.6M,`GS,/;$2R'#F\X/AT=N]I8r*0jkPQR5YEq+ek/s&/`:+<<hJJ+?_NmF0dt,FSEH(bj9aBp&$$$DI<.NI&?(pT'f8VzzzzzzzzzzzzzzzzTZd/pdOVAn$iB6W"81Vf(BnSLIr/_h2DdBS)YZ,o!.Yr=):)-Ol+ks`eb[Yj`E1$leH#Xm.[\`k)Y)!/Su<+EX4QCg!rr<41:,TtNaOdsEUO,4!!nAFpV%HU<0J!G`c0ge"``uE!!!:XO^4#PV[8;sUCm6l!<<+lHu/K@C>9S!C(+)X091DZ!!%Nk#3rO.4H.m"[ki$m*rl<1bWoYdG(1i$W\ru\!0APM6P-k%N8XX]!'lFWo2G=<HX?dRJ.`YO=:i(u;\\H,!ru683I$5B.2kQnmkFeBOFr4F\%iYW!'hI<oE&>DmQCaS!##,E/rX)$W=)B6#lmLUkL;6_d<"q=0S^JF+OO0Y+Ou8%Od6"J,TFCVl6GeM.KCUM?k+&=DT=G%!'mi@gYm;U5kbkbgWphBI=K`Bc+A2tqY.UG5-lU[_(*@&o^A:$T>.<7[fZVB$":CCMN'PjSiH5k593O9*.Quk]C`o+!.``f-uNCsrQYpL:Ke*rHKXLCfCo7'e`RPXX>3`C]Oo]R<H?XgGJWYHJ?C90gFrNYRLc9U0lt)#f&?I2)p]J,L!hmi0a>Zg8%8K<gSYOf9)drEj>YZI#e'm9\sqVqT/a4(lE4L"Ap*GY(W8Q:jI5iBBQW0>3'75N!s#p%J8YDBFXsS9a%[*C13S";A'L$N<c+8fiH>2d(DG0_$b'rVCanSTcQ=*/\c(^;*dHi/,85;#B'6'n/dp:`T3AM\NnqH^KsO!`c2Cl0O,m%/\3Bi8g>tQ#rS'd6+0^6DiVI>kg=E^h%_!esXcP+NHef9X]gASuluBL3.s+uO,=UW5-[HpPGJ+VW5e!rLI]$c#$^WLj1cY'q^-0d3.ORt4r;0L;_\,&C;B11]D1'W='78CS[6D9:oS]W%5L/9Xn0^G)]CLP"A(Gi*5#I$g,GL^SQ4(CoLq?t:;^ue@fR;#''KsdsL0`C?#XUec?[^hX/R/5AO8*Vmp4d_XiJ8/&p'j'/f0SE!]aqZs^N/AZm%Z5c^2&S]M@Cg1I)4gRonD]Q\/T<]+E0D="E'P=[G*W&p+,QEo@nIP(lI(/*.,M-pu^BofLK;JIG=#[9qu'MgCk(P%MXKKV*s_EXcMr3])BOqP?.-5@%93%cs?FTh`en@3k%;cCZHQhZ(Dm4`)g^2J_LhJg^Y$LgSMjMG&'5<5HJ$#S_I;;='mpJHKhi4?i>B>$MI9*4lO3D5S:M38rRY#Z1$VWo7J@G`GY,M\38fdm6D8n>tVbIB6!74&&@SJ!cA7#_!P$/GPd/n-a1&YB5frR_!OB)\6V_nDJ/L[[gr9VnIE$P'6$$0"E'Qh"Lk^^c>V^UbM6DT(*b:hFNW^Nf:V^.oh!<uiq>^4i3`V9ph6!q4LmVLqF%^`Cat]B.-49<6mus)1bFYIEi<"`.bFh0EBB)J+24p/h6,j[SY9Vm5:uMBKq*F!EjSjup2J4)$O(aZ.Ygq_T6L=^rcF6'>?_.IqlN^qF'=*+%BZ)nl:+c6k9,u!U$H0#do`[DI+t92<KD6KWRPEp,+\I^1+TJgF]Ug8X0u0K>Xu'$J*'?L8[5,?)=EJr?cDZ3;7DS>lG_'KZ(#IWViY[7&tN%Nbt[BI8Gk\UD!o6!b_g]&OY`o5H$iY=HAoOBlo7+2qmql!5?Fp64$1Ttju`9ZQBgUYm?J==paeB0P&Ac32^kf"CEr&F_mir8X1dXUEuG0GLLhkZa6e@:4o)57DX'Epo8_-:ld^*I!`ZDQgtfq!o+#SK5@9[a5<P_:BeQpsbn/LUe4uL6R;A_71<S4oFL6thp3\OTHrjj$jig2$2TtiI]4o58$`Y2LLY4-&/u*NP$e2mkCSi8R\T=%)ahB*!V.8gknmjQLHk4U?9BcdF3\T/D3k`L3K6B=lR`a#k7ZP(E?rp@b+#OOTZfAm8,/`e;]QNMicWn/*(:ZNNmA13:jgHCE-Jbh@"uGgE^$?_gQ(@@=W&e/rcKbWMNVt"XYrb_>?>c[$mrmZDRrZ-mct.J;.et<*B!/V0@n=c0*[=2:=P-.A4#2loaBe@,Z@395[codKRd5.=5(_OYnaoIMT0)0YnX`Lbq[1@]2m[Dr)QFf<k:&XJCf`T6B2NXpI)K5bZ"\)5WHYf<#g;UHf1!HVRBArAHFRl.6ZP9'pTA`O.hA!$fjWfggUcf^i-)*ShgPCCb=<m-^&QU*<:I68m=hpWh,fuAI#)Yno)t=5HL-4*FLsAA\$P!u`OoPa4/4I`f$^eX?>f.Ga2&b&WmfA`G3e*UTZp\W:G]lT1:P#@lIF3d\'eU&e=Cj!r)V@dqlFhMIHYjJgC)uP^$NnTLE\.[>tsk#S_HgoeK9As6f3!/f\%k$ope0A38?\7d]$lO*>u@mc0akmX1$eQFkoia3i&-fmgcgBk0l&[9.B4Fful=ml#s,!C<oJpXe?b]YuuQRla1KlDV#lG1]!nmf=]Wjq1I^J_)]pm6FX!Zm;7?1/Uj-u[a%Ru82DELRhR`hB:FUu9""p]R0-*XAU<%B%_#*s^p^AB<rVa*L>186cJm\.*hi6*PZm'0m;?S2p`0GXf^Y`ck@V'E=PTM:*'^)F4:schIIN^d_N"RGA!!:>gDpG9I5><P:NN&mU9Btd(2#c\\X[%\PT;BA\m94aJB8^Xe9k<?B6@M.9NIcXWH6FKi%]e(FHF#bN^nbDH?t7!ce9CUWS9;^-q@cm.<=I9DAW68I-3gqX>Kb5K@]HC'FLQf(H\s*ZB8PJf$UPVp0tB-k1)7X%:bt1icY.oMs;r9-55i,m_$$@h9O:^YJ4h$3qI78o,g\ae(<B[A0p7*Q8,a9lulikS)j"lFH3Mr7<qA,R%<.nb*JjUmHddG)dD=\.scb2+=AE#OAFc_OkYG'VCoAB[[nk(h<msA[(#Z9Wf9$t;pHBQ-sUd;@j`kMX%&C)3A2A'BmiM:G5!L+0bU\E=a^4[Ws+@SDm$j[CY_b<;Z*THGS9H?'qsB](Sf3p<Rgj4mE0#4P6GijNK0m^35\Kj?<92O=sN^slH@Rmf85EJf^7[BcmW[4?$ES$Z=3d_<Ps8u60*4J)aiEHUX;Z10.>frSOD9?ZR19>IE)HLcDiXU+'Q>lJ_N'AfmSgtmWKA*]/NVnpG^tlFR_t#i]XtmYOmWM9K=mM[gN@1S7SFYLtbc@]=fG%ihf\LI[d+@=BTM*A8\[G'33cRADmU!9Acm`!hk(d/dg)u<+j_fQ%Nh#9"SA6/GH.o8:]p,KS^Z5\!Gc+i[@\RREEr^QYD$*h#f!6-OF['Z2Jm-;L3i``MWiqpU%M;W4n3N*=)=on[P.a15iY99m@_!*A2NIZtWLE<rMjWUKXp%*l.W:F?@/>BX]KtCWNE,q&ZR5X\p]M/*i#ul#rIK\N<7<G*T(jUMEO*;n"Y7-"k<Zft@2,h4?U2B+j6JB&-OK5#:GAL)o$[c0_f95bd$d/!D2:_5fq&2$@e5]F3Ut/DXaprkERCZ=^A[E"5NePhQ@uKn+'=Inhh-3EJI/J'?8WfCcHq>E;"0K]egF-^=`f^rGYFo8`o`[r^kIAl.H0+)Y`]V4V">qV@oO[sp)Sm-D-^m3];X10GpDm0]grmWg9UD"8</\m9<Q.7*Ns;LpRpe<o;HbM6)QVg`)V-$KQGOIk-loA4jecI*$2,TDgVVUh!$3DcW@X-AQTZ@2+85'(qEFUL[L?!^Maj''!3q@gj=G:9k=[%]E].An+`Yr+HG4(U89bg(cSoPGN.G(9,5787gXc=50S2Gmb(k4":p0CBaf993Mkh31*7-*+VrFjB\YF$Q!p.9<J+/uU&WG4c._q,R"ck.Z**`L1eZigj&'HMC_2'b>L#`Up2?j:3L5mE2b?c6S6e4,a!-I#QMNT)DI/CNS,cV/@)^YVU717tJ`Rp3![a_WoM=k6ghBFq;jY-_*PQo;fFpntMY5]W1mXb+HW)_\V/G>;Tr"Lh'j#h0q9;Y2K!]Q8DorSP6]rpfF"]L>2*GgSp><9F`C3hj`<T(u3CWe)KBs=d?5JX:3_Je;3sO>Ca8t;@%>]"NNtC\c!biTp9V[1q0g$jG$ZaqS1XmDL[.Nnn[Q/JD4_'gL\^%gIgUC4;t\5aboTCmbtPiDYbZRgCl)o4TkY+Q-uOf-)qm#,k+34i:as(B<h*#4/f=ZnMf/7mr5lZ?0cYe$`+F_Ai08Hq:PQ2`!`p!jCEr(AE6aeelrHj"h5)',Kn2niV&AgcJjDQai+)ErP,JC'(9eO*E'A99CQnMQu'6Y]2_or>KuidJqQTX9D.Ik`MJg?%7n4=)Q]>=N0Bslp/Proh/>5QpZ$1FT\CUl[tj&<$^NUZrstNB^\7Z/E4\cj'":g*'I;T'MX*RW_iKG=7.a!eF1_9f$gu=kr3hC0b`LXU%R!_G!rRs94U+f4OM:e*4VYB3\7Ej!1@bA#Z%"VEmr5m+d1WoepZs>J]38C86N!?8@Tfd>=,"!KYkCMADV*C,C!NQsD'nfQb!R\%?8J^[VS[L<5:`nYhUcYrP=iJEh9LH7g!dP8md5Op9UK^1Z2Br4dY[]#(G9%t[lY9UFaIm#m:t(E&i(@[F1^G5IFN(peu)sMgD/VU-^*"+WgRV@c7)Yl>oT,bYh`'6``J\h8*"if9<Y@&io#LE6ZtPL#CjLHdeg2(]l0Eg"`CfD,'tC]`GSbEA<4km=\h0U`@=Vo+;AFtDO4_'aghb"A2DcmRM99m1/YQP#jI:SF6E+,'sMIHc<O5.%lU)LfplCND@b:b+($pTo_;(DhRP@&h(CUN5b"`l]6*uio'OieCR+g,V0uO<.^l1HE8</>Y^"t>C(`,_Cb!r1qXsp=)07mo!rcdl2Ss:m*9(rfqc$h+@#dtI$ZLI&DJ/JmCOc9FpQ!)WA_ZUh,EPiZ?I@]o<4KWc>DLp%?p*bf/(;D-20st@8r4NaB>5H/[bF5P0u<.L<dq#L[(6TI/A#&XKP=5a*4jl\o]92M-aB#>nSPJS6%=Y>=YN4KSLK0F6[-0<LUP(eAXV;4,MtAS6m*m.dc0sUDZp:@;&9t1*RUmhVOcs&[TG'fepu+XC[)(CHeH&h<=3U7/'\a0.-Gs`.sa:baI*6>r&1VS[@)-K[7<9T&iBnQap.@i)'mU%Mck8X8%=!l]3qAj*hh>hNKK"jr<@-UN6Q#tKo<KR+&?>EW"cdj3q?EpAj=DhS-u!'ZF=#+V&@Ib8r@at#bl:M^#`7l&TA.!<*3NhCD:Quq]gP1_"e*\$F^C`+RNN:IN;!sH!JDaF4RP5Rqm=W_sJ&GIDAOh^HVHKgn%BiPc%'KgJu+UKa;80Q&^uadCEOC>Z:<MYo,W$6W(?V6d2t+59.;To7YHfNR7B:"l(/]gKAps`p6V;mp5C*Z<1J]X`!>$C!HZG\44!)*OFLWa`[_I1Y]0pGslPraRUM2UA_A:]YKQ<\Dd/Fgs0C%"*_TKR?5!+XTQ)fgb)E=0#0'"Oi;H+cA:$<3Pg&65t\TB=)nqEgG>F5M@bPY3)G\]b.W<8g`EHLX,W63T6hPqchLHBk>:V&[nGUqm-F!/;63NOc&9j6Z4VN7G*[l04f1okDYIF:pGV![gt/)8GI/"<*i[msYeP>I\1$m=/@Y3\/a6gFe@]*.?T[#cN2EFL%sRr%^#\8pU,5FDGs;nUo#^o'0uk#bVt>T;KHuij<&YiR*<%],_XZ]ug+u,Po"C<Ol@csE*mFsC8X(Bp(#Y*UjI0"Q_Q:Mg4]\Q*\hQ%kMrEL$/J_<H96&4s)((>\BCWBP2nV@4R0pFL!:9W[hTaH%a(gLYRJC"+Sp,oI=2+9KIT=U'1c^n`jr__qc:\]aL5JP1)'<S,RTV38R"KlL2642)l`\qhcs#%FDPG,fr?])=V(`@NV+/PljpG$mE2M9`eEnfiIrH@^mY9O=<cY`KkmZecH[9*Z23jaSf$&*Z7+V5b'FGi_h.(!"[5Z":jju>K*?KAJ0$,dd>C1Wlr`sHHZX]#@#^&6bmO"ZOqrZ]rh!R=FnmHFGcYJL+g&D3,m9:Z^B\'a8!!"e%]7'&69lB\\-O4iWMi3lSk0=(>oU\/&Fo]<o-D9,6J$ID,jkjA8,OQ@3\u=Jj[^A9kH73dt\htKQhHub"OZAs/j\N!\dZXVG\/bRr`<:;[f5Ff-flFnLl`'?#k3Ae(4SSUU;hfj13Vr[8\)%gbfWD[MQF/B\[\";[rkr:[H`=%SM^p^BCt85`[frc6g^X<T3!%i!3'R3,gIIV_T0N82o>a?)hddaP.W5tmYeo(c&:@pcfZ;")IB9GImi3'l'5e$TUn*$RB<cXC]iJe@TkF*racP08D\b:u2*TUikOsG&_<h5QKG3/.kDe)b4n+E,br=NB[->>K/A$,LP&6[%&kh]HZ>nKK-i^[OaH^o(cO\T@LYDh0aX=UQ#L%S:hEUp54:a[iie\JC]Pr-%Gp0[<!0D.dEP&3^OWSJOQ-&WG0+0&M9Y<SIq;dH0/_mX??6cPk_X.>R6kbm@m9oq+GidB"Y$-sLq"2^?@4<47#6:QRd+pl)!cA5C,TO<7D?g/`+8o\:Z)]X.!Oi.2P"g(@@Jm-!>P-O&j5+\S!$G`Y"?@@GEUGgA%KK$XQX(B=.T7-"03Ae[D?Bk=#m3&\gq?*c,jmf"!!%$Dl>X@jW7LJ]'`a<sk)N^^].d.to7iBD#6:QPC>?[":S?/H!([Rj7R^7Z,O@C&%*<Ym5amL7Rjj.3Z7u?0PYiL='3.WJ*?0o`0*)''B;uF)SIB%=!!)8[5Al0%1bbdI!0D6``@fT7"iLlNkR.1,(1L7='m"/u\G$1-!//DXe^[.eC5k"fQo>3Ld%(T*N`PI5rNg<<!d7F&G8[Il!9el6-[).@1/KcQZa%,$U?Je??n_uhzzzzzzzzzzzLlq]BR0*CX~>
+endstream
+endobj
+10 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceGray
+/Decode [ 0 1 ]
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 133
+/Subtype /Image
+/Type /XObject
+/Width 500
+/Length 4755
+>>
+stream
+Gb"/lH$g9**l'-d3EhG`Ga)\eQ_4CX7JS@;+Gej]i!3?rO"I*a<d/[8/78Vr;@[8$.O\E'W!E_;/^O[^ZH-%2Q=:RYPX=K?ZkOpqPW#j>hXA.'PK?MHOC[)+p\cHq^Yd7RB(AYC1N2,D"9Ce""@3S%5nF/b&-P91"@3S%5nF/b&-P;sP48J2''HiW`:3quke/R('=<'scZRWP<+ep=XnNSSg9g_7MYi&?XtI4Un#\o5(gH9CitfeWlb-S[)@`!Z_RP;bNV)'c`%Fc-GY5LpmV\oreff2Bg$C`\U:@\;hV3f68b&Ts;-^-qp)sctHWI[*5,%]d+uY+Fn?hf9fKN6SR,ViAU,Ym9D+%n;TCKSc5=5&"8q^iUkEUtbE4r^niE>FTk?mGdPmG]UD`BtXpJrIXc+TfU'_)f?*TA./358hhm6i4SGfTWTH>b/TiUKAs!]J$J+\$^sq.RIN'9PQCrWbLY5L?t@J^43)FRFXOF8l?5q]EQ<r6]pnhK)>pm\Esr>DbFK!a/R:`tmUFcK!!/f=@^p>a?dW9/-[a6^D<UfE0F1;kS2RmRbd9bFio6d(*)JF*-hAd(.>mF#D=T;kS2RmRd>o\]a`RL"QYK"gC93k=pTYb609Zn-"CmS;2fs:MsjG<D3r*eaC\"&kH>/S;.>a<GeDB:`9*hmi?8=M]d]Np$M3D</P/TcD9lilXA%,o,DZc#mC]'-lHbI":gg.rL>9B4o2o0i=j](g!p8fU3J]a^X:VPk.KHMNCB.Gj](:lN`ET(&srH1R4+M]2C73,73fo`)@;-A99*#/B<iVVcJ'VA'jNL)<W0N,a`-!D+X?.4S2VhAAL?4\7@TEKXTY?jf[L#d9O`-QHG'/I$saO]4]>p`nU1%scSe]_^\>uiB<I)#GtuLQkq92*;RW>CgcT.LR<\DoA.?d=oPmWt:R0VcGb1BOXdq=nQAftH-EePc83uH5L-?O#h25)#Jn:BQ0!anGJN;Wc28:1[?4>cDUZK*(\`C352#\6s7/+iY<%N;T3j5!A^@][)I'JF0S`Z*G_e:%$RD.0n%JNu-o%/NIN'5eCn5X[p=6=m4(7.2a)Vn,@PJEXF=]`_la7[8omK*,O`I4;"ISrAiiW(-nJ(qmT*LUu4c'n"3<N8.QX?:,f%[B&H:dHnBp5A&,OG`]kA<U73+`kAt6D!$7qkntDf0jt9o+k]e`!cF_S?L[4'D95QJd\->FDf:g^Y.8\$`2,`'R$-\V^[haS++_"eVmKWG(K$!7OcS&Cr\V=Yf42s$2daK9q4]g-k[8Un]mtRXImeWh(Cal;*=+0AQ@pQ+ZRPhh-P,+#j5GZc+-s)OVE/T`_J;(V3Z2m'h`_T>1VuObt1!bWkk3HM0eGlI)Io*9(LN'Mk=.1%_(7k'Afj^F)eDVgNqIO]?(Kd/a&GSnt/u8CiLMbD)YH5=hgLD0:Osb[?uu&m_&-!9;g+pO)DmOkqeLN=llf+I.$XP6WIs@oOi6iQ@H-dhmR(n_EIrW%leZ;r54!O\+q-.l%='1kj][/pIUkKS;m-qKs/bV^s]L)bnjLIo$9Dn@mI*dR;AtsL\+:)G]Q6#G$[>RHKZ=I0oQo.m<jc`q"7MKc/7(.''Mr[N\_kS>5J*-baHh_8*K_KoB:r`Cg,K111,eNC->M`]Hh>p_O.%k97a01jp;*!J#)*njqIc]kXbP5Q=?tTPq[Y2P^!-(!:/chru&i>#g"prgJaEuq!Q>%SWDHL4*lj)A<c1'-hn!kDUM>KI,BNi095<M3/PAp:%SH#L.rpijfJ&"OIAoHfl.EW&B<bjfYZN%OAtEn)X/R'"?YZ0lqY,hF@X]5GQ'LGNhpjpmTMTW2p@Dm/a+#[:4ji!IHgJbNcTY#'!dY],d=pA%#Ee"LX\-H\A7I$INl5LCpVq/=iWTg)XXWn]&<K"(5[T5W,p5lBp27q#ZT49%DS+BJ)][t2mYOgE9\t!'dgfEFD32a+>f!t4qht\q%9U.L`UN=(&e8%/#6YQ^g.lAr"55h-%Y]nO?"UEdBF.d;$_jdcDd*\)[?2>MT1hNj6`?Kc(V309'K1UD.#[XS\Iis#0<oY'5o+Ha`0"K<EH0HD:#)A-bulFO)**!Hr"398C$g?$P%7'h,N2EN^Cl-Hq";m1ma@,r*!A7@*U]&aTN5J?Os+J;C\'*S/L"TI^gr@GC55-r%W?+p<hF$,YD_Y'0>Bj1Wu=5JT34@m;C/D.Xo4kd.uX9pb\W@4,K4AR.J@4ME9)DVl*$e&&L%h&tbt@ZtIZS8]bU:,TW<sNu5AEkoRno]MA_AadN\I8MG]U5JYV3'Y6@*QP?EiF-H7hKG3!n=9*fWRIail+^kc^-]s`Ffi+eeL1GYr]UJ5.WPM[3l2/gM]_:9IL(Y,X@EuE=fn4ABSDC1BN-@V8.)9!-%,"joKEN)IkAu@2U9!mZ;P\K]Y=U`nrW!>Y33SHMc(I<$/'1Fenr/7,_[#mqC2WjQ(p;7ii&m@N8"JPX(CPoRgGP'tQo+('Ob<)ieC&XL%h?n*;s0G$pCWqE,I2[kWWm\MMuo7$qUV_;ULX.D]>])Ro*,MMbFHU6UKN>ScML-EO#d5G^192RhkO;kZK&K`ARt9bl9'^D7\.^UV84D'IoI,oHm3JVr9,D(kJt(M_)\m4<6LnRruHq7RjlK\T$>U(,O\nrF5G(XbqaB`0)[8HcM9*gOq3`>03TkfN]R31bm)Hdji(8aBYINPGGt*QDFSRTf9hHV<T0=_fMS^9ETXpIA'$XmlF`;pnX+CcB\C6t&li8Ki0Zd#04_D?F.8^)49Ss]&UPtVGr@T+3/:;d+hLa6GA*6n@Er(:Q>D3"45VU1JAW_b,\N/eeG2UN2K4+C?4>O]$FPb>Wo4qHnni\XI6aOHSm#\YUN:S@qrCE,9;6]8.m%%eH%imJ1p%bI.^iU"Gn,,)q8N,^7()dVPs4WK+llmK?790$&W&i,gu4=]0iZ]6.-h]p5_Cd2&/O"P2I=9]*;l5c?1koX;.FBDjpHHH(\tT4.*/s[]Lpbi0c[?)5j&fg:9ghEjTioSbki-#3MKDFh>)7k[ARhepfJGei'L-K_(NIh]H?3>EmD(5Ri)FH$0:3XCor;%PCNQ?<HgWXT=t[9Td@*MINg_='Pjc.Hp)iY-h?lV?+Nm`_g5HiTb'T6`q[(87*)q$>kZNq'dRsVlKZVA8!;LZNUQ[4IX6<#j>Qc<b,>$qm3H<C+K.@t5>5C-n2&MmbqKK3OFbr0ec<DOT(YV9pI[Gl^u_$V;Qdc['O3<I,/D=SfDOA09dIn=SC_^%`A$N8E7+`Q8e1>Rd,A==J(!&[V_<S+K;DO7HKJk9%E6rfi9$gE\a=gmGoTJrd3>_R(Dj>U!<)B%G^ABMrug$?#`[2M/oI#gd_@3"cT4%*/`Qrl,0i#>kO]s7Y&oBK8=*j$>/=4ST;6:%3%s(U>JK@*<I<r!gUVtQERD<V#r4f)+E402cjP:pYOnaa%>$CQMiG*6M^`b]&niOoLq$-59^IDcm2SO*BK?[$>o_=merd$AQVe=F_;IqSD#e2UiY:9j%P;7$.QQE.`;6UHls*e-m8_MO3usr3*m9)mlIj_umnMZ3DtZ:Ze%*!U:.sMgp(+KqN`Pc8aAQeDX,n-jjke^#YMia_e#V8Z/=0aJc^+!e0K\_rLCXg%?;J7a5E(q!pm-!prgce*pO(CQY)(9H`Tlf.[Rr-IV3\8&dHo\kc<?XIR<DI@0AYX'\L@HG[P=EI>H>4)[H"hRk,'`U@!ec>HQ>(a.fJ\`W=<Q%r+ut15*5*@D!G)WfpLmtW@p8m<\<=BF#da3e%KT_Bg!EaFtR8W0@?("_1?Z9Zta$-o<oJ&VM`6<bW4GD.WCUC"_>4&XnIqB!O[!_)1LEYg.UQdG3GIiTi,@5V]j(:SH'DUCX>9,]^:!0,49HbN#mX0hlBFg,6nfU43s_i0YsfSab+F5a3I''Wg"k)/r`_#Y97+FI*0"HVcZ-(q01oM-0OBaN66uTGEkXifrV#a&KDpo3O^GLH=&^k$:qJ1P6'K>[@I[k+55LH"5!J/*lT;2s)WGorm.OW3Bqo@$?s%q+c.2HhCdBNhn@WPFIP[=2[R?naABT-iuSiDRfsRh_"cmLouS2VQ>*,,BfkH)IO4^sV"#mEhO/2s*[L7'7Xk1U#K_ilDrTm?ZV;K-k2k@k8!4G=Gqt%[`L7OGN<q:U6o+d6]9G]*d*NWd1&7C,c;5m[1SLW=]DF0](hsCYr3K,"[n2V=iKScAWtgn&F-QWZmX$J-nd#9F\_XT_\hbHiH'e27r-D]?!(F3jZqTfS;Fu'&J,hYeX0,q3q)ObTGh%Kc$([=FM!*>'>!>\_N\#\"*IfeL8"H+UBFtt^RjVf]d]dkYqRb:Zh(>)AmB@nD7?mWY2*<Wlj1uu*"@beedJ,6N#-Bqb4d2\me6V6nVa0GE#<MTDd(01-cM\8qmXLmNrr\hh+6_M[5j/+O3qkkc\c8B&J4$e$h!pgUhP.c/S.BeU-A].pi#Uudo\N>2,-]k-YT'Jqf^YCQ?=SmPS7h-#PmG](a2W"eWK,R4nK*hCNg8EK277qB&`QCKFNeneBmO\B,,_?Z^Z[P!4'i<5X*iuBkDT#i6H#0Dc0#r#3(4F*D]tjJf-O3B0?65&?"@o.@s+qP)5HrW+a/--nc*.fU26L_V'EP_V0j>l>KH7!GhImJ"TA4L@tV1c/-4MYlSM>5*d2A)2AEghi1IfI3^E.*?g""0FTZ7eHnuWNf+A-O&-P91"@3S%5nF/b&-VMprXW6449Y~>
+endstream
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/BaseFont /Symbol
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+17 0 obj
+<<
+/BaseFont /AAAAAA+DejaVuSans-Bold
+/FirstChar 0
+/FontDescriptor 18 0 R
+/LastChar 127
+/Name /F4+0
+/Subtype /TrueType
+/ToUnicode 20 0 R
+/Type /Font
+/Widths [ 600.0977 379.8828 837.8906 735.8398 437.9883 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 348.1445 456.0547 520.9961 837.8906 695.8008 1001.953 872.0703 306.1523 457.0312 457.0312 522.9492 837.8906 379.8828 415.0391 379.8828 365.2344 695.8008 695.8008 695.8008 695.8008 695.8008 695.8008 695.8008 695.8008 695.8008 695.8008 399.9023 399.9023 837.8906 837.8906 837.8906 580.0781 1000 773.9258 762.207 733.8867 830.0781 683.1055 683.1055 820.8008 836.9141 372.0703 372.0703 774.9023 637.207 995.1172 836.9141 850.0977 732.9102 850.0977 770.0195 720.2148 682.1289 812.0117 773.9258 1103.027 770.9961 724.1211 725.0977 457.0312 365.2344 457.0312 837.8906 500 500 674.8047 715.8203 592.7734 715.8203 678.2227 435.0586 715.8203 711.9141 342.7734 342.7734 665.0391 342.7734 1041.992 711.9141 687.0117 715.8203 715.8203 493.1641 595.2148 478.0273 711.9141 651.8555 923.8281 645.0195 651.8555 582.0312 711.9141 365.2344 711.9141 837.8906 600.0977 ]
+>>
+endobj
+18 0 obj
+<<
+/Ascent 759.7656
+/CapHeight 759.7656
+/Descent -240.2344
+/Flags 262148
+/FontBBox [ -1069.336 -415.0391 1975.098 1174.316 ]
+/FontFile2 19 0 R
+/FontName /AAAAAA+DejaVuSans-Bold
+/ItalicAngle 0
+/MissingWidth 600.0977
+/StemV 165
+/Type /FontDescriptor
+>>
+endobj
+19 0 obj
+<<
+/Filter [ /FlateDecode ]
+/Length1 35608
+/Length 18503
+>>
+stream
+xúÌΩ\U8~ŒúôπsÁæÅ\ûxEAT|‰EDÒÅ˘ ·"(pâáfjjÔóYô¶f˘\3sç‘535+j{Ëfõ÷öôπiµE÷ˆ≥2ÇÒ˜=gÓÂa÷∂m˚¯ˇ??∆ô{fÊúÔ˘æøﬂÛùπWÑB&¥îü7>1y §’¡ï˜aüXZ]R+…ß¬˝a,ù€†\Ûl?	!.ˆ¬Ú⁄Y’◊qsæBàﬂ ˝wÃ™ö_~Ûëÿ/‡˛∞Ø*‹%e˙ög 4r(‹PÃOÈﬁÅÛ8ÔQQ›pÉﬂã)Î·|5¿® SZr¯±∑
+ àá˚G™Kn®∑ã}·¸ú+5%’Ó:Âëè ¯©µû˙ÜÀK—Ñn…ß˜kÎ‹µK6}ÁµÈGò_…@‡ì"¨Å"¥OÚ.*Á¸ÄÉDà»sˇ	™π¸g‘~YÓQ«#≈ò_ûQÜ§\æ,®x≠ÆTåÂÀóëˆáfüF$bôµñ∞´ëGøÓO@"“!	Èëå ŸÑÃ»Ç¨»Ü¸ê?
+@vàÇP0r†ä¬P8ä@ëÄeäF1®r¢û(ıBq®7ÍÉ‚Q_îÄQÍáíQ
+ÍèR— 4Bih0ÇÜ¢aË4πP:ÅF¢Q(e¢,4e£1h, A„P. C˘ËZTÄ∆£B4MDì–dTøME”–t4£4ï2¶î„\é†øA{⁄ÑZI$pÑCÂpï~Ó¿Ö®ÓœÑûK˘€p!|VÛ[˜ÛGáS ⁄ı–rÚ[¥ùá—KÒ2a¥0Öˆfú¢∞æ^¬_	i\öÃWÛ√¯]¸R~Ùh‰À˘•®	éi‹[¸:~ˇ&ø M¶ò·∫S<–Z<«†µ‹Z<
+;(Ó(zÅ·?Ø≈CÑ7Ñ7–	tÁCœh'„?‚Øq"ûåw¡®o—∑8ŒRπT|ØFoë…Çå÷¢ÂÿŒ†£Ä˜yÙ5™Á*Z.ú‡˙'–KË,zÆ#4sp'}Ö∞}Ö∂°Ÿ¿ô≥òNà∫(æúªÑZ-‹VÓé¡l~8∏9ùÂã˘?Úw¡]‡ÊH
+â$#‡8ïˆN‡µÄ≈Y±œá~t[ Û¥p/q˚Ä∆CË4–≥sSπ‹ZtÔƒ˚cÑn√;˘b›L>≠◊Úì— Ùw¯ëœ¯q∫GÏáæÂEÙ…¡≈¸6 1‰^ Sà“ç˝–*<FwPÇ»@¥ Ù°◊0^–6Ë%â·hK‹9nëèox>: •ëôh€V‡}h⁄áÍÄ =ü—âO8å‚kÁÃ.kr];Yyµ(™o¸ßäUß4°¸&”|eﬂÂÀ˘ì˘P°®Ik"N©âw∆ú˝©õg˚∆èÕü¨Ï√Ω2Fy¡fèÇã„'Cìû¡e∏û1ä›£≥6	N¯ó]‹§îV(w[Ôé|∑’=∏/’tu_.l/†Cëè{D‹s/ñÑª8%6oÈá¨«[é∑$˘€¢lŒ([T9è⁄ÍIh€yuïŒ|ÈÎ:1NÛ0oq"Â.ÄÂ˜†8‰œ[€ÿ#I˛0-\°Æ&w©ã¥˛'9£p
+ÙÜımÂ1‚≠«õ°ˇEò, uR‡ZUÓRx±ùj°∞â/ˆQ[Õ≠#f–√`4ÕÂá>Ô¥¯Ñ`3⁄áï]úŸ∞GÉÖF∏,~Î¡vô•;ÌÿL÷˜õèo±••Ÿ“ÿlmÕ÷ÙÃ/-	∏®≥
+ØŸÇ“t¬kE—–H≈◊‡‘˛=c¢E]Í58%9– Í:\◊>ßÎü=‰ö˚
+'m˚ÿû,7µmñSÛ{%_”7qhËRœË˘©óàÑ√`QxÀHóÖ‹+ﬁÉñI<—aND≤ı¯–ñ‰4¿%Ò\[Ké≤ë(Ãé≥≠HQ’ 7·D˚KÍtº©˝à∫NÛ)/ëÌ§`RŸçæèòàÁx^$íµ≠Ì} ˚ã :	€bÿF*æx„ÄÊMwŒ= Ò8·¯ËH4÷’œ!‡√Çt˛√Év=AÀm¶»à∞–ê‡†@?õ’b6eΩ§iyà†ÄxÉ(ÓCœ%
+≥yèIòD˘ß` €c¸Ÿû≈v…Úb,ïú.¡vuoSõäO´óäœ´√£3’Û∏†Á´ó2A©ãÒRuÒ	ı¬ªÍRºòÓÔbøxi˚vı0⁄†æ-àb ƒïﬁ?Í]√√d—l
+ËaÔ√ã˙¯NX%ÆåZº2tÖ_@¸
+àßΩpx"ÃbØ6=¡∫>°˛%äAJ2Ëa€Ò†°mACè∑5É^¿?†∞π._l±~⁄õ_PövÀ/--	«êkã¿A∂ÿ–ó√qäŒÏÙjP¶JClf¯Ù∑1Ö"°õ¢œ<ıüœè˙Úµo>¬õ ^u√?E=zÒªMYrøö4)_}˜‚∞8d8èäΩ˜<±˚5˝'I—°jÔDA=+ˆzÓô}/õ…,©CF™O´ü·#FçMq˘#›K`#à¬°iSP©+5‘‚pÇÉCùËQc¬£—kz=">j\Ï∑:,d]Gø>°z"Ÿız…“Oä‘˜ë,Œ˛`/-@ˆÖo)›î÷s…áûcW¨º6Û›¡b¢E 1%y PÀl%&∫'∞¬BJTóÛ†.˝ƒî¨‹q£GÁåÀ⁄ˇŒ;˚˜ø˚nªÛ4˘›?,€‚ƒ~∫èŒÕ=z\.W±†Æ~¡Ç˙∫€˛r‡©Súl{[4ù<xΩ˜<πma]˝¢Eıu5Ω^p˘#q–ﬂ%·Æ"#6,zI∂Hz)æoB"ﬂ'…Ç1ÍÖ„b-‡QúI±ÊyC_} ‚#Ôª—µ>¸±êuÊ’º>∂7ÍÅ√AÁI=¬z˜0ÖÒX–ı6Ÿå˝¿«Qwb}ÂSM!liLc^9˜Ì«¿"ü{∑¢qÀ¸ı0æ‡ù@[E—ª§X.ÌVYàÖ◊Î-≤Ÿ†è5$"à¶ºC.á¬íú(QN48{óá\∫±ÚX√ÿƒ±ISnÇnä<≈0°◊‘Ñ©Iììg$ó°JnñÆXW)W z.Ié◊‰Xá!$∂∑!ÕêñûëÈ‚∆≤c≥{M¬ì∏©ÜÎbg¡ê*É}û¶◊70J‰t8*÷åcÇ»¥‹`ê-«0)¶÷ ÀÅ$ØI(‡ÅO)v™ìgV~z≥˙Ω˙‹ÚMΩ{©o_˜ÚúÈ€Ú«MË˜p˙àÌÛF6$ì3Í5ô;kˆ™ÁÊ®á™3Ga˚©œŒNù=xssx∏˙YR¬ê—ì‘∑Áe’oäã)Åœ√MÃÁŸ]2æ-„¡ﬂoòÅ∞AnÚ∫8Ëﬂ§~Mxàı&Íu—›f≥Û2ÿx´<ds≤uªVÊu{r©˝˝(µˆ ?¬´ÔÆyp≈j∑d…bıÎÔ0h~·õ/‘!ßO´Éµ¯µE˝öªƒ`áπLhã∏Ÿl“…63xè‰`ˇ~©˝πÿ®@?{ ß€≤˛p‹ÍÆQøæÄ_9}ø¸≈7ÍSß‘ëﬂip„∏4^Ωµ°LW/´… Îu<∏ZŸ(·w6£yùüdîâ^¥L8d·zìË!§9˘}ÿÉò_¢‹hNÜT„∞	Îú¿!∂/(ÿRlN^T˜‚19ÍÓÌÍÆúÀ€Ò8˛ÖﬂÔ\∂O›Ü'Ô[∂Û˜Àˆ‚…Í∂ΩZ¨Ütˇî¿É/âvYëé<Æ«[âG~ú,È‹mC!p'^
+ü p¯08zyãì€øΩ–˛-'|˚≈ñˆãú±Ö3≤ÆûÊ“-‡©.#ym	KD‡⁄Ò#^ÊÑHæ;QÜoQﬂTÔ¡çt¨‡>‚Œhπ√ìh˚πÉ- √5¥ﬂÀùQO{spt.Çlœ†m\gníÿ“ôö¿ãË:ÈÚÆÖÈò?‰1ÀxaíÿÃƒyÒH$Ê1ú˘ÉˆøüN|_M˝ÃÃÀ	â^?„Ú◊Ô∞êˆuñ’¡(–$˙√LLAœQ'öÑ≠4ó∞Y©¡`+äRêç…Œ Ögœ^∏`6ƒ∫√Í{ÍIı0v·X‹ª∏|˛º˙©z˛”Oq∞∫L≠∆+p=n¿+‘jJ¨!pñQ/óùÏ‰πù¬2⁄©óÇ≈ÇÇl Ó¥4k'_dÈ\îM`˘ú-Í+\®n∆◊·\¯Cñ…À£±8˙áTı[∆ªM∞^>√r≠{\q(ú◊≤≠pön	¡»|ø≈∞√oèû‚¥+–éCYé5∂…T8˘YD.T—‘óoyÁá≥nÆê≈WO.®w`Ô Bê9H
+
+
+éF—A—¡©(5(5x#de[¶°iòbﬁôôAHMQxdπ\ÓÅ^‚¢≤3ó5NyÁ∆õ’±«›Ù:Öî"üq”® %„rË>}[ﬁæÒÌßçw]˛àø 4ˆB9Æ>»æ√_øJ~⁄¥CTVE>∂√ø)fù∏:.–ﬂÄ¨é¿û÷@©Ë#‚¨mÁÄ©«[4œœD|éfÍ7‡Û¡Úh‹Á£¢{“ƒ@ãu}p™÷ËÜ5Ÿˇ£Íu˝'◊WùòµfÛ„õ◊nz‡æªoövhz›áU;£Ó&ŒÿV~â”â„ú]Z^yÈ∫iß˜é√!äÚ¸·[g1o*´úÄñ	çt)8 DL(äìÉnßÄ…2=6 ê∑Iº1 \ ònK2À9öÑ˙2`ﬁÕı4QèC’ƒ∆}≠N¡[]x«âÍCÌ≥˘’ÌÀ…Œ∂ıoÍWÿä« [Ä5!¨ıáπ¢y]¯ ê:Î*€ Ä∫]&Ó)¥Ã¥:ÇD#(G"k$<≠º∂Ò1eõzê†6ißÃAˆ ‘çîm'…¡ˆπÒE‡hpí˙ıΩ≈ﬂ/∏ÒT…Ω7ﬁ;˛@ïpB=ˇâ—§~yÒkıBødúòôyW„‹;˚Ù•¸Y¯≈¿V{†ÅÆH¥#P‹f\eZi›Ω.lµ”®qßà#(≤áì⁄Ì9ÎÖfÜÎÖw®Pªd.XãÅ:∫.`®j∆ú»ùw√_π€çÁŒÿñø„∞uƒ⁄ÎŒcá˙äzI=≠æÄq∆¨π≥∑xˇ∏£jKﬂ>œË◊OΩxÚ+ıæW‚:¸∏BuÏÔTDÆ ¡¡éw¬9`'Å4ú`§≥æØÂ‡‡˝∫ecªt„i.ÉéÑ=I*…$¬4XZ·(uÔnﬂØﬁ≈≈∂˜Nú¸ÅÁ˜É«[¸Òcæ,%¢,WØ`cÏ$Óà@M}¡ #V'€ıF“#ƒ“;ƒﬁSKB,=£z$Å!Äè£,ÚÛ•à[Œ—Ã'≠;«ú4}Ë•Ÿ™fJH(¸}Äù‹kUUsÍÍ‘ÖwﬁçC@Ãrœù´ó¯∞Ô›Gæ.ù:eÊÃ)SKπuskjk<çã„∂/>¯ ÀáoèÎ}˛>˙ËÉ˚‚	E≈≈EE3ä©Ïgmfê}∞&{ùcáåV·ï¸–≈÷uÅ´ùaN]àä11Ÿ7∑µù”iˆÙ@MB2…êOﬁ—=±w ÙË‘m;€F≠ùr^˝ßaÓÅ]Í›Í˛ √x±ªî¢º<
+Ùy''c√{«—Í\uµzüZ…]∏ÂñõoΩıÊ[naˆ|π|1[„ÖπÃ‹6¥õﬂ&
+ñÊ˛∞ƒã•’ÛËvW™”ù/V©[µµ6áñB¨•pË˙”ÈÚó ÷“Äª[&<[Ç˙Àã†∞Ö(•E^/»K})\oÊÕkx4L8≈ˇt3“ehö"ê?à{ &‚u4“ÿêÑË9;N≈¬©∂°§πU8rT›£Óm≈o∂‡75O‚X·9Â•’ÑÁˆäèÛíÄy$±ÙÜ"⁄¥⁄Ä›W†;9ı˘˚_¸QÄ¸H‡ˇÄ˜ËD`òéÈ¿«?SÑÚ29⁄™ˆkQ˚µÇ£∏,õã;GQh¥+6<D‡x—aA˜FX∞¨4nÙ_qè"
+z‚@z.–â∏Õ÷Ò«i4Üu_@∞£yX[vãY…‘,hXÕΩ¨><b∂+-µx‚µ Áø:Ì"Fπ”]£zk2≈ó˙,û9∏ˇ‘ÑÃºë#‡ﬁΩ˛¯¸ÃGä“Æ€˜Z‡–Í:ùGÿ ˆ;Uπ-§RŒ∏K∞CJˆYRíÙ˚ˆ§}ñgˆÿgf‰Ú‹î˛9!b∞±wÍÌ“+€ØWÔ∏˛√ri∫ q4¡™}≈œW)aóö/X¡g'€ºÀV7¡]ÃSÎËÈ]$§¶h´›ÿû=(Õ,ª
+‰©â|LtèX-Ô–xA◊…`N1dxÂî¢Ÿs¶LÆƒk#n+⁄ÒÓ_û,∫-‚≠Ö˜2C˝hk√Ò)˝néªì7µÕY§û\˝¨∫o…í€ÔºÈ&ú∑ÁC\≥`Ï8uø˙n,∫‡æÂ7Œ_∂Lùíï˜˝´Ø∂Êg›“>÷ˇµGÀû æÒ÷aCf™Ø˝a•˙CŸÃY”Û7ïÃ∫e—"ú}R„EÔ|r„ÃÛ7©WèSæ â±‡Éu–R]..
+∫pQ‰pI@hõÁ	Ü]
+'<ë√ı2œßÃ£ùøL‰dΩ§c¢	$cª"	û÷Ï≠õPç—¸∂ÙÖw5®”<xó+4=Z,' Âry1ZåKãıÚ›Úz˘yÿﬁÑÌålıì¬ÙëFß‘[Ø≥˘L!K≠üLä¯â¬$±ÇTÚÂ¬,±ÿÿÄ‡˘FaÅ‘†øãø]∏]∫KøÜ_%¨î÷Í˜JœÍﬂ@/„óπ7t/JGı'—;¯Ó§ÓÑÙû>ë%^$
+≥çôÌ[g®ã∏8¸ß.jﬂÜ◊¡Vı+·DkŒ…Pª&Ë ‰$wÔ$X—((ﬂÂÙCœZâœÜ,”?,¬b¬/¬h—áÚ:a¥[uÅ˛7ôñmæ"ãfN∞•%πÙ(⁄ùùÕ„iÿõVŸ¸}-ÎäÉeàñ[˘]7}˙u'˛⁄–ÿ–¯WnÙ¬;’˜’w⁄ór#@TNV‰ÁéªVmnØüYZR¢ŒÁ=^\ˆó„¬âoVØa>•‚∆T4ƒb¥ÍQ 1A∏ìXwÍ◊ë’!˛}çHÏbÖ’§/…Wõ≠/kX'ÌIù ·iN∂~÷ímÂL-ÅöÅ0uˆ«ã‘{‘º7.˙xˆúcıji˘S˝±9·çÿçÀÒ∆A’7≤G©ó>˝DΩ4*õ˘(‡´ò∆¯Ñ\vtXøî∏@	}≠	(PO¥ïx˜ívÂ; !¿6Ø±b`Qê∂2Åc‹∞ª[æøÙE˚7x.ƒ„ÊUñóWﬁ†6¡6õﬂ’v˝gg>¯«î4∏’Kè?°~Án(°¸<¯≥Äá%π¯√‚!Ó0Z&ñ±†â"bd¢lnˆ…/iØ’îo™5Å¯¢›ñˆ:nV˚nÀß â;≠~˚v∫Ç”ÊxÊ–£>.[«f»⁄,˝a‡˘ÜZC7¿’≈>–Ìwxe€ ¸¸Xó”Ëo»≥aãuÙ3¶†DˇæbüòR|'õŸr6Ø®©¥wÕàˆ:¡±yeÕwó5M§Ö÷˚’◊«~ ﬂº€Ê/˙n·«ﬂuzË¨∏œπ…ûÃL&ÙJ¸zV¶z˘À/T’b≈—Ù!„Ö-„˜5.Ó∞tàGÀd8·®É›,1zq(√eßµ$ã`-:ãîo*ﬁØ7…Wp/Â—k˚´îEÌ‰“¿ÜÁìêwNn[«?É^‡Ë<∞~€d)€d-ºñyπijº◊*∏Ñ|Å∞P®‘# úÀÀ‘r«Ä“]˛È/¢eFAq†»pˇÃÊÔ ä)2nrÅ˛0‡4V0U¶ìº•Õz√òÍ ¨HZpÃÌ7˚pØgk„•ê˘@ÊA–z»°xQ¢t4Ìak ﬂß]Ö@—jJÜËr»X›ud≤0MÁ!≥®Ô+t≈∆≈‰›b]≠Ò6˛vqª.(ñKÊÜH#∏±R!W$LñfH≈\πP-’r7Äã],›-,ìûî¸ß1ñ„(XTaç„}ÛÌ˝àCçhﬂ…∏~Üãj÷vÅÀiﬂ”¡wf[
+r®ŒÛ8ê "Ç≥°º>ÁK¸(0f6?‰Ç¡∞q:ÍåËOÆ2@'È∏òìË·Ù≤êeΩS÷qI¿É†óáYÏ«À˝@õÊz5û4w‘-}IÚ≠/,l}QÆÁ,íE…ŸuëR§ﬁ.˜·Üs£π<.Gó#O‚ätErÁ—y‰ï‹˝“˝˙'∏&]ì¬c÷˘ÅÿA¨ÊﬁÿI„Tíá]$Kö(ÈÛÕxqK≥ı≈Ê€§ªıK¡}¸)˜Ë ?Ü±3pSÒﬂ‘á‘m’mÍ
+·D€YŸ⁄á’vä88–’^Ùh°+\7Ä>ù âàìˇÇ$àX«ı„u˝4?¬
+’i]÷¬<£UGk≥˝e‚ úÖ«àqëòoòÖ+ƒb√~ºW4;∏›5\ä.àwÈ&pStÂ\•Œ¿DèŸ3äˆN.W´Ìg∆àGÄ1jÛ>+ü$ñ{ÎI….qß⁄i\Á∑:Xﬂ◊2êÙµ˜π¢û‰2 Gêø’ëËÓ¿∑{ù≠:_m	é§ºÈ≈õû~Ò≈ßq^≠V¿Çcç:Ø·O™m-ü´mòˇºÛ8H-SW™´‘2ºœ∆s:_¨a1\F˛®ü+–∏SgÿâñÈ˝M:,Y˚Ú	)@s<æh√äLªêS“i Ê¡V£:"œn1«˝`AÒëJüÓú®ΩÒ∆Z0Åœ>oooÂ©3™À ™4~®'?,(ÕtÖòw"ÎN›:¥⁄fñ±…ﬂ—WËﬂóÔÊv,W’º3sºdD·£5<%ÜO4é7ïãMÛåÛ¿öt∆"Cë©(`rlC•È£rb:ò@ﬂåüÅ^~.èPó´Âxû¨Y˘ÓÎ∏Ø˙Ä˙Q”ãáˆ cCÒj\EYÃ}†M}h™⁄$Ú¿‹Ø.kºı∆lƒbv∫√ï¬Ö9¬ÉÉ√ÉÇùé@ŸÌ‘ã;çÀÇ‰@ˇ`bsàà7Åo≤ÍuÅÆ9+†2(ÕkûîœÏ	TóÖøˆ,!8å⁄fdhp®#$$44$lÄ}@`Ü=#p¢}b`~Ñ€Ó,é∞t$P. ÷±.Úè"∏∏3Û++ÁoRs98˚/ø?oëÎ-µ|Ô¿Îßì·SfïOVó™ﬂ∂Cd~Âùáıı[ºTùåÎkòÔZ±µ/»-=ÓÍçú|@∞M6DDÚv¸o)xßçﬂÈ\g[›+B6DÜÍP®√†sD˜≤æﬂ“|ºÖ>tKÛV‘ ü:o=ﬂë&π
+k„pZxZDZdö2&bL‰e≤<-|jƒÙ»È î®ŸaûpOÑ'≤BÒ(5QÜcÉia‰Bea‘*√√∆G"÷FÆS÷Fm5l5n5mﬂ±=rª≤=™◊4ö˘ûhD˙*w=bml±JƒZÈ"ôÁﬂXY≈›∑5n˘˛œÍ)ıÌ˚‘ø._éo∫˝∫;W~¯&V∞yÊÖ≠jÛ¿A9˘CGG%9›ﬂ§‚åúqÖπô9QIﬁuÊ+'„¨-ÑŸlmë‚2ãöìyÕ ñΩcõdáfbY˜"}®ªÀ•Ô‚≤P¨⁄‘≈™ïÊ7?‰Úª¥¯2x	`€ vêÕ ¡2X8l^≠GÀ¸§@9ç∆?øoí|ë∫¸§Ω.ˇZˇı˛Z˛§-ÎlQ^ãÄ83ˇÆªÁC¥}÷Wœ©/Ç˚Z˙Ï˙ıœí≈mK’ó‘◊Ò <L£â≠óDtã+ñ–ö1é9Å~ ND"áNÍÄ∫J«[ûÔYé`!Ì]ÅæzÃ¡ÆxƒY9Ök‚xp?$ì`>Hàî)e·—d4ü!å'·…dπdÛ%„[Ω¯|K˚ªj*Ñ ]|nk-ŒCHZA„%Ævç√!^
+Ä4ƒKyÄAÏı w√ épÚ ΩL«ÖŒ›Å£SÜ§B§aT2`ùßΩb–!ïüæê ∫±Mz0v&6G|·5˘Í—ıjî!≤h¨ÇUv 
+lÉ!‘Ü)rl.∂MÁ¶%Ú>Óiπ	∂Åì!¿ÎıÇA4r¡$àwv)@b1∆rΩH,ﬂKÄ%£1—< ÚÉd>YHìtIR≤æ?–?‹úM2˘—BÜ~åÅÆˇ¶pS»~ÇP Ë
+§)˙	ÜiFÚ`WC*¯
+ù[™–œëkïFèqô'›†ük∏¡xßÓ6È.„3‹~≤óﬂ'<-2éıIÜ	√ıúÆáù√5Íu¨ø/™£@V/Ò√Ëq“Û√öÃbAÖ8ñK~Â ‡√©"ÖÉË¢‹Ä˙pIèËá¨á`/ÖÎt"Ë!°ÔºÖc‰ÑU8‚e›<f-ùÎ£œ‹,TR∂Nõk~øπ#Ú ™À“ºõ»:E5Y""Íë>íXıâ§ß^—%)˙$_øú,—?OöÙ6='B™óCπ >@
+ï˚ X7Û=Dß‘‰ö ßJÉÂ|ìÕ=¶gπ?êˆÀ!¿6çi⁄?“∆â™G›¨nU´°e∆Bfíâ‚Z€E¨™◊ ùR#ÒY ≥À-‡kŒ∞¯≥“’´ª]NB’gâŸ•»È¯¡B ¨”˚¥ÿDŸbal—y]ëﬂ/≥T'®WÁ‚Úπb∞Z®Bà˜&©x0IíÛdèLïãxìc[ ˛§vÖxk˚Yf‹¬¥mhøák‘dOüs\œr:»µW	dœ9%û‰∞ 9-Ñ[Qó)ZDp) ¡é5p˜˜\ë1Hv"9Iú4Ä§I√ôd¥îgòHf<ãV0∑E•‚®z˛ì∂3dPÎÁ$™R øµTOˇçº¶·Dü5áãÙM*óïo∑pÕh3¨QâYÈÎ8GíŸ3Moì>#m‚™’O∞£}Öp∂u√Ÿ+û="Lü=‹˘ÏQ¿)ò3∑}ö≥W|_≠Õ{{†ΩsnÅπ7K»3C 9¬älZL»¬Œ]j_ÅÍ'0˚◊gÖb:Ôõdõpû˘Î`óLxåñÈ¿%—¶	Îq¸√‰g˝ªZÆŒ˙öÉP”˛6d@os})HÁëJÎ∑Ê=î˝\b≥ˆÓ∂G•“ÙV=uËÙõŒ_‡VàÂ–/˜¸
+zô«∞ñd|A6HS5"˛ÚaËœ√Êd8®”õWπæ'Ñ!‹4äûèCö’Âbπz'æAÀß'_˛àô_ 1…âuı÷ã»i@zS\o>fSéDæ∂>Êu€j#ä	"¡&Ω…0,íòÜÙ§è  –&€¥ÑV{ÙÒÖo/§yÛêúƒÿa ∞®·±„îqQ”îiQ5êp‹§‹U{Øro‘£ £QøW~uP9eOéHä·äëYQy[ƒí»˜Gnäÿπ+¢)“JÛﬂsíaÿ	ÇÚñQ{D•t{\»m™Ω˛∫k›w”äË=Kwûƒ˝ˆÌ˜’ø2°˛”úàM¯RŒòQ„®éª£}È÷Úiolzy_ÿÑºÑlˇíÒd‰”AgêárÖäç«,h£}µÂı–Õ¡«dÑü+ÿ®7ÖXY¬	â[l≤gtíˆ‰EG–íVógÑ=É,Pé•⁄MP˝¸˘ıı,≥ßÒM,´ﬂæŸ∏gå∫ó≤m√ÜmO¨_ˇwbÊ4ıµ∂g¶Õ‹$h˙LÂï
+Úr†ÅÆtÁÕGL«Âç6~cà)D7¬ÑÜtØ∑]º`˝õ∫ò÷⁄:Û8VsÈRy„S≥W‰≠z¸ÒUÖª
+?I}K›Î«ƒ…OÚ√‘˜ììûzÙ—ßí˚©ß"#Ò@lám`§¶CSÈ≥#@–™Ò+h#:f∂méI´ÕØ„Õ$ÄG&Œ2¬0ÑÚãÍu5Á.ûk±ûÎ‰[ˇ1©RlRíIWn•Ø åŸ’¯¶˙-ñﬂlÿΩâÚØn˛|rÄõ¸}À¶“©8ÿ≤ßµΩF9Hwü~2Oﬂ`E#]Q»˛¨?"÷Òª¡Î˝^7Æµsí›ÑFq&Àê0Üasóátî{h•2|x8E”•=‰ÍdúÇMπÌ9”∫{Øˇb—b»5è©O·±8Kxòzˇº‚äõ≠\J˘M7ç•∂$ı√©8˚·¡Íã+ 5÷tƒl≤¯ËèÆuÖYlî6äx=⁄lwÀúøÈÙÇ…îa1hØ¯2_7C[⁄Ü67kÖ‡s…Ù!U2{ÒŒ%,—-ë8¿0«Z>cK° »≤WrÜ‚dıOÍ⁄]ªéº#|>pTÓe‘∂Åcp?O1Ÿ™ôÇôüíÌÖ∆∫zÜY≤	<ÓXÔf°›¥;f£ﬂ{ËÈiD&≥ÀÆåáƒ˘|≈Âú&iıõt—‚Ó]‹€[Òe	Ÿcê(Ì9°ÔA6ÈÚHîl±U/b„—∆]c@ûTT6óNﬂs]”ñœ¬Ík.<4s*Ÿ˙NüZ∫µÕ¶~≠~§D·†©k∑qÀ™µÎ∑¨\µ¯ª‚¢7•∫ÇM<¬Ú)øcˆ◊≠õÕò3°,õ…d±“ÚÅf—C[ oÍ›íˆ;ñ84MµıÔ´Ÿ„${ÂUSWõ¨ˆ—	µK®	_ª∑Ê≈◊∏ÌÌ=xÕäöêòÿﬂØi?)¥oõ9ÌÇÊ_‡@Ò†œÚ‚`UsÌÊ7sî¨›û[∫Ù˘˙b}≠~âûÔ\ÀÏ¿Âtu-_¸√1@•ﬂÓ‡.P3L≤†a.≠ÆÃ Yxœ∏Ÿ*H¢	õå»je‡µò…<}˜éŒc+∂’⁄ñÿ¥yDÔãﬁ˘˛rÙÈk sºsÓ9˚≈ÁSÔùX„È|òWF˜∫X˝p7⁄Ï+ öêµ{Ò- ;àrlá8DóM≤uS»4q≤n+!.&s˘π‚›ù‰6˛·›z≤RX%>¢{ñÑrÅ¬`ió%åë&r”§Yê-πÖy\-7WX(›¡›)‹#=»=,<"Ÿªóºoh?ÕÂ™πÍXu≠–ˆ4~Î&¸∂⁄W£¡+èàg–fé¢›Ò˛∞F(jÖ%ÇWå˝b¿˜-öÕnGH∑¸ãU∫‚BÌ~z^áQl9•ã!ØGÏ√3J&qtÄ…otd®)‹⁄S´‰ÇÌÜS€mJ3Ôk¥Cáû£oè&≥óhÈsQó%26)6?∂6vIÏ˝±O≈Í¶aÌEk¶~æ‡e”|•Õ˚nxÛ˝£û´}·uu5∆ôπÂN]Ì*òUß#ûú’∞ãl≠®æQ˚Dn¥),dﬁúmÎ€ﬂ„FÔüÛƒ£Ì'˘‚-3äk5˙òÕ }W⁄ÃÓ´€Ãπl3ˆ`3è<‡≥¿C3Øè<h›ØØÀ_‹Ëá6_ßuøñ2¬>‰ä∫ﬂﬁÅ˛√Ytùﬁı˝äÆ%?ÓÖyãÕk\∏∞‘$ñÎg‘‘gqY‰∆çO“#ıUµ∂WÒ  € óÍDa:‡B„›Wxgº{›º@váC¨s±®◊%C∞û;we»sv∞√õ¯wAïÛ£|Èíl°/˜Bÿ€‘æGî∑tI»@ö/∞àG˝ıDÊØnﬁ‹%DÊÿ˙Åeu8À\\ê√tâ∆>‹∫§/]πÊﬂ%*S_≈Ìá–[∏ÃÔ…öo^MÊ˘¢o{üé†ún˘˚o;Ùâ¥ Ôlêø⁄Ã∞¸D‰∞·!ÛÎ˙›:Y4!…ÍGç√üáƒ^écﬁêæ9÷Ï}ò~•*ëñƒiâwØ§¸ ÿΩ»Øw/íh˙wÌm|Òæ7Ëº≥!oö	Û∆¢˜].ìë3DDF¢N“º< 22¬©’ﬂXNpƒ~<xΩç_Ô|Ω≥7>¥¿†Àè◊ãΩ‘‹rÆ{Óöe˘]Ìf˙Ê≤ÅVßÎızYo0&ΩEà	1ÜòBÃ¡ñx)Aü 'å	¶8%M¢"166ç’èë«∆G≥öÏ~iø~øºﬂ∞ﬂ∏ﬂ‰4ãfùY2ÎÕ≤…0–4<nFúû÷∫È¯¿+_Ø”ätÙÕ>®˛ùÂ•cKÜcˇCÍ%µ’Û≈¢9g*ggWˇÚ≈∂“˜ Á˚*))%µOÇA≥·…›{bb∞µˇ¡iIâ&)b”ÔvÌà†|ynÉú•⁄b$Ÿh√ª•çHñzNF`ı3tyt≈äcõ¸XÓbfπKsgÓ“‹Bøì¡ûeπÇá£·˛ÙÎaƒbµÿÚπ|ío/ÊäâF(ÜÅC†Î ö“ÿ∏|Ω∫¸ö©˚‘£«üﬁµKxL}Ò2Rùπ/£ßè„S·kòn _"Ú≈Ïôu($4ÿx*‡X–j+ﬁÌ'r»ﬂb≤eÅo≥Ühˆ°πÂs…ùû-t	Õ£˝Aˇhı;HcoG˛⁄sÆ‡Ã∂¿,m4X\˚áÍﬂ¿{∏µ◊©_$‹1/4¶Áé5\‹61ÔÜ§—Ç—€W÷I∑z‡ônı¿ıø¨∏ê~√Œ *¥ 0ë+Áñp˜s∏&Ôv∂c∞}»∂Ø`s¢ ë¡¸q	·{¢∏â„†˛8ç§ÒIR& ƒΩ˘bÈÒ|'πC∏S\ÖV·5døRX+n#{Ò≥§Gg}1¬pƒ≥‘,u_‹÷Jƒ6h>a4ƒ–p†ﬂàoæ¢æÿ_´/ˆßı≈˛¥æÿˇ'ÎãgÆZ_§´ﬂ¢¥¯±]V‰T.UHí≥XqÜ\%/ñÿd`¢ñ|L
+_ AÅ\ ¨{¸´h0~˙ 9––˜‡˙qbo©èæá¡iL4ß¢T‹ü"ÎJÉå√ÕYúVNÃíFã»D~¢tùæ–Pdúa.Áä˘ôB±X¨+ñ ‰bC#WÀ◊µb≠ÆVjêk ÒVÈ.˝ÌÜ{åÀÕIèÔ7oÂû [˘'ÑﬂIOË∑∂A$‚^ÈY„+∏ôºŒø&û‡Níw˘˜ÑÛ“ﬂÙ>3^«ƒäÈ?e¿Q£Ò‘qÿß™'’˘®ÛAtmÑoÁπ∂6ÆMıÍØÚ3‡˘ÆÃü™/v≠Av÷}≈Füëu¨Ö6t/6˙—C@ÁZß˘¯è*éø@ÑÔÅ—[I§^!â˙2T?í‰Ë»T˝LR•Ø'7Íóí%dô~π˛at?πü<,Æ”Ø◊o OÈõ›û◊”Ì09Lﬁ‘ø©?Féë3˙3˙…á‰K˝ó˙Ô–W‰;Ò≤>ì7JDˆÁ¬¯0…_é4Å–˘>RÕë˙ÀI¶Q‹X~¨4JˆònGK∏Â¸]‚riâ¸0Z…≠Â◊àk•UÚ„b˜<ˇºDıÍM˛MÈ∞¸.:∆ù·ˇ"ûëé…ü†π/˘O≈/•ÂÔ—∑‚`≠Ë 2^ê˛£ZÖúˇ/ÄœmÍmmﬂ´∑q√∏uŒi?”˛û©>FÌŒk;?êõpç¥Ñ#Xô—DÃÙÌı+›êzÅπYúfô≥
+H^/ΩG–n´≈l–K‘'Åß∑˙Ñ÷E^⁄K
+Aiæ'(ÏÀ??%1ò’ñNóEÀ¢nÆÅªú÷CÃmÌÈ‚∂é{›V0èıD@√tÇàÌÇ]¥Îz=ƒ:jcÉ» qÄ.Õúf…@x√g‚,Œ-ﬁŒ›.‹.ﬁi∫”¸0∑
+ñkLkÃ€∏Ìd;ˇÑ˘	À≤èo“7…œû5=k~ï{√ÙÜ˘5À;‹y.≠√µô±∂Zé‡„˙Bò)W„≤>ÚfÌu„É¿.⁄%Ó“û[˘˘‡±ëæ˙,ü	|◊£ª\!¨4Àä¥Nàöª…FZüÂq∑˙Ïë‰ü¨œé*‚&Í*πr›|nÆÓV›
+ùj.Y1pè¿*F∞zí8)—@∑c§Ü˚§«§ß…A	‘Xñ>"-íÉë‚+„6í∑⁄wqπmÅ\n˚|qk˚⁄À®ï+G`´Í.~¨ìz†ÈÆ~ã› :ı!V{∏AP¢“7Œ¢f¸°ΩŸ≥3‹a‘ÀBè@. )õlú÷„Cè@úO¶9Õú¸¥Ø —∑íË”À4ÌΩPV$ÏEáaﬂ˜†5`à∑Ä¡ûøÜ”*˘]'ﬂ{µÍæa√Ó´zıΩìÀ&L©ÒMXV}∂ÈÖ√´œ4¨:˙¬Sg'›∑ı—˚°˜≠€∫|Â=Ê’p¸âNøÎ≤óUI9ﬁz‹˚5\ˆ˝®O>√/!	u£∑ÿïÈ4Z§PÉ›a·Ö†–f–Û°•Ÿ∂ŸÊëÏ„«£êH;§ ûú‹6Ùàñ&2ªQ¨Ω™}≥Ví90w–H…Ï§ª îyÔÑ)œî	˜fv•Ωz“Ú≠ÎÓu‹˜Ë÷˚&ù}ÍÖ£´Œ4Æ:¸B}ÁÔNëXh∆∏@+Bç»ü<‘¯∏≤Dh_
+:ﬁÚ~ãı0c<∂”&∂'›:æ“H7@P85{wÒúÂfIgyd˙‰3ÁÏÇ3ãéûM|Ç\Ãœ,"7æ£9ñÍª˜˚…HA#\Q~#ò*ˆwDÒTX‡jÔFD9Ù&?C$Õ∫ÿªçÔ7∑0óAøIŸ¬Ê'ÌY≠•]ùœ]µ&C∫g¨v¥ÌƒïeÂ≥ pET¨_îÍ¥æE◊«$ﬁQ4¶"B-çÌç◊_ﬂ¿›”Óü5H6∂éüóóò§˙±ﬂÄ‡ä÷lª8p›À–oP§ƒ^9yÎ&Û)ﬂÁwum;-GınË´›‘Ú§´V¡7Z£æ´˚>Ÿr‘˚kùn˛(*'2zK‹ÉN
+°ùd)™Ê^ÉÃy+é‰˚†ó‡˙=¬hÉƒ£b+Z¿’£ó»6‘˚>≈—q0æ‰Ë°p8˙§Í4ˆO`ﬂ˚]∞OÖ˝1ÿ{œ¡>õ§†Û∞/•0|;øÖ~›!ˆC≤Ë@Ñ3®\‹üÛ¥]| Œw°\+›//S‡:Ù”}˜‡∫ÙßµO1ÓΩÑVç k1\ò“€hòÿ≈
+o\né¢©îä3|ﬁÛøITˆÈB9ö,ÏG;¯CÏs™Pç&X£±ˆ.¥É;D˜ÀÑ≠-MD€Èua±6éˆ#_√¯óÄŒ∑Q(‹€ Dë∫24ZàCë–v€(,H6Z0O?}2 z¢kP!x„=∞}Ä9\Ü/p5d2©%èAz¿_√OÂ¯ª˘M¸9¡O∏U¯TÏ%ﬁ ˛\ı\›1›EIë2•
+È^ÈS˝Cr≤¸†¸Å!⁄PhXbxœ`d¨33∂òÍLØõÃÊ}ñÀãñØ¨Ò÷[m”mó¸¶˙mı{’ÔØ˛ºOˇ¡˛u˛mc
+¯´}ê˝f˚ßÅÒÅº‰ts–+¡∆‡)¡€É?v<Ëh	È≤'Ù°∞⁄¯;√?ã@3#∂D\bÁ&π®∫!xZëãj®üî›!∞ˆÒÈÂjúÏmc»Ÿ>Ú∂ÈØ|Ôm±◊€Ü¿Œç˜∂d‰nÚ∂Ed·ûÙ∂%d„Œx€˙Kﬁ∂…Ô—^wx€f‘»ro¸„ê˜Ωm‚á|çË3IHqõù∂1
+ƒox€íóﬁ6A
+VΩm)\?o[@¡\ô∑-¢Óo[B—‹sﬁ∂Ê˛ÓmõúÉ…Xo€å*Ü8Ωm+
+“Ïm€ê4‰S4yP-öèÍP%öÖ*Px≤^®≈¡g2JÇ-Z3°x8Ë”ÄÍaØCnTÇ™Q<\ÕF5–?ZÈ®
+6t¿™ggn¯t√òπp,ÉûÚ/òu@«¨Ö0”\òk6å©ÅﬁèÛœÕ8
+Z≥a‹D‘=J°o	ÉÊf#JE
+@©Åc-Ùô	p+°ü„=0{	ª'#4“S;øÆrVEÉ“´4NINJJQfŒWFT6‘7‘πK™„ïÏö“%Ω™J)†ΩÍïwΩªnÆª,A˛—–tha…‹ÍŸûöY àíäü8 =ªdb£RZQR3À]Øî‘πï •∂qfUe©RÊ©.©¨Ã∫ì8ûXóµ¡„Kj‡dSEJcÑß™ÏßÜ(ù›∫V~ıêâLı¿A„o2H$•¬w]}•ßFINHIÌŸ∑Ôïp)ÿæW√§ú◊†¡´û>\ =5¿œbJ“ "åa+Û¬ò0`¨>Î@ÏnØé)H¿u√T—–P;81±ÄŒmL®˜4÷ï∫À=u≥‹	5n∏ùŸüB˘î˙«¶CÔQ%u3Ewç4˙Rµ˛mîïB Ç;Û°OY	˜j]Ã0(◊ÍÿjJÍ‹+8y%ù∆ÿÿÕä∂´—Æ©D	¥∫rÌ«nA¯ıõ¸ã\ÕoÔ‡Æ.ÔNö+·éÃZÏ
+’¬j∆Î9pÕ¯G∏P Úºj≠”∏*NÏû€K◊,6KçWÍÒ^πk““f”tL”˜xÜóáIøÜçØı∞6É†6xu¨“´%Ü∆iŸ≥Åaq•>ï≤~T5Ë>¥∑Üª¶ÀnfˇöÓEw—íh&9:∂å}÷3ºJaLâó>ôYA)hh5É“¿Ó¯¯S≠*Ø%ıÍ¿±sÍ”(˛†øöˆ”;yBØ‘2´)ÉJŸh6eåÇ¶k3·nª´Õ!ˇÃÒ^k.Ãç'ÛòT0Ø‘‡ÂL5ª÷ï"u›¥R√∂ëÒ0æãthªö…Sìµ‹≈É‘√Ë¯ü†#æÉŒDÊAY≥v•ó´›•ˇÛT˚8ßa[€°—ØN≠Î§h„Gı/ö¡gÂÃ´◊x)twô±åÈÒÏìrb6Ù(e¥>>˘ï≥H§y6üÑJŸ‹e„J/¶Éôuz±£?:Áaû°S]}Q'~Ï	j†É◊ÍªııŸJ'«∫˙ÄÆ„Fs	√\fæπªÆi‹–bI…œ»”√¢†‚ï}5˚ÏÙøD,—»Z‚•(°ß~n,Â…|ol—fß</g8ñy5©äÈi]«S ”≤.2Ô™uæZ¬"b%ÛUÏLÓ†®åaJÂU”Ö≥∫≈Um&ü-a⁄£ÈÆoé+˘SˇiÚa){)Ë‘∞&£_éA˜yÆ‰«’pã˜ ªäç´¸	o.wHßé˘ŸÊW:·˙Æ‘wh§œ^ÆånØüs3*|3ÕcTï±Ò—Wâá—t_9BÜ{æh›EÀ4õ…π"æÃdˆÓÈÇk£◊|z2ÓV^ÖcnXí6xcÌ]õΩJòGuwåË*wgﬂ˘™ñR¡<º¬>ÎΩ8∫ô&˝îû¯|›’|wã5LÓ]˘u5Æ ]8◊UÜø÷VÎΩ˘ª‚•ƒgm>K¢ôCUGÓQÁ—b-”Ë9púÂïò©V…^ıﬂÈ©~ö™ô^i∆√ÚNçFlû<îgtû<8+Dì è,`˜≤·öy\‹ôgÙßMG1π§≥;Ù~4≥∆I–¶Û–KÉQ G
+ªÆPÿ
+;ßgc°.¿¢c3–d6G@òÂAõ¬Ws‡3√€èé	W&¿9mg!öÖjÛ—X-d∂C«Q\4L·zÁ¨›± f3˙0g ¥˜.˝1◊lè‚œÚ#⁄Œı‚©qÆÄAß<¢ê)ÃëÄQ;£W'¿g>Ùœ¯ôŒh÷∞Õe4d¬}çñÜÅ&	£ëÏGcãX˙s≤Öåt¶Boœx&GJœ(6ûŒ:ñı“0ÀÛJô∂;°$xy©·A˘?±cÊÒå˛ÿF!˚¡Z*õtÄÔÉÎ”ù,Å‚-3nL`Ù•3>‰±F∞~îãîü9W–E*#ø®‹(Ê£ÿLÈå#„ØJâZWÈ\M;‰é≤}åS9¨˜x‡cÙœÓ∏¢Èc6£u§ó◊LMÔ5ù»È¬›ëåF*Ÿka÷ØN•3ﬁußÇ i√øì
+MÈﬁ„».<Îî~ÆW∫>|
+ŸÃÖW· $fã¨W:ìı¯…dˆ;Œã˘ÑÎÙº˙ô◊ÅYw˛˙Ï»◊Ôó¯ñoÓÓ≈Ù)«ã·¯nh=‰üÅ´˘Æàk•lù”–·∑ªGÓÆYcg6⁄5ÔåÔ‚kªföŒb}´ØË◊yU[-i1´s≠”5wª⁄
+€∑:÷ry_÷€ô}hæ[[uÕzÀX~ÆÂÄıYâáÂÅûéÃdª€”kΩµO∑uùπÑ≈˛¯éπ|±®ññWñ∞lÅŒVn˛tÑí¥2¨eÒ^õek7x3J_£∑/Ω~„´a_˝Á«2PÆ*-WÀ∫Úøé…ª÷ªñ™d¶˘dÇnÚ≠À:yB9†’›™ØêzßˆQhÉ—ïU ÉY]0/cºñëV√£s Ã_˘j\ˇ˝™”o]‡˛_™…›ÍAWf^ˇæzê|’zêÚÆ…ø®‘=ì/ÌÇSg≠√◊ÛóUPØVaëˇku%ÂGu%˘ˇ’ï∫‘ï:+ˇﬂ¨+…›"ÏØÆ$_eµˆøPWíØZWÍ§Ë?SWí¶^ü©+…Ëü≠+u>u˙-ÎJùˆ÷ΩÆÙS—˜ß´K⁄˙\À$˛◊™K2Í^]∫zu„?S]íÜªJ˛oWôd¶c?Œf˛ÛU&˘∏ $_QeÍ\Î˛'´LÚ?¨2)ˇ±*ì¸OTôî[ïIf<òP«0l5nß√˝ˇ\ÌHæ™Ãˇ[µ#˘Gµ#ÂøV;í≤v‘Y˙˜◊é‰¢vÙspˇΩµ#üg˝ÈàÚ„äè¸+*>]´4øe≈G˛ó*>?^≥˝∫äè‹•‚Ûsuáﬂ¢B”#¯.‘YiêŸ<Ù,°LˆÇ}Øçæ◊Ò2ù“´ﬁÌVf∫´<Û‚î_\ÇíU5ø∂¢^©¨Æı‘5∏ÀîÚ:Oµí^ÁûÎ}	Ã7{ÎÆQ{ÎÆÎ4≤‹9˚Dw]â¢°÷ÒÍû‹˜gˇ‰ø‰˜ãﬂTÆòπ≤^.QÍJ ‹’%usO˘ïPd9ﬂ]W]Yœﬁ°´¨W*‹unòkV]Iê¥Y08V7ÀØ4xîíö˘J≠ªÆxf6 «*Å%J) -CœÜ
+∑èO••ûÍZËN;4T t‡≤ª¶∏ÕX¿ îí˙zOie	Ã'óyJ´›5%üÚ *R/
+ëP∆{ Ê˚£„&uÓ⁄:OYc©õÅ)´¬*g66∏)r∑Ò Ê“™∆2ä…º Ü
+Oc S]ÈùàŒPß±¿6÷CJNºRÌ¶TÀLAÍ+‚ªÃOÁLÙ‘)ınêÙÆTΩ‰_15E¿÷RF7»ÎÿDÛ*@±~4Ää°º±Æ&t≥Åe•ﬁØ‘7ŒúÌ.m†W(}Âû*P6JP©ß¶¨í“Q?Xñ\…Lœ\7£@”"Ü@á‘x@ı⁄U*ï⁄N–Ó)ı%UUÚL∑ókÄXII7:=5†uJµßŒ}U≤ïÜ˘µÓÚò(AC™˚›Íí˘`-0º¨≤ºí*ZIU®4 hIY£\c5–í:¿´±™§N¶ïπÎ+g’04fi∂
+É®Üñîêz:¬áO˝ï3Qê2L¿VRuu ﬁ1><:°z5UÛï .j.SrÍ‹ÙˇÎd}i£û2í ≈gn–9w4œSWVØDwÿa4ù€wCé¶fÕXí…Ò⁄ÀL7XÖ⁄2†<ôÎ©Ï@Ã}CXåRR[ÊU2≥ Moh¥d⁄ê;ÖRQ“†Tî‘DwM7ûP≠Î‘Ó2•±¶Ããp'™2CN£Á§ZÔ©¢VÕƒFÖT¢TQÔ∂‚ÎX[R:ßdvX„ë©™˛sJ’m*pXÄ¢ª™ú"5:C…ÃÀ-T∆ÁeNJ/»P≤«+˘y≥GeåR¢”«√ytº2)ªptﬁÑBz§Á)yôJznë26;wTºí19ø c¸x9Ø@…óüìù◊≤sGÊLïùõ•åÄqπyÖJNˆ∏ÏB Zò«ÜzAegåß¿∆eåßÈ#≤s≤ã‚ÂÃÏ¬\Ä	»(ÈJ~zAaˆ»	9ÈJ˛ÑÇ¸ºÒ cÄÕÕŒÕ,ÄY2∆e  hd^~QAv÷Ë¬xT„Â¬ÇÙQ„“∆∆+ ,H.PXó¿`(È‡Ò£”srîŸÖ„2“«—æî;Yπy„2‰Ãº	π£“≥Ûrï@J˙àú7 edNzˆ∏xeT˙∏Ù,Jéo⁄M#ßì2êïëõQêûØåœœôM¿«ÏÇåëÖ¨'8ë√–ôó;>„⁄	p˙˘¶àó'çŒ`S Èo$√åëü‰R8ÖyÖ®L üØ§dèß…,»t©<Û2ôL ~R·ÂzÒ•2¢◊~¨–ãéˆ8*#= éßh¿π[_–ÆåJ›µT∑Ω∆≠πFÊF5ﬂœ¥Vs†¬Y5`∏⁄5÷Ñ∞ñ≈¢éÊ›:6«ÒöÎeÓ¥"ëÊzÀÊ∫¡÷SW‚©ì=‘ôÃ´¨gñ!∞⁄£≈<•æ§
+&ÉQ‘äX/ï%U0¨æÕn%˚Çam]%ôWWŸ ŒD)iÑ´uï7z√pù7L1
+îN
+Ë,ùŒA√øŒ]_Q™rÆªj~Ù≠£±åaRYSÓ©´ˆíŒÿW⁄0ÿó*4(≥2OÉÏ©õï†»2À∏˛Â‘Èó~?‚∑…Éd-R~M$wÊA ØÃÉ‰ÁA^'_  ’˚b∆U‘ŒÑE˛Wr%≈ó+…ˇπí¨…·ﬂñ+…ö¡˛Kπí¸ÊJrgÆ§¸ \IÓñ¸ä\I˛©\I˘Âπí‹%WÍjæ›“%àÁ‡$~´tIˆ¶K øî.…›–eÎ∆ﬂ:eík< øú2…øi ${S&Â◊ßLÚï)ìÚkR&˘™)ìÚœ§Lra˙ƒqcÚ(⁄È£Uv$wR˛ØdG≤/;R˛ïÏHÓö)ø*;íØö)ˇJvDïµõ°t$>ÚO&> ?ë¯»?ü¯(ø ÒëY‚”=w¯«	MÉØøã%r|$¸+ﬂLduª9∞'≤⁄Y{™ó¿ûØ÷¬µÓO˛ÜâÛ*ÁT&VÇ≥∫!°∂¢6—Î1’?Ÿ7ëŸﬂÂõ–tïøÙ[π%∏'R¡NdÉcp‘
+g1(é—ﬁk—¨m¨∞˚ëË98F¿åá≥ªa»«P«v≈¡é¡ÏƒéÅÏh«»PÌÏå∂	ˆgm?v¥`3Z˜-Ïå∂	6a#∫Æôÿ5:åxlƒT◊Ë«%pÕÄe‘Æ—;é.∏FØ¨g#%v‘!#;“‚ÆáÑt,2∫v‰Y/¬(‚ÿÃé»uyπ|QU“ˆCº–¶í‚I´Jæøî%|øà\ "ﬂµíoUÚçJ.™‰ˇ<GæV…ﬂUÚïJæå TÚEã,|°íô¥∏¯œ?ìÖœì…g2˘[+˘ÙÅ@·Sï|“J>n%Á·‰ºJŒ©‰#ï¸U%gUÚ°JŒ®‰ÉVr˙˝`·ty?òú⁄!ú*#Ôùt
+ÔµíìNÚó∑ú¬_Z…ªÔÔíwNXÖw»	+9˛∂A8Æê∑‰œ–„œ≠‰-Äˇñì{»(ã!o˛)@x≥'˘”Q?·O‰®9∑èÑì7»ÎØ='ºÆí◊^ù&ºˆym	ˇ™ÎÚù¬´”»´.˛èNÚäJ^.#Õ˜[ÖfïºF^T…*9¸¸`·p+y˛˜°¬ÛÉ…°É!¬°drÄM8B<gÿ»s˚ç¬s≤ﬂHûÖ…ûU…>ï<c'{˝»T≤G%ªU≤+à<Ì MÅ‰)ÄÛT+Ÿ	;[…Ô°ˇÔC…¯ÿ±à<©íÌ=…*Ÿ¶í«U≤U%øì…ïlﬁd6´dìôlrÒÅQ[…≤!Ç¨áèı≠‰1 ˛±0Ú®J÷=Úú∞N%è¨ù&<Úyd	øvπSX;ç¨uÒkT≤¥cµJN ´`‡™◊e≤ÜÆT»CF≤.≠KÑèUÚ ·Å@røï,wí˚T≤L%˜™‰ï‹≠íªTrÁN·Nï‹·$∑´‰6ï‹öLnYEnV…Rï,qê≈2πI%ãT≤P%Z…ç≠dæJÊÕ›*ÃS…‹≠§±!Thl%°§æï‘-"◊´§÷/x‚IM+©n%U≠déJf´§R%•F°"ôÃRIy2qó…Ç[%e2)sÒ•3e°‘Hf §§ÿ.î¨"≈ÿ&€…ôLW…4ïLÖÛ©*πnJ®pùJ¶¿ŸîPR§í…≠díJ&¬πÎÚDïLPIa@
+Æu≠‰Z∏q≠É‰Á9Ñ¸VíókÚ$◊F∆Eêú±Béùåc∆ê1Ÿfaåçdõ…ËVíï dŸIf …h%£FöÖQ2“LF§;Ö≠$`¶;âk∏Ep©d¯5fa∏Ö\c&√ÜöÑaÅd®â)#ÉUí@©d†?ê"pí‘˛BjI=Ã˜óMBˇ “	üílRHäãO6í~I[Ö~*I¯I[I¢ë$¯ìæÒÉÖæ≠$ﬁÓ‚ì>e§wâSI/;â≤	±§ßBú§G0†Oèc#—»$D∑í(ârÒJ âîID	s·NfÒ¬$l¯å¯P	qåBLÍKÇUd#Å0[`+±√5ªìîÒSâŒm*±ñãŸ*X¸âÂ0o∂ÛﬁwL≠ƒòL@ö!êñ≤â».^ØI%:ïàÇ,à*d"∏xæïê2¬¡(NÔe∞ç ¡˚pŸmÀpüˇ¸°ˇ6ˇ∆øpÙi±L
+endstream
+endobj
+20 0 obj
+<<
+/Filter [ /FlateDecode ]
+/Length 694
+>>
+stream
+xú}’MkQ∆ÒΩübñ-•ËùÛñÇ1i ãæ–îÓç^SKáQ˘ˆΩœ<í^J©†ÁØ3Ë‚LoÓoÔª›©ô~Îá|j∂ªn3‰„·<¨sÛòüv›$µÕf∑>]ﬁçØÎ˝™üLÀ·áó„)ÔÔªÌa2ü7”oÂ‚Ò4º4oÆ««ª€¸kı„¸∞ÍéÔóáÁÕ€…ÙÀ∞…√Æ{˙œ-ÁæŒ˚‹ùöŸd±h6y[æÏ”™ˇº⁄Áf˙ÔsÓ˙˛“Á¶ﬂ'¢◊áM>ˆ´uV›SûÃg≥E3èª≈$wõøÆ•ˆäg∑Îü´·rÔ¨<•”ÿÀ@∑•€6µh¡Á≤ºA+Ô?∑Í¨WU_U˝°ÍÎ™óUﬂT}[ı«™Ô˛t™¸)U›V-Uk’ï?U˛T˘SÂOï?U˛T˘SÂOï?U˛T˘[˙€±È/£4˝-~Áñ˛2J”_Fi˙À(M•ÈoÒ?∂ÙóQö˛2J”_Fi˙À(Mãˇ∫•øå“ÙóQö˛2&s°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙/‚≤	∞+∞ˆ^—˙<eGçªq\<X9ª.øÆœ˛–„ûøV
+§
+endstream
+endobj
+21 0 obj
+<<
+/BaseFont /AAAAAA+DejaVuSans
+/FirstChar 0
+/FontDescriptor 22 0 R
+/LastChar 127
+/Name /F5+0
+/Subtype /TrueType
+/ToUnicode 24 0 R
+/Type /Font
+/Widths [ 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 600.0977 317.8711 400.8789 459.9609 837.8906 636.2305 950.1953 779.7852 274.9023 390.1367 390.1367 500 837.8906 317.8711 360.8398 317.8711 336.9141 636.2305 636.2305 636.2305 636.2305 636.2305 636.2305 636.2305 636.2305 636.2305 636.2305 336.9141 336.9141 837.8906 837.8906 837.8906 530.7617 1000 684.082 686.0352 698.2422 770.0195 631.8359 575.1953 774.9023 751.9531 294.9219 294.9219 655.7617 557.1289 862.793 748.0469 787.1094 603.0273 787.1094 694.8242 634.7656 610.8398 731.9336 684.082 988.7695 685.0586 610.8398 685.0586 390.1367 336.9141 390.1367 837.8906 500 500 612.793 634.7656 549.8047 634.7656 615.2344 352.0508 634.7656 633.7891 277.832 277.832 579.1016 277.832 974.1211 633.7891 611.8164 634.7656 634.7656 411.1328 520.9961 392.0898 633.7891 591.7969 817.8711 591.7969 591.7969 524.9023 636.2305 336.9141 636.2305 837.8906 600.0977 ]
+>>
+endobj
+22 0 obj
+<<
+/Ascent 759.7656
+/CapHeight 759.7656
+/Descent -240.2344
+/Flags 4
+/FontBBox [ -1020.508 -462.8906 1793.457 1232.422 ]
+/FontFile2 23 0 R
+/FontName /AAAAAA+DejaVuSans
+/ItalicAngle 0
+/MissingWidth 600.0977
+/StemV 87
+/Type /FontDescriptor
+>>
+endobj
+23 0 obj
+<<
+/Filter [ /FlateDecode ]
+/Length1 35464
+/Length 18603
+>>
+stream
+xúÌΩ	|Eˆ8^’’›””sOfrùãIL@òBà!Ç¢	9H21ß,◊íà†!A!"  ãà,ƒOdw]¿]\WA—ëıÀÆIÛU=ì–u’=~üœ?CßØ™WÔ~Ø^’ÑB&¥î3n|BRAüY}‡…i8ÚãgUÈ' ~·æp¯œ™UPEH*B\‹´eU”fﬁ”w÷tÑx∏GOMõ1∑ÏÉàÕ-p!ó´º¥®DöÚj=B‡}ørx`⁄§;
+˜UpU>≥vŒ;[˙~˜k ﬁ¢Ó‚¢O\Ô"4“Ô_ùY4ßä?*ﬁ˜Ñ{•≤hfiÿÃ±è√=¿øU™r◊‘^[å&#¥—˜U’•UÉtÉÀe
+BB9¬º?Ñ∏N÷¡°⁄ô¸ïqv†¬ "Ò«üCï◊~è⁄Ø…QÖ±<Rå9e%»Öîk◊DáÍ¿Îu3ÒôBÑØ}xi?av6"ÀÏj˙©?q ëIHèddÄL»å,»äl»é|ê9ë/ÚC˛( ¢ åBP(
+C
+
+G(E°h‘≈†û(ıBΩQÍÉ‚QJD∑†$îå˙¢‘ıGP*à°¡ËV4j”P:ÜÜ£4çD£P&ç∆†,4e£q(›Ür—xîá&†|4MB¿˘€—h
+∫›≈HA≠Ë|^A;—ºÓ ‡Ò=§Ö€B™É'Ø·#x9◊ûmC—1hŸÄéêù<¬£ª#–˛§¿°K8Ì©ÿÅSu"è¯l~üÀ∑ÚÁ¯£®?_√Â˘úL6˘¬68R…Î ”∑Å≠¯CTÉíœI29ƒÁÕËCrîÏDü¿(<¿?Ç—4pq`7Z»ÕÁr·…õ¬Q¥>nxoƒ« ªÉx):Å!<7
+mƒ'ÄÆ#Ëh)…„Ç%seÄˇõ Î(Ù_èj@t'@TÆ7<Ïa¨©ÏwÈ#ú`üãh!åúá∂à≠¢C	£Pém√Ø·Û‚j‘Çéë;»=‰^∆GÚ€˘Q®Q„ )Dç {=Ì#ñ·π@;˝Ãß–πŸ|!ﬁâ>ÁuSˆÎî"sóï°CpÃ≠@” ºå,LÈ€tT7öOÄ˛ A∑ ®F»MR–t∏öèv£Ω®iFç â—+ˆ˛=7Õç¯ÓË(V∆_ ^ÉR¢fÑû”âO8å‚Î.:≥dèÎ∂I [·}‚ÆªU¨:e Ÿcö´¥^ªñ3â
+ˆ¡{H¥¥áèé¸Ëª^~‘'nLŒ$eO{∆p‘å¬·l¸$∏§wûggÔË†{Ñh¯óY∏G).WÓ∑ﬁ9~kÈ@pq*Sõ˘2aÿú∫å¸U$^≈í∞ê„Q¬·„ÁoA÷„ÁèüOÙ±Ö€¢√m·e<j´!Amü®Õ:ÛÂØ´≈XƒÅ∆ ·¿–£óEáñÚã9I'`ö&[€∆Ï1‰M:Ä–µó>üîözJ8€ˆn"ﬁèä!«@¶D';#m…6Ip ë#Gõù™*úhøG}óR£‚–Îd'˜9Cá“]ˇíGã%^ë¿Ò√û7fèOﬁÌ0Gj;Mëø„%bó%QÔ“ÁËıU˙˝Kz›lãä"mÿΩìã⁄	Cù‡z”Éçµ!—Ox∆
+CÖÆ[Ç®A«áËÖ ◊‡Ácq⁄¬BÉÉ˝|ùªÕj6ıíWËÅ≤ø®X€ﬁı£4>>xp€`˙˚p“˘§§DóÕÄú¡h09¯@[†›&·)8úÑp∏O2	wÜ≥#“á)·Ï‡˝‘ÚpÙrU—2Pœ≈C‘GÀ[¶©ß¶=^ÆæéÛ‘qEY¶Ó%jﬁ§≠W˜ÆSß‚çÙXá≥◊„M`™hßzåü):¿Gˆ_¯ÇkB'‰‹£'g0»!84òKàM‚bc“}l÷9(ñ˜ıΩ¬ŒØﬁW¨lëÅ˜˚.∑¢^˜‡Ω$_9Th±GXıÎzH&AL§≤–SyTcˆA.÷º€«Ï±0·»Eµ‡íﬂ‡6ø¡óŒûß∫p˛Ò≥Áì[/X/ÿÏ©∂Tõ›é‘DPiùïˇRg5iÛKÌ8Ò_D‡HècRB±ü-ßÙÌ◊?%Ÿ	7Nxh≈Ná®#63ú}˝lC‡}n_	Æ¯˝Ù≤˜‹º˝ßwK¶Ï?˛È;ŒºÊ˝í⁄y˜|¥pÒ|ıÓ√ıÈ≥œïÜÒ[Qªöü8d˛‚3>,ËÈ^Òº:!rﬂÜØY¬ÎM”'ÂûP«Ÿ*'O*ß∫)†{Æù—≈ÇW3@DäÑ®ìåñª˙EY¢{D˜∞ƒD≈§£áç°«?‡ˇpî¯∞ÒÅˆï=£Vıç	ä÷ì”¨7Y¬MΩÕA&À-ÜæÛ®¡‹N9øÙóô˛21˛›Bπz¯¸•Û÷ˇ∏@Yöf=õtiYˆƒzA„ö%=ÄO"0!9© &	TVååË¸Í˙<:G˙ty'º7±∏x‚Ñ‚‚	>ˇXÀ¡Á€÷ÊOù8±∏Ñ‹““6π%l„°Á7m:pê[µÊóKööñ,mZx˙˘ÁOùz˛–)Æ®i…/◊¨˘Â‚ÊÖﬂ˛üh:ı¸:uË‡iÕÜ_;#®¿'=JƒG]Õ&l6÷€Ï6CΩl∞€m˙z§w˙:uXîÍ}}ù&∏>$4’ÎQhhà∆Öá⁄dÃé¯;l>≤N‚DΩÕ«GÊ0GêˆäÛw¬}ön7Ëâà‰P“”i{∆àM˛Ωõb÷D≠Ú_iˆë„f=ä∑;cÃ°$ﬁn∂Y¿ÍÏA÷[¨m†ç«œ[ﬂ–ò⁄HíöÛgˇÒ)◊˙’Q?˙ØÉ’Ç¶ò›N›üI7h1}“Ò¥ bØ%	„)ÆΩ:É°èF¡8åÛ3ÙBΩp˚@‘◊>‹p'*¿ìÂ	ˆ…Åì√
+ßÖŒGè¢ıx∑Vj2¨v6˘6E¨Î¶7ËçíÕcÏÈœÈ∆ [∞#ÿÈñÉbp¨>“ﬁÀßó£ß3!iêæØ=’gh“h}ñcåsD¿∏§|<Y_`ú`/π#ÏÆ§È∆
+[aRûkúg[çV„µ\ì∞A∑A⁄$≠◊?jXo|(©%iORÍ43SmÍØ«Cpˇdë”·»3éå@‘6ôÖ&'˘RÛådäáøæ}¬Òñª∂e™Ûq€†tÒ†±|
+ˆkk,?ªÙoÍoÍÎì˛‹:~ÎÑâáW,D"o{|“√ØuqçÌóéTˇRU°ûY]0˚¸a—G≈Cﬁ¸zT‘˛Ñ[‹ìíßA	±ªY¨ËÔíÒ/—bû	˛&AÇÖàÛ L.!G(™ÑáÑAd·BÉXV∫G˝öõ/⁄!ÌÔ≤àè†µfìªà|d≥ı4
+0eÕ„Yÿ5ısgìŒ€h∏•Jƒ"Átÿ˝"{p)}Ì˝π˘ıKñ.kinZ≥V¥™9wNÙ…¯çø|àüáÒ∂¿xn6^DT:û#Éù˜ëå7¯R'\üd_ª”¡È"˚ŸS˙r[ dSsÀ≤•KE˚yuáQ~Ò	~˝‹9¸*£„Vn4yl–Ü≤]qVìÒFΩéáJ÷	6„:õWŸ%£LÙ¢ç`¬!áÖ7Ë&—n=>¯l“i8¸ò{¶å;¡ıyx ˜âÿÑu—¿6!¶Ó/@0è&Ø©Î¥ÅÍûjuœ@<M]7ÁT„˛√W_õzDm¿sèL}Ì’‚#xÆ⁄pÑ·vúÈ)Å?È≤!=ﬁ†#Á‰ëü,:%£ıtDS/é√˘p"∂A∞§a<%‹Fvs}⁄èmo?∆ı¯ˆc;È≈N»Ø1⁄xÕé_C*xÈ óëlDKE¬„ ‰/Îéø´q∞≤Ó≈c[Á™ª‘ó±˙ï‡πÖ‹R–!€~¥Å„1‚≠ßﬂeÈP¢\¬µ¬-›BÒ>øv√–ˆ9¥î£‡AŸ(¶v‰©c«TïŒïÆ•s{ô^ˆq9P «HIÁ6ÅärìÑ√L®†ë›}8¯gN⁄Ÿ~Ú€ôö/m∏vÜoÙ∆óèÿbG-∆Uˆï˛˙`K(	v˘ó®~ü•°"Gp6´=9	.&	Ÿ¨l~s+6<ˆ¸{Ï±´XØ~sı™˙÷9ÍQı]8é¬–…∏/NnQk‘zµA≠¡‡πx~Ä“˝Ãq'=†Í.g:i·πa±µË•01í'l∞˜X¶÷p˛∞∆î§K4•Å¥}b·π)˝√mBJt2©äGÉﬁîæÉG∑mŸ…◊åjuÂƒN¶ê]Û£ÅÊ`¥—D¸Ém†.6A‡”≠è€÷òZ´xòe!+ƒ9ÿœJƒjÙN0z_O,\ã†«œø¸2ûü.,æƒ{Ç≠Ã'cW“>_»◊Õ„Á	≥Çt0‡!ÆE≥ƒ∫¿ö†⁄‡%®>`I‡í†%¡€—ˆ ∏√h #Êó,Û áßKÇììxöïà&~Ø¥e#ìã∆>Y◊±9ÛéO˙;2nP/Ì‹πs6^5pÊ⁄ÃŸÕÈ√ﬁΩ%È≥WÔÿZ¢~¡Ëﬂ 2Ø˙{¢*W<r˙»ı˙∞z≈ß≈ij—ØÉ[î’ë´ƒïŒ'b}É}q˜P¨¡ƒ¶c)|Ûº–3 ¿ç¯1ï;R1+oZ>Q_ZV§îÑÛ‡‡iN≈áGÙ†)óñ5Ù∆)⁄E7…–UO®øS?ªÛÕÈyoÕ|ÒÕ[wÔo⁄¯ƒ#„_¨Æyª‡Sl|êDá~ËÉØ££_ª%©πÒóM€fW’ÃèÍ±OQﬁ€{ÔST∑K@Œ[@Ø8~ã]!ÿDLàS:"]Ã*Î±QF¡¢ƒôÔ5‰yì##%Ï¯`pJ,bü•™#è|ƒ˚6j/ÍS˚TÅf£˚ëŒ˜F=po“g„q∆q¶|\ÜÎ<≤õ@òz»–ìmtÇB}U´)Íâo∑ﬂ)D∑ù!G€í∑´-∏5&£ç £¿=›Èä‰u∂zkH`ãŒ—b]n‚Z–b”J›ñPø`,ì`òâ°÷6‹U2÷.ƒJmÑd=|Åö1µcêzXìuB6 u‰Ñåæ´`®<> Ì-qì‚Æ‡(ı∏˙’ùØïO~˘Ó_ΩÛŒØn{<O8±S}ÿbQ/¸ıoÍﬂÂ»-â˚7lÿ’É˘ïF¿øô˘ï(4…Â#"SΩµ¯ä-¡æ[≠-∆Â´ÇWF#Ù¡°>¡$<,((“YÊjŒ∂ùÌT!ó„:ÇèrG…Q˛àpD ˜ÜrS`Œ”%˘ƒ,'‡àóîHÖ∫•$_nÀ}õ6›÷g=öı÷1À†ΩwÑı‚«jªzÁ‡†¨G…†Éõ˛˘«7‰Ê∂FıPøVøö8E˝ÍãO’ø2G5o’™J€Aß A."*v˘6épƒ∆Éﬂ@&D º®Éâ€aWnp¡THì^Ä…':§9Ÿ˙(pŸ'qX$ÅB™0JòFˆ†=¢tÑÉ#q¯vÚr˚««∞⁄û,ú»ø≤X†©xˇ¿„å«ë0Êäˆ«à-°}ZÏ´BW∆<ëËoåÍÏå
+∂Ë¡ìÉ;∑Ñ¡º
+≤˛√ÁsΩ6ÀÓR¡XªfÛ4€äJf˘ºéômdD‰_>ﬁ†‹äá∂n}Ë°m[’≠KV°k˛P]µ¯·'‘oæ˘F˝fÀ®UKó¨^ΩdÈ*ÓııÎ≠oXüØÏ]ÙÏÔ~˜Ï¢ΩJƒç'?˚Ïd„∏®v…íZ8ºπ=ﬂ 4˘3Ωâ‘Ö‡z–"oÂ[–rﬂ∞Î*ﬂï—∫‡‡püPlbjx#‘ßÍﬂΩZ„{8‡’¿óÉ^~9‰’–√a∫ùˆCˆœÌÙ¶?”qªè'±D…öÆDÙ¿^¬Äem⁄2pÔåø®W±ıcòGÿ‘g‘O≤6‡!ç
+]Å|≈û∂|Ò)ˆe¡mìz{(∑÷´Oî¶ã†8ØÒë¨ÊÏ2ãK˘mﬁYY√_≤B.íD£«%-»SqÒÿ1Í˘HU´#–‹Éı◊£hód∫ç¸R¥¶.  2¬“ê≥m4J˚hÄX6råÊ# ™˝§7'9âÓN"ÎÍ≈m <¡ÊÈâ√Ç(†¢ê.FŸ.>©√ä‚#A´œ'iiÖg∆¬Ÿ9˚†si=Áƒ)X8uı2/]Qé\TW©´˜„˜∂·˜('q°pälˆ¡Èê∏ÅxIŸp8©£J>â~N
+ÖsE%õ∑_‹È…Ìº∏èsı7 H√à∞pG 7"«·tQÄîS‡∑„'u"uîC›ê˜`≠`ÔìÇ)˙lL^$˜´	€‘Ñ˝x&ì¡j0∏=†óÙ≤‘’;*T/Úràèı>˜Yõ¸VÅDCMzÅóC±)8ê˘¢Å>—4≤©ˆa—“≈ÛÃÚËÏèÂ˛°^∫`=
+èh˙ªÆ~û<O—jY>ë`pCq˜¯O“3%Lñp√ë#Øø4`Ú‰‘‰•3∆=[tÁ+”Z?5yRBå$ä™äW≠/]í_êrÁ-ï#ÜJÍ¶¨Â˘˘	)Œ¡}µ¸O›†ªGÿ>$5πí¸çDø#¿DvdY˙&[v%ÓËÔ‹µ£ˇ∞±…}CQOªËoÏÿ;¥g¶ΩwØûôq∑éµû>*ÆtÃÓ(ìè¶èæ<˛ÜııIvÄ¥D§$X-Çïq|ºô‘hÏµóA¥c·„“º°ﬁíñùê=4õ'ﬂ≈ﬂ`j±=<ì¿îd≠$”#äÚFõ˘ÚtˆË'Rg£Më˙Å„˝¿ÉYa˙vÂ¡{Á?–ºπç\¯‡GßÌ˙√üö∂aP„√[á∫ ’{Ê\¯ÿ353+∞„±≈ﬂñO^†û|‰Ä⁄∫hQ˝}øXås_8éÔû?fú˙™˙–¯ƒñWn›¢éõ˘Ì[o]ìµ¥]Ò˝ôªÂ,]ëÊ*S˝ &ıØ”ÀgNºÕ]4mÈÇ8ÛÖ˝xÙÇÖª[¶~:_˝V˝ùH˘o•k+,Gë—´Æ4dÉ	òÕE±M&2≤qê≥»:HPE˙Po#≤D_@£k¢9å@´Ü¨h®d»îk5√≥«œ€ª:N“óﬁp§È˝^≈HÈl·,:ãdAì–,TÖV"ΩKúHÙº/‡ÚÒ$.«8óss,Ó^RÕœ÷Õë}‹"„#‹:“Ã˚iIùeêp…R/p—Í¸O∏‘ﬂﬂ◊~◊}'s{ Ÿ}•7^®.fÒÎmà•ÁÅv	fë
+ƒØ» ‘$ÎõÏãqì¸´0õA‚|¬dˆÇ„ı(ÿŒáS'DMàÊõ,Èf¨‘ƒΩñ†Êrö™t\Dáw`·x5˛ƒcè=°¬Ω◊¨ZµF5p¸π+ãÓm⁄™^º⁄˛˜v˚+V.„ ‘!ÓÍ{™∂Ω¸ÃÚÕÂ»#o˝	¥Ê⁄!|@ ÍÁ
+4=nﬁ-7Ÿ„h7Êo[®0°Dá5ê¢Ë	GZu-qü%(,àÙhé‚…K˙ıwö;n|Öò≤sKÆ!ı"∂b¥‰\ŸÙ/©˛JùáÎÒ¯˙/Ö©'Ó∫S}S˝£zR}ÛŒªéçÖ7aêﬁ4íŸ0Qÿ„·cºÀâöÙ¿A´ƒYe$òíP∞û∑≥Yÿ°∆4à5{}√<±/:úùc1^}	º`ò˙ëzDMáqˆ‚fµ\ÕQãÑÑ´≥±?é«qÿoõ∫V]§˛Bmf>ô qåo†£ãM<◊ÑKM¸ØdÎuêüÚF í„áw»+qoò	FgπßÁxõÏi‰ﬁlOÂ.∑°©ÂàùÌgvv¿è¯zÎ≤{‡ÛøÇ¿¡ÄÀpç,
+⁄bË
+:Úm2πΩäÀiﬂÛÖ:jg{‰ë%ÕùBP™KABn"AMí˝q€ngìyï¥2îC¡∂æ|≤Ä¡
+…ı˘∂≥má;d™g.-ö’¿’x§»˚uï/ˇö∫ü≥◊©ü∂®õ’:ºﬂ˘0÷π´⁄V®‘/±∂ﬂΩ˝^µ≠}·¯	xûâ+Ò∫Q#˛pW°˙ı=ı˜Ío¢Ω¥Éo„\©â˚èÀ".–c/k€X1¯,\$ÓÕaúÖ)∞-Y[úx˚ÓœÔº”Ù∑o‡JÆÙ¶\ˆ¿∆´Y!˛9Ù4G¡±‚ñï≠≤∞ô6´=`ó)Q–
+[ç¬&A§–*¿ªô(æ÷¨ñ18îÓÚ1pH◊$ÏAãçÇ$¶zPÏÛ,ãê®PRÿ&ó)«Thj4m21ÿV—3'|˚ù£g∆≠ØÑÅV´__⁄Ÿ¸jO¶≥z¡WÆûí2ùMÑêoÛzŒt	íÇû÷ãê\àE¬†i	õŒ¶µ¶ŒEØ3§)Ã^âPg¯∞É√<ßó|πûBO©?◊OË+ç‰F√§	‹4n7[X ›'4Jk∏G•sú|§†ÉHÄN œ¨Û'=Öﬁb/]?æü–OL—%”àãœ\¢KÁ2N%Ö0Éò¶õ-TWê¬Éb£Æ—∏û<&>¶€O~≠{ùºÆ˚y_˜˘úˇL¯´¯π,|+∆MπMπòÉ√©èeR›à˘ˆ ®˛£=ô v97ª}T€Ó∑Ì∑†ª°| k42£¡¡d ‚iÕJ[/ItÈu9∫EdœkJÜ¯˜á∂ªÄÂ'vj0ƒ0ÄaD/π˙õN“q6ÃIÙD8Ω¨á %Î”eG$`∏dÄh°Hê≈`~à|7Q€°ﬁöÚùŒßªTª;íG:3⁄[e¶úœ'4È9Ÿ…9t>rÆáN—ıêπØ.EÆ‡ÓÂÊÎÊ ã∏%∫%ÚCú/èƒëHGb§û˙æx0…ó
+Ù•“t˝,i.¯¡H~î8ÿ\
+GÎ±ëî{∏^Ä‚>Ø´è®'⁄$r˘Jo!¨ÒË GzñÃ¸Œ\W®ŒFÎl6»3“ÅX U±éÊ˚È<>®M+•&∞ï…NÌbZF]í+±7@7ä©´‡ tã8ùàı¢ä#p¶8OKqÖ8W\ÜÔõzqì¡ ∞mc«VÆ˘∞z±}:`{5åˇËJo˛£´a‡ˇ©/;Ÿ•Ü◊dGMZ/¿íLúVÜ^óuQ…¨z£π+ˆõƒúV€19}cı⁄i<œQÔSﬂP_ß5V!KmU?Q?U[Ò(àÉ®-ÍÌÍF:€¡[`~3do,‚`±»t˘C¢·»nï%éß—h®çÜ#áÊµ4µ`U<ó¡‚suﬁÂ|⁄)∞∏‘øyà‹ΩÅxµ˙¿˙ı®[W)ÜW’wÑÑˆﬂ>‹Pˇ∂3ß>¯∏};ÂÖzŸ√ãîÎÍe≥rl4Õÿd2¶[Bçå9˛¿S®)»Ÿn@cQ®WÇ‘CX3F•vI†‡`ïº.¨Û—ñ&:»uc‡P,_˙ <“™Ò¢¸|ÔF6^˘≠˙¡W0gŸäã(S€‘Ωq=xÈÉÇ—3Æ»Ûà,⁄ËÑ«ûtëGN¬;õÙé&”b/àƒ9íØYêx€Pál‰C£SN€¥ÿ?ò≤€ûjøé8mÌ» R¡y>X@ ˘”ÒN‰ƒŒó¯Ò—(Gs=HåÿC◊CÍ°WB˚·~‹<Ç+Í¯:a∂œ}‚}∫GƒGtaSX©œœáÆÆˆfã‰
+M√:ƒJHõ?‰Ë…óFØòs˙¸FmK€ó´75=ÃÚ}Ëj9^ÿ<µ}πp‚˝?>pê◊~°aÈ“e‘&iΩz3»7˝¬5ÿd‰Ã.4,T“s:ôMó°aº#Á„é5˛M6æ	≠âÜ‰¨g®l“°à† s]Ä#¢ßıÙa¯Y:c—‚—%œ¬Á.™Î:]XÉ‰h ˛∞ÿÑÿq±DÀÂX° Ï&EÕÏ≠û£jﬁΩkÎ≥≥∑Õ˚¯ÍÍπÈ_-öæ˙Wá÷œˇ¯Ï˜˜ä?	[^Ôﬂo—¨‚“∞Äﬁ'˜ü¸Kb¬Ô2F‹˜ã {√¸˚º¸‘g{–{ÏäÓ[–°—.≥®9s§?.A≤?€vñŸQR"≥G¶ı%â’ó$$yÎK>HÜ¨‡B¬tVΩK_•ﬂ§◊O!ûïëˇ™˝¬ëˆê ]9A´KÌü„ŸêÀÂ+q6öÃ+ıh±]
+ñ@DM≥wÜu∂¶9ò$Oñ	Ÿ0üFüM>ÑÜm
+éL≥îΩGvøˆÍÓ#Íá`ü®ÇÛ≠ªxÏÿE≤¢Ìı¥˙>ÓÖ£(ﬁπëàûs≈4ŒG¥HOË/∆(ù¯iD'@HÄå–;ˇ'¸q&G¢:>ë^d$?RòLê•D'"'Ò‘;∏@>PËÖz‡\,+Dãä4 %„dn0?XË/éB8ÉÀ‰3Öëb À∏
+æBòáf¡¥h.?W®Iè†µb,ÿ LÜÙ0‚F∑øqüƒ˙}˚õ‡ª˝¯œ!q¬h8B∫m4∂‚˘ÆL!P ûÚÅ≤û ôƒt7ÖHC.ÿª‡	πFhmC»ò.Cä#B2HFÉ¨ó¥}#2Yè{vçúOJ∫y∞Ì8wLãΩ_ãú(p2‰U≤]Ó)DA‘¬˙ âr7VHó]r7ùª[ò& ÛπÖ‹Ω¬Baë‹Ã5	!:§Á ‡EÅnπ√:tOßGz^ñç»HúºS
+0ZÕ
+.(¢¢S§H}îmPÃäy07ê§…B¢‘OüjjL4è@#héÂLB:‹t…%πÙ√Â±FóŸeûƒAå7ÊòÀ∏i§àü*äÖ∫B©D_"ófÉÊss»læVò+Œ’Õñ™§9∆Ö∆ÖÊzÆÅ‹«/ñÈÔ74ö◊ÚõÃOõoßñäàJ)Rè#áøn:ı˝uT]ÆÇÔ~UâŸ˘ÙÄ¸¿zÂ¢∂˛ŸëóóπD/"Ÿ™wÊ8˚°Ö27,ìe†Tâcˆ§ÁLr9Xö™∑ÅtYÆ
+Ç≥“Yœw¸s9‡ïIz^á=/bN&"∂¿OÅMä$^|◊‡∫ì™¬°ìÍj¡ü8ßgÎQr€en~˚2B}F¯ås,ØqıÙd«òËâp ™HR:MfDN«ª&:=Û&ˆÔ7!$Su,p.ÖK‰Ar#8Á\“m‹m¬mR)˜Kn5gı≈Å$LÓÅcI<Ä∏dò≥í9§Jﬁ$”¬∏˛á?â7‚GO∂_<T¨Á ⁄æÜY‡õZ{9åÂ`πÇX˛)—¢{∫ê4	†r8ùG¢L´l¥æ$≥ÂQ[ö;kÎòÓvØ¬ª\†Á:],§óZJ6J“ƒ !É/	î¨ÜC
+IïÜFí—“8√R ïë
+…mòMÊHõæû‚<]†√·5|S[yÛÍ≠dO€4·ƒ˙´ÓùÎ˘UÎ˝ìD¯ÌA.øC‹ÀÌ@œ¿‘ïCRGeêÕã∫n*`µÌ›$∂Æ|âDi=7|ﬁ~Ò¢
+ømkdª≠ÉœÄ'Å¯Éˇ…Z0$/x'[¶k¡‚j
+ÎM∂WÄ‚öË≤íxØ@qE√x—≥5Œ¢m¡¢ªÿÓ+∂5é!àa*ì¬Œ≠N˙Í+—q˘œç"ﬂHÎµdªpä˘póÆ-÷:˙]Ü’ª†c•&á∏∞∑’QÍ®∑9x˚1ºB≠„˙P=>ØÜu–h˘5⁄~ü∑“Zdçÿœ;Æ˛Q›’ÿ®ÈÀN˛"∑\,É∂∑∏Ùxzñ'√1o=ÌŸ°·©BöYŸëgeG>ZŸëbÅ›8pùzP,SÔ«≥ÄÃ˘êoÙ·ÁÉOåFá\1a?ΩÌòmJ}ÿ¡‡ë≠∂ï~F‰G¸Mz…F$GF` ª«¡ˇj˙Ÿd€%∫à÷}m4ÒrU&Ü$Ü&Ü%*â·âCc\!ÆPWòKqÖª"rBrBs¬rîúúàúò™òe!°aJC¯≤àábZb.∆Ñzªz;y;ÜÜ*Ö·U°UaUJU¯¢–EaãîE·˛]◊ n≈˝APÖ‘n•eÓ≈w-vØ;–⁄:Ù–}ªé¥_≈‹ìk˜Áïæ8˘ˇ.r…eÛß÷ú‹õ’æxgY—+õ_xŸæpE|¸Œòò6öØ^m˝1@æ:¿@-˙˛Œïñ÷†µ»nÈo•¿,'M∫ƒjgÈJ‘˜Ü.
+m	%Äßw˝P≈l1k¿5ÜZ ˘‰…á~íÌ|f˛ªË⁄µwÁ?3¿.·»πsG‡‡rKä‘CÍe¯**Ÿÿ`∫Øéú†°Æ TèÔ„Õı¶˚‰6˛Ä_+-‹ŸMhî##–⁄v÷[∏≥“í¸ﬂ/–iIê5hQ–CA-AÓíÙ%{
+xû9ó˝XŒ≥oºÒlŒcŸc∑Niá,¶'lÊSvıÓ}ÊË—3Ω{ÔåäÇÃÿéF≤π‡≈O≠ø ≥„Ä ≠4∑‚µên#âi≥2Bòâ%%uÎp7~—2'«f&æ]ÎÂdskÎ¿gÓ=r];rÔ3ÌoÁ∂oÓë˝‹ùﬂûﬂ^RÑác	>√ãTßáÅºø(Uπ¢ ˇ◊◊K˜	ŒX8`ƒœ˚∞∑W99…)°1ú›íÃP<ÏŸDxÈº∂x{I[áãR“Úªêã!¬P4ÂÜ:á	q∫)A'ªëª9∑”§üreq8K¢;À£†:∆vø∞mØÒËs”ﬂúZ¸ªª’KÍõ8∂Ìc¨kÂ∂ﬁ∑˛ÄôªsÚãoˆÌªªWÄeÏÉá©^ªo˜FÍÄ·óÅ◊>®¿,X±Q⁄!‚¥÷,í9“È…d1d9®üì©S6hNŸÃÆŸñ„√mÉ∂k€éìË:[íù%∫.gé≥≈IßÄd÷íÍ»îdj^‹Â=≈cqÇ˙ﬁÅ={vø :÷Âî7∂%ê˜≥üäÚZÕÁ'Ø®'dˆë∆ΩΩﬁ«˜ÄÖËŸsH¿ÚB`Hè $GävªíÀ÷o5u8|VSı[y≠Ëµ®WKØÎ¨»œ uŒMn≈U±kK(dÛ÷¶5[∑Æi⁄⁄™™Wäv›v€∆‹_ÔK›{Ôo⁄⁄~sÔﬁ‘VÓ÷∑Nü~ÎÕ”ßøP?V?	}6Æ◊/›^<R$∫⁄=pjÒN ﬂÉêkî0˛ˆÀ◊#b∆bÉŸ÷j\+c»5≤©o¡¶˝Ã”%h∫ˇ+qo°ì’°#m 6∫Åõ˘"æ§ıﬁ{õv8ê˛l›+op[⁄Ô‡6n⁄¯‚ñˆ——æ±¥‰+jCØ¿‡sa\∫¶ÿfF/Úœ†CúÄ%çËX[=€F÷éΩ€´u±•÷WZ·á/º⁄":>x◊N©˘ûY–pW∞Å”!ÛãF]É:d|∆*Yqú	KF4¬ †üMµwÆ°3!¿@6ó-«Vh´≤i9ºıLm¿'~=‚ñä,6Í ˜_ﬁP¥NÏ˘9ÚÚpå-C§â˝Ó∫Ê!¥÷[ÿî–àÓÖÕ≥ﬂYÿ¥≤UûªxNñ|π.VË-ÂsêAK5‹la	∑\xPZÕ5k•'8;≠fr"Îzíû÷2{Î\∆rRh\NñA˝Äÿ®[O÷Íví'Ö˝∫◊uÔÎæ!…7¸E>êV)iëíf™ ”É∏Ë/⁄wsw_lÛÄËh´¿g⁄/µÔ‚"€? z;eÒZÀQj:ˆªπLV¡ªóÚ¢ jaâéoœ{x•ªâ@ì]=DªﬁﬂÇƒù”ÿ¢ê÷†CV≤Y$IÃ±Iñú`;ë¨“÷v^[u<¯Ï%Vê§JËÚIå â™äz(™>/E}u-JZ©-∑v’ÕN%ujJõÒÚíß_<P]◊∏Ì@ıÏ∂80tœ‹yOëÂ˜Œ˙˚«Teﬂ@Uñ€∏˘—óûho‡wOõz/Íêw	–‡É˙u∑ôC7∑ô≥^õŸWË¸≠ìªﬁjúˇƒj`hj4öØc>«|éèx¿é[iΩ–nπçÿù◊Ì˘sEòèÊãu•Ö˙ÖÚB√|„B”BÛBÀBÎB€|{K¿≈ [˜›8›∂÷¨ŸıT”Í]ªV_ƒvı¬≈ø©_a˘‹€oü˚Ï≠7?ﬂ†æ•ûWøgû
+>€Å∞ÿx¸‚¿ë∆∆!Æ oll5Øƒ/êC!G≤Ÿ%õ∞û=Îè.Ωˇ „)—ÃÒ§›Råö:3	nÄ7øÿﬁæ[îwv…%ﬁ ©≈ÓøÕÛÊ:≠ñïA/
+aôŒH»y∫Do/~o\áﬂ‹û@N∏#qÇ7fs5ùë|`kkG∆”æªK/Ÿ˘Ì?º∫EF~6»Â¢¨¡@Ã≠˙C:YÑ©ﬂ;#Ã7B‹>˛.‘˚r|6˘P≠“rúNïÚ#£√2„6<	ú:∏Ã'>òÏ≥€éºÿæ™¨Xÿxn»±ﬁÑÒb–9O]nºß,7æ≥,π◊rﬁQÔ\ÓOsØË÷Œ∫\nêd÷IéàåûØ„›Írﬂ˛Nì1{˜∫ú∑,áb®cõ,ÇçÒêPƒ‚åÉÙÉ‰AÜAFÉÇ≈ıî{z˘$8úΩ|{ÜˆãUb√£bÍÂzCΩ±ﬁdßpú(ãb$&b&b%$êë`>Dì;4ˆÆÿÖ±ãbämâΩÎ≥ø{Æ/ “/=\_ §˚»äÏÌìó/ü∫fË·≠ﬂ¸qÚk3 ﬁ(Z≤≤Ù)◊Sè¸Â7e˚¯°ª{ˆÃÀseÜõ{≠[æad‰ã))∑ç…â∂D5-Ÿ∏À≥Ô¨?(›◊¬Fê)ö…Bv >$5»‡2XÇ’n¶æÇ%)IûiØ∂ÅbÏ”Zå•ôâ√wÕSz§–≈Üg„˘Í≤15/ºpbsCÉ∞Q}µ±Ωeyˆ˙MøÁ
+ÒM◊wÉøòƒ¸îf±¡ùûj•å9Zç‡ßÜlX#úTŸS5Ω:õ‘·Æ‹Œó©ªÚ±u©z¶ x7uWøjmˆL›+o·ﬂ‚É‹∂ˆ¢Mõ^‹¬Õø⁄≤´¨¯"ŸÓ©∑@NZÛ»´ÆòÎk"i-C§µåóhôê√ètt◊∞‹e~Ì»£{x;Ê◊ˇ§Pà]é‚¶s¥ŒUœ-‚Vq[8â§'zV$Å|Dã±º"•†<ê‰%Zª $ô¸aîËíÚQ>. |éTÜ p©‡ß	Âb°TájÒ|2üØÊâÀ–2ºú,á»Z/6£fºñ[O·÷ä€Ö'≈=“À“á“5ià∑VÖ#o}ﬂâÔ|MΩ„
+_ÿñGv]ma:í,HÒÆLaÇVOú Î…ZOúÉÍâ/›§ûHπ8fèçÓ◊±wÏ‹1hå§ú≈⁄ó≥Lû≠=^˛˛ÀeHÏ∫&pæúØ!ß»ô\¶0Bv…∑s∑‰πí´ ‰π çπ¬B°Å[«="¨ëqáÑﬂpoíﬂ
+!ß'"od…†áì—…_>PíÇÙÉ”HW/"πŒGbÑ.Zä—G…·ÜHc*È«˜ìRi›ëEF.>][´ïÜÎáÀ√¥ÊHÂòœÂ∑	πbÆ.GØœì'äQ	.Â¶ìR~∫0]úÆ´‘¶›Ê:TáÁr»~»w°8O∑P7Gö´_®ü/œ2,06–’cÛZ¥Ø·Vì¸£]5Y'πöçõÃ€–6ºÖ€Bû‚üvà;tOI[åOõÕ=C^‡üZı/ôsØëw˘wÑπL'Ç0˝á#82øı”ON~˙I´zÍ‰ﬂæ>	⁄—L¶”„jinõ:2Ïh.ËàsçËr&o#ºéûsòÿ8ªZ 6ΩåÈ… É Ëm†0È≤é«º6∆yÆ¿$å^±tlÌ≤iE8Ø’u‰€¸Æ[Äø^%n¥¬Gdûóyß‹CæïøEû¿O‘MíÀ‰Yx?KW+?¿/ë◊Òõ¯µ∫áÂá‰mxˇ4øU˜Ñ‹"ÀÑ¿Åƒ)8ıÅÜX“Cà÷˜2(¶Å8ïÙ˙ÍhΩ9—îIF˙—ó©ÄZ+W@&
+˘bÅ._ ◊rLn”º–Ù(^£{
+o—Ì1˝÷Ù°Èö)Ånw‚"Yı
+Ãí/QÔ∆;O™’É'Ò≥jıIãc˘¬ˆ€_¡≠Í(n4Á´ﬁÉô/É‹Å˙2^·¶ì8ΩY(õ≤òmd1Ÿå&DOfÆ—fõn2Ë≠» 4êÃÜCÙª¢≤¨U≤É’+ â±›–ÖÌmÉ>„∫gm∆÷m·Ô:kæÙK¢<ø("Aıƒ‰+˚ô¨¶HSä)S'gõ&Î'À”Â”"”jì]FÄXö¡l∞¯a'gÂ≠ÇüÏ08åÅÊ@KäÇ»´ä+ı‘GÀQÜ(cå©óπóE±ıoô¬%Úâ¬ πü°üqÄ)’újI¥•!vq.‚‚]L◊g»#MôÊLãÀñán√∑qHüÚô Úô®üV8¡X`.∞‰ÿ pW.Wò+,Ö∂˘“ÛÀrtø~ôaôqπiπyπeùæ…–d\o^oŸbÿb| ¸îeèÌ∑∂m◊l• K¡åµi⁄PÃ÷∏’ŸkÓ]=#+/9\§9‹Ú∑Ê≠Uü«g∑≠!3¥∏<	Ú¨S K=zÃ(i˚¡¡\“•ËŸ!H#kÂiÉ∂˝—kûÔz1+9út¯;K’È‘'ˆ‡Frô:¡ Y˛$HÍ-)Ü~$UJ4P~e0~ì&íÈ.C!.‰ H!_(Lïû6u+VﬂC¶∑gq˚⁄p˚⁄K˘¬ÌmßVo'—@FÍ^ﬁÊcQh∂´oÄ≈i£ıÅVgàAP¬	2Ï–£¯eΩsáœ3—FΩ,D˘†Y·H	&[Ñh™à¨†≠}9◊ìäh]S={C€Œ¶ì
+»Ï©ª`SÒ^•Söô‹äΩ_
+Å´~É<U∂á/ÑÊ ºﬂêowÃx÷[ÔﬁÒÌê·‰ﬂ^Èûúˇ¿ã≠˘‡´µµç5M?X›8ÈÅÀè=Ù‡ÜÀL¢¥Òjﬁ-Ü¿\”˛Fœ∞oÚYŸ˜“È»È∂ê›;≈êÀH“˛zD^4∏˙ÖE˘-Rê¡`·Ö†ÄAhG‰ÀAñ∂g¢Éù)X†3“Œ£¿0Á00U>∫#˝‡5q≥JØq&	X„a My£}cT„èó7ÜÙè«Ú•È‰Po¿{ƒ 	ì›Ó…Vé˙Ìì32‰¡O~;Ù≈¸∆À
+x±ÀNl\˝¡≈¶ö∆⁄µ_}∞ÜÌ©∆«ÑS‰Ç"]Vl2"~Cêœc(≤ÑZÈ÷:ÎÒ∂„Á≠/kíbeœòÙ”Q8ˆÛ•¿P8UÒlQÂ√AgyÙŒIª¶“ª’≤ ôΩ3πeÔ∏·ÉxéC∆éﬂ;.c0ªÃbÎà+X˜RÈ¢ÒwYˇÖibxÔÊ≥ﬁÛ7Ô∑eôÙÙ+¿RóøÚÅt3’ÑÃÍ7Ô_πÕ\‡˘K"ù?Ö¸QT∆≠ +èCv£◊≈}h£‡ávÍ÷£{ƒ[—b.ΩN¬–8∂›
+ÔOB˚ç‹TÁS‹^Ñ†}¡—«8J‡†p·ÿ«
+8C€ãpl§0º?≠ÑÑπ»*,@oÕ®FåÖ≥ΩÕØGoã…pœ£∑π;Ëq≠Y
+œÎ‡˘9h”Á,T√”ŒB#<s†˛Ãµ+¬)¥ó¬‘}éÜÛ—≠¨ŒwPZ(Œp~ìçèÆù∫vÚÁ–|Ë{ê/C˜¿˘˛<∫á{%–k¡ér©Ë.ı⁄)~≥v≠;Ç“Á¸'¨˝A⁄éåÜ˚ﬁ»M"Qx∑õ?¸ZÅÚ·<à^Û…hí‡á∑ÛÙL«D¿'›è˛Å7s˝»t≤ÜºK.Û#¯*~%øôﬂœüBÖ|·}q¥∏\g≠Ó†%=(Ìñﬁ◊€ı}ıU˙”ÚC†°⁄¢A5∆'wˇdTM˝LÔòŒõßõ_Ñ8‹≤”⁄◊∫«˙ô≠ómΩ}é˝ü8üï>á|>vÒé·éNŒôÌ\Ô¸‘7«wÉÚÏW‚∑Ÿ?–Äˇzˇ˜zÃ	x+Ó	ºîÙjÒêÊ–{C?À	+˚≥¢hzÜ
+IÍç ëëÌ⁄^Gµêwræp¶%&K^›{'yÆ1‰Yg<◊Ço=◊‡M°ßvÕ√ı@œµÄå\°ÁZD2∑‘s-!»Tª6†Ç<◊&˚c='{ÆÕ®Ô†©ûk?Éûˆ\€?ËuÛzËñ»Fß◊˘‚#ûkI¯+œ5ÅÁ™ÁöGæ\ÑÁZ@˛‹œµà‹LœµÑ"∏=◊4ê;Ïπ6E$°ûk3*xŸsmEæÉ÷zÆmHÙ<Ü‹®
+ÕE’®M◊"ıD≈(ŒI(>…p5Z((⁄‘¢8™Q)*B3Q<ÕDï–>Æ“–¯((∑Vª+Ös)ÙôøK†•¸FÌ◊1jå4∆¢—•ZS<ä†œø6‚p∏ö˝ÚQ¥(Ü∂EZ)ÎQƒ(R J%¸ÆÇ6Sn¥S†øF/bÔ MÊÆö[]1≠ºVÈY´$%&&+SÁ*Èµ5µ’•E3„îÃ ‚x%m∆%ó∂™QrKkJ´gïñƒÀ7tÌGªÊÕö9›]9MI/*ˇéé√KßÂ◊)≈ÂEï”Jkî¢ÍR•¢R©™õ:£¢X)qœ,™®Ã∫ì8ûXèµŒ„ã*·&àq£ª·¬Ìæ˚áu˘!mÚ∑kÄGn∆¡$‡y2JÅ•’5ÓJ%)>9•;®Î ›l¨2Mìi≠G„º„ñπ+ÅEµ¿qƒ‰^Rà‡S‚Å1`ƒC_7ú´Aí•^5ìy<¿-Ö>®º∂∂j`BB	 ùU_„Æ´..-sWO+çØ,Ö◊#∫`‡’ØûﬁhÙ’ªR¶ª•†An4⁄RM˝yÙèB	oÊBõr÷≥ﬁU1∫jôÆSÆU≥‘:(‘Y◊qÚz::Ì´Æõ}}5tè“Õh◊t†Æ∫rÌFKóQüüëê˜¯˘}÷ÕÂ›IsºëŸU-{Bµp&„ı›Ã¯g∏P rºôZß5U0ú ŸªR]”ÿ(ï©«y‰ÆIKM”1Mﬂ„^n&˝J÷ø c±⁄nÄZÎ—±
+è1ßeÃZÜ≈ı˙TÃ⁄Q=‘†{!–÷Óö.ó2É◊t/¢ãñD0…—æ%Ï\√*Ü>E˙df≈†°3îZˆ∆Àü2∏ö·±§û8vé@Ω≈øÙW”~:b'OËì*f5%0B1ÎÌ≈¶ÑQPÀtm*º≠eoµ1‰Ô!ŒcÕ≈ÄYÉ¢Òd6”ÅrÊïj=úô…ûu•»KCu7≠‘∞≠c<åÎ"z=ì…Sìµ‹≈É‘@Ô∏Ô†#ÆÉŒÊAY≥vÖá´›•ˇ˝T{9ßa[’°—µØN≠Î§h6„«Ã4Ç◊ òWØÙPX⁄eƒˆõé«Œî”°E1ÉßµÒ èÍÒègÛJ®òç]¬0Æ`:êYgûª"ÄËfû°S]}Q'nÙï–æ÷c5›⁄zm•ìc]}@◊~
+£πàa.3ﬂ‹]◊4nh±§Ë{‰ÈfQPÒ»~&;w˙è"ãZâhd-ÚPﬂçSﬂ◊óÚdÆ'∂h£Sûó1K<ö4ÉÈiu«S ”í.2Ô™uﬁZƒ"bÛ3ÿù‹AQ	√î ´≤7¶uã´⁄H^Zƒ¥G”]Ô◊ÛßÊü“‰≈RˆP–©aELF?ÉÓ„\œèõ·Áë˜÷Ø‚;ºπ‹!ùjÊgãò_ÈÑÎ}R”°ë^{π>zîz¸\)£¬;“lFU	Îqìx—A˜ı=dxÁç∂]¥L≥ô¨Î‚ÀTfÔÓ.∏÷yÏ¿´'≥‡m≈M8VäÊ0>Wz,π
+>ZÙ*bµ¥£GWπk8{ü»7µîrÊ·vÆÒ‡X 4ÈªÙƒÎÎnÊªKX$®drÔ ØõqUÓ¬πÆ2¸±∂Z√º¶7VwZõ◊íhÊ0£#˜®ˆÙË±äiÙ›{öGbZ<§Z%wx’ßß˙n™¶zl§÷À:85
+e∞q∆°l∏£„åÉª<4Ú»\ˆ.û)ê«Â¬õ|∏£Öv8ìK{CﬂG0kú◊‚84Å¡“`‰¬o
+ª ûPÿ
+ªßwc†}6¿¢}3–$6F@òçÉk
+{,<ÕÇsÜßÌ1ûLÄ{z=—,Tè˛-‹<f;¥≈E√4ûwé⁄´L6¢≥±póGyﬁ“øªõ…‡Q¸„X~DØ≥=xjúÀe–)è(d
+s`î≈ÓË”	pŒÅv„?”Õ∂ŸåÜ^£%Éa†IB√h˚˚æ¨˝Àøyåt§<OÀ8&GJœp÷üé:Üµ“0Áë2ΩÓÑÔ·•ÜÂ~«»„˝YQ˝yÏoSŸ§|/\ØÓåd(ﬁ2„∆F_„√86B:kGπH˘ô’°qπ]§2åÒã çb>úçî∆82˛¶îx°uïŒÕ¥CÓa$£/Éq*ãµ|ÃÄˆôO4}Ãd¥ÛZÉ©ÈΩ¶Y]∏;å—H%{åö·—©4∆ªÓTP9Md¯wR°I ÕÛ{XûuJ?€#]/>yl‰ºõpe"≥≈÷*ç…z|áçå`ˆ;÷É˘ÑÎÙ<˙9Æ≥Ó¸ı⁄ë∑›Ò,Ôÿ›%8úÈSñ√Ò‹–Z»ﬂWÛ]◊äŸ<ß∂√owè‹]≥∆Œl¥kﬁ◊≈◊vÕ4/<íµùy]ªŒß⁄lIãYùsùÆπ€ÕfÿﬁŸ±ñÀ{≥ﬁŒÏCÛ›⁄ú®k÷[¬Ús-¨È»J‹,twd&≥Ÿ€Œò^Â©ù∏ªÕÛË»E,ˆ«uåÂçEù∞¥º≤àet¥öõpÛª#î|√Ã∞ä≈{mîŸÏ∫÷ìôP˙Í<mÈÛy◊ÕÜΩıüe†‹T^Znñ9tÂ5ìwïg.U¡8LÛ…x‹j‰ùóuÚÑr@´ªÕºNÍù⁄G°D◊W(¶u¡ºÑÒZFZèé)3Â≠q˝˜´N?wÕ˙©$w´]üy˝˚ÍAÚMÎA ∏$ˇ†zP˜Læ∏NùµoÀVAΩYÖE˛Ø’ïîÍJÚˇ_WÍRWÍ¨0¸øYWíªEÿˇ^]Iæ…lÌ°Æ$ﬂ¥Æ‘I—¶Æ$OΩ‡?SWí—øZWÍ\u˙9ÎJùˆ÷ΩÆÙ]—˜ª´K⁄¸\À$˛◊™K2Í^]∫yu„?S]íøáªJ˛oWôd¶c7f3ˇ˘*ì¸?\eíØ´2uŒuˇìU&˘üVôîˇXïI˛™L ø≠ $3‰‘—[ç€i˛?W;ío*ÛˇVÌHæ°v§¸◊jGÚw÷é:k@ˇ˛⁄ë¸/‘éæÓø∑v‰ı¨ﬂQn¨¯»?¢‚”µJÛsV|‰üTÒπqŒˆ„*>róäœ˜’~é
+MÌ]®≥“ ≥qË]<B#ÿ-∫UçnvÎÿßÙ¨)-U¶ñŒpœéçW~¿∆∂xe‰åπUÂ5J≈Ã*wumiâRVÌû©§UóŒÚlÛé¡6“’iÈ∫#Àù£ÁóV)jªÒ‰>ﬂ˚#ﬂ∏oÔo˘SÆπ¢F.Rj´ãJJgUﬂ≠∏ÀÆá"À9•’3+jÿ¶πä•º¥∫∆öV]T	§«Ì@téUO+çSj›JQÂ\•™¥∫:∏ß÷«*ÄEJ1 -CÀ⁄ÚR/üäã›3´†9mP[–ÅÀ•ï5¿Ω∆íàX V¢’‘∏ã+ä`<πƒ]\7≥¥≤∂®ñ‚SV1Ñ‘ìBdîÒÓ≤⁄Ÿ¿˛àXÜIuiUµª§Æ∏îÅ)© ¬*¶÷’ñR‰n‚@Ã≈3ÍJ(&≥+jÀ›uµÄÃÃ
+œ@tÑjçï ∂Æ⁄Sr‚îô•îjô)HMy\ó1‚Ëò	Ój•¶‰ ≠+ U˘◊Më∞Uî—µ≤∆:6–ÏrP¨:P1î’UW¬Ä•¨câ[©q«)5uSßó◊“'îæ2˜P6JP±ª≤§Ç“Q3PñÛ \—T˜¨RFÅ¶EÅ%®t◊Çj¥ßT*Uù†ΩSj ãfÃêßñz∏hÄïu£”]	zQ≠ÃtWóﬁîl•vnUiYØ!’˝ÌÃ¢π`-–Ω§¢¨Ç*Z—åZP=∏ †E%%årçu‘@ã™Ø∫E’2®§¥¶bZ%Ccöf´–âjhQ1 ©°=º¯‘\?)√ åaE3n¿”«ãG'4@Ør∆\•¢ãöÀîúÍR˙_¨≤∂Ù¢Ü2í ≈k•†s•’¨”lwuIç—aátlÔ9ÇömcH&Àc/SK¡í(‘:êÂ…,wEb•sj¡bî¢™*0Ø¢©3JÈçvÄL/‰N°î’*ÂE5 ±¥≤O®÷ujwâRWY‚A∏Uô!ßQ¯}R≠qœ†VÕƒFÖT§Ã†ﬁl≈€∞™®¯Ó¢i@ÿa•[¶™˙Ø)U∑°¿aä•3 (R£2î„≤ÛîÒ„F‰MLÀÕP2«+9π„Ú3ágW"“∆√}Dú213o‘∏	y
+¥»MÀŒ+P∆çP“≤î1ôŸ√„îåI9π„«À„rïÃ±9Yô,3{X÷Ñ·ôŸ#ïtËó=.O… õô@Û∆±ÆPô„)∞±π√F¡mZzfVf^Aú<"3/`rπJöíìñõó9lBVZÆí3!7g‹¯Ä1¿fgfè»ÖQ2∆f  hÿ∏úÇ‹Ãë£Ú‚†S<åìÛr”ÜgåMÀß ∞q@rÆ¬öƒñ C…»ßù«èJÀ R“3Û∆ÁÂf§ç•m)wFfèõ!è7!{xZ^Ê∏l%=HIKœ –pRÜe•eéçSÜßçMI…ÒBõi‰t≤C¶Ffdg‰¶e≈)„s2Üe“‡cfn∆∞<÷xú»bËó=>„∂	 ⁄yáàì'é `C io√åëü‰R8y„rÛ:Pôò9>#NIÀÕO%2"w†KÂ9n”Ä	¿O*ºlæTFÙŸç⁄≠hoÅ√3“≤ ‡xä<êªµÌ òS\ZUKu€c‹ökdnTÛùqLk5' *<≤W{∆.!,Åe±®£y∑ŒÄM√qúÊzô˚ ÌÜH§πﬁíY•‡k®+qWÀnÍLfW‘0Ká8”≠≈<•¶hΩ®±V‡+ãf@∑ö4ªîÏÜU’–evuE-8•®ûVWÃÛÑ·jOòb(ù–Q:ùÉÜuiMD©äY•3Ê∆C€jÀ&ïeÓÍô“˚äkzSÖZe^‚Æï›’”‚Yf◊ONù~ËW~û<H÷Ú Â«‰Arg§¸»<Hæ1Ú8˘b©∆3ní†v&,ÚO…ïoÆ$ˇo‰J≤&á[Æ$k˚ìr%˘gÃï‰Œ\I˘ëπí‹-/¯πí¸]πíÚ√s%πKÆ‘’|ª•Kœ¡I¸\ÈíÏIóîüî.…›–eÛ∆ü;eí+› ONô‰ü5eí=)ìÚ„S&˘˙îI˘1)ì|”îI˘WR&9/-ÏËqÌ¥Q?*;í;)ˇ)ŸëÏÕéîüí…]≥#ÂGeGÚM≥#ÂßdGTYªJG‚#g‚£¸âè¸˝âèÚô%>›sáû–‘z€ªX“ «√)˛ß|g0Å’ÌÓÜ#Å’ŒJÿ™^<[_≠Çg›WøˇÜ	≥+ÓÆH® g5'æ™º*¡„1‘w9âˆËkø@ì—M~ZπEÆkWUr≈Aæç&óì»7Õ‰fÚwï\R…ˇEìØÕ‰oÕ‰b4˘Í˛4·+ï\h&_6ìÛW»W»_UÚ˘@ÚY:9ßíOì»'g«ü4ì≥–ÏxrÊ„·ÃÚq˘H%Q…áI‰œÚA39≠íSvÚß‰‰Û‰è*yöøøÄú8>R8±ÄIé˝>H8¶íﬂë˜TÚ;ï¸V%øQ…—fÚÓëP·]ï	%Ô$ë∑UÚ∆2õF0y›óV…k*yU%Ø®‰eïº§íUÚÇJ©‰yï¥ëı—¬ï¥>˜º–™íÁˆOû{û<∑àﬂˇÎhaˇ◊5≤ﬂ≈ˇ:öÏS…≥ÕdØJûQ…ï<≠í›%‰Wf≤Î©haW	yjß]x*öÏ¥ìÄÙé+dªJûT…6ïlµì-*yb≥Yx"âl6ì«KH4ii&õT≤Ò1£∞Q%è…ÜGÑ%‰—ıV·— ≤ﬁJ÷…‰ï¨m6	kU“l"M–©©ô¨Ym÷Ù$´Õ‰·+d’Cœ´TÚP„·°Á…Cã¯∆£Ö∆)§—≈?MP… Ò¬Jï¨à'˜ô˜ßëÂ˜ÑÂrüÅ4¿ÉÜRú™è&Àl‰ó*Y∫ƒ&,U…Y¨íE*Y®◊µ_,X ¸B%ê{K»¸<ß0?öÃS…\ïÃ1ìŸF2K&u*©ΩBjÆêÍ+‰û+§J%nïT™dF8π[%”mÈ¬ÙÒ§B%Â»4∏)SI©JJTR¨í©*)H
+Øê;çdäJnW…dïLíÖÇ+díL&˙ìHæJ&¿»“Iûìå«Vaº?…uê€F˚∑©$«@∆©${¨U»V…X+…R…x3F%£3≠¬híb2≠dîâåT…àfí—LÜ´d◊GvÖ§?O“∆óJÜ™d»≠vaàÉ‹:ÿ"‹j'ÉôÑ¡Æk2»D™$U%˙;ÑWHˇ~V°øÉÙK1˝¨$≈@˙ÜídI∫≈ $©‰IL0â&í` Ò}ÙBºïÙ—ì∏$“ªW¥–ªÑÙäµΩ¢I¨ùÙåâz¶ëòh“#⁄ Ù∞êhâRI§J",$Ë∑•ÑÑ]!°@Bh		1ë`‡`∞JÇÆê¿t 7*Ò/!~¿)?ï¯B'ﬂ ‚TâC%>*±CªJl@´-ùXK	1´ƒdÙL*1Bk£/1®D∂ΩJ$h&©DÁ b	··%‡$î®ÑÉ{Æ¡VÇTÇ[q…≤pÔˇ~–ÅÔ˝	˘ˇ ¡ØZ—
+endstream
+endobj
+24 0 obj
+<<
+/Filter [ /FlateDecode ]
+/Length 670
+>>
+stream
+xúm’MkQ∆ÒΩübñ-]Ëıº• Bö4êE_hJ˜FØ©•é2Í"ﬂæÁÒë‰“v@œòπÃow∆7˜∑˜˝ÊÿçøªÂC=vÎMøÍawñµ{¨Oõ~T¶›j≥<^ÓŒˇÀÌb?Á·áÁ√±nÔ˚ın4õu„o˘pûª7◊ÁÎ›m˝µ¯qzXÙá∑£ÒóaUáMˇÙˇßß˝˛w›÷˛ÿMFÛy∑™Î¸ƒß≈˛Ûb[ªÒ?G^_¯˛ºØ›Ù|_®\ÓVı∞_,Î∞ËüÍh6ôÃªY‹ÕGµ_˝ı¨LØxÊqΩ¸π.ÔNÚögó¶ßMK”⁄¥5ÌMG”WMøo˙∫ÈMﬂ4}€Ù«¶Ô^ª4˛“¯K„/çø4˛“¯K„/çø4˛“¯K„/çø4˛“¯K„/çJˇÙ‹ÙÁ»¶?G6˝9≤ÈœëMél˙sd”ü#õ˛ŸÙÁ»¶?G6˝9≤ÈœëMél˙sd”üc4˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡˙~°_‡W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·W˙~•_·7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡7˙~£ﬂ‡w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·w˙~ßﬂ·˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†?‡˙˛†ˇ≤!.õ ª{Óe-O√êÎÈºœã+g”◊ó}πﬂÌq
+ø?˚*ûü
+endstream
+endobj
+25 0 obj
+<<
+/BaseFont /ZapfDingbats
+/Name /F6
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+26 0 obj
+<<
+/Contents 27 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0
+>>
+/gRLs1 <<
+/ca 1
+>>
+>>
+/XObject <<
+/FormXob.03cecfc2622045fbb15ce4638aff479f 6 0 R
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 7 0 R
+/FormXob.23d694215b7d8fa4acf1f040e59aa06f 28 0 R
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 8 0 R
+/FormXob.e975b530158eafc4010de277080e8515 9 0 R
+>>
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+/F2-0 14 0 R
+/F3 15 0 R
+/F3-0 16 0 R
+/F4+0 17 0 R
+/F5+0 21 0 R
+/F6 25 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+27 0 obj
+<<
+/Length 11048
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .662745 .627451 rg
+n 0 756 612 36 re f*
+q
+.13 0 0 .13 25.2 761 cm
+.121569 .435294 .419608 RG
+0 0 0 rg
+/gRLs0 gs
+6 w
+n
+44 30 m
+156 30 l
+163.7392 30 170 36.2608 170 44 c
+170 156 l
+170 163.7392 163.7392 170 156 170 c
+44 170 l
+36.2608 170 30 163.7392 30 156 c
+30 44 l
+30 36.2608 36.2608 30 44 30 c
+h
+S
+.121569 .435294 .419608 RG
+18 w
+1 J
+1 j
+n 62 48 m 62 150 l 138 48 l 138 150 l
+S
+.886275 .419608 .172549 rg
+/gRLs1 gs
+n
+164 152 m
+164 155.3137 161.3137 158 158 158 c
+154.6863 158 152 155.3137 152 152 c
+152 148.6863 154.6863 146 158 146 c
+161.3137 146 164 148.6863 164 152 c
+f*
+Q
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 57.2 768 Tm (Numberbender) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 531.81 768 Tm (Worksheet) Tj T* ET
+.4 .4 .4 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 189.952 25.2 Tm (Discrete Random Variables  \267  youtu.be/uzYEcIDTKQM  \267  Page 2) Tj T* ET
+q
+52 0 0 52 527.6 8.64 cm
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 Do
+Q
+BT /F1 6.5 Tf 7.8 TL ET
+.4 .4 .4 rg
+BT 1 0 0 1 533.1868 62.64 Tm (Scan to watch) Tj T* ET
+Q
+q
+1 0 0 1 45.6 588.2 cm
+q
+0 .662745 .627451 rg
+n 0 115 532.8 -23 re f*
+1 1 1 rg
+n 0 92 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 69 532.8 -23 re f*
+1 1 1 rg
+n 0 46 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 97 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 79.5749 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -79.5749 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 97 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 71.34004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -71.34004 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 97 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 62.73408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -62.73408 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.60) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 80.5 cm
+Q
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 57.5 cm
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 34.5 cm
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (3) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.05) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 11.5 cm
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 115 m 532.8 115 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 115 l S
+n 532.8 0 m 532.8 115 l S
+n 0 92 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 177.6 0 m 177.6 115 l S
+n 355.2 0 m 355.2 115 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 92 m 532.8 92 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 562.2 cm
+Q
+q
+1 0 0 1 45.6 560.8 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 524.8 cm
+q
+BT 1 0 0 1 0 19 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (4.) Tj /F1 11 Tf ( Using the probability distribution of X below, complete the variance table and find the variance of X. The) Tj T* (mean has already been calculated as ) Tj /F3 11 Tf 15 TL (m) Tj /F1 11 Tf 15 TL ( = 2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 518.8 cm
+Q
+q
+1 0 0 1 45.6 426.8 cm
+q
+0 .662745 .627451 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 44.0549 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -44.0549 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 35.82004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -35.82004 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 32.7048 0 Td /F4+0 10 Tf 13 TL (x \002 \003) Tj T* -32.7048 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 25.94455 0 Td /F4+0 10 Tf 13 TL (\(x \002 \003\)\004) Tj T* -25.94455 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 9.10373 0 Td /F4+0 10 Tf 13 TL (\(x \002 \003\)\004 \001 P\(x\)) Tj T* -9.10373 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.20) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 57.5 cm
+Q
+q
+1 0 0 1 325.68 57.5 cm
+Q
+q
+1 0 0 1 432.24 57.5 cm
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.50) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 34.5 cm
+Q
+q
+1 0 0 1 325.68 34.5 cm
+Q
+q
+1 0 0 1 432.24 34.5 cm
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.30) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 11.5 cm
+Q
+q
+1 0 0 1 325.68 11.5 cm
+Q
+q
+1 0 0 1 432.24 11.5 cm
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 92 m 532.8 92 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 92 l S
+n 532.8 0 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 106.56 0 m 106.56 92 l S
+n 213.12 0 m 213.12 92 l S
+n 319.68 0 m 319.68 92 l S
+n 426.24 0 m 426.24 92 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 69 m 532.8 69 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 400.8 cm
+Q
+q
+1 0 0 1 45.6 399.4 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 363.4 cm
+q
+BT 1 0 0 1 0 19 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (5.) Tj /F1 11 Tf ( Using the variance found in Problem 4 \() Tj /F3 11 Tf 15 TL (s) Tj /F1 11 Tf 15 TL (\262 = 2.00\), find the standard deviation of X. Round your answer) Tj T* (to four decimal places.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 360.4 cm
+Q
+q
+1 0 0 1 45.6 331.6 cm
+q
+118.56 0 0 28.8 0 0 cm
+/FormXob.23d694215b7d8fa4acf1f040e59aa06f Do
+Q
+Q
+q
+1 0 0 1 45.6 305.6 cm
+Q
+q
+1 0 0 1 45.6 304.2 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 253.2 cm
+q
+BT 1 0 0 1 0 34 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (6.) Tj /F1 11 Tf ( A raffle sells 500 tickets at $2 each. One grand prize of $300 and two consolation prizes of $50 each are) Tj T* (given out. Let X be the net gain for a ticket holder. Complete the table and find the expected value \(mean\)) Tj T* (of X.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 247.2 cm
+Q
+q
+1 0 0 1 45.6 155.2 cm
+q
+0 .662745 .627451 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 35.3998 0 Td /F4+0 10 Tf 13 TL (Outcome) Tj T* -35.3998 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 22.53604 0 Td /F4+0 10 Tf 13 TL (x \(net gain $\)) Tj T* -22.53604 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 49.14004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -49.14004 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 40.53408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -40.53408 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 31.51309 0 Td /F5+0 10 Tf 13 TL (Grand Prize) Tj T* -31.51309 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 51.05654 0 Td /F5+0 10 Tf 13 TL (298) Tj T* -51.05654 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 46.19082 0 Td /F5+0 10 Tf 13 TL (1/500) Tj T* -46.19082 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 57.5 cm
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 17.43594 0 Td /F5+0 10 Tf 13 TL (Consolation Prize) Tj T* -17.43594 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 54.2377 0 Td /F5+0 10 Tf 13 TL (48) Tj T* -54.2377 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 46.19082 0 Td /F5+0 10 Tf 13 TL (2/500) Tj T* -46.19082 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 34.5 cm
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 40.05068 0 Td /F5+0 10 Tf 13 TL (No Prize) Tj T* -40.05068 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 55.61465 0 Td /F5+0 10 Tf 13 TL (-2) Tj T* -55.61465 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 39.82852 0 Td /F5+0 10 Tf 13 TL (497/500) Tj T* -39.82852 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 11.5 cm
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 92 m 532.8 92 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 92 l S
+n 532.8 0 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 133.2 0 m 133.2 92 l S
+n 266.4 0 m 266.4 92 l S
+n 399.6 0 m 399.6 92 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 69 m 532.8 69 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 129.2 cm
+Q
+q
+1 0 0 1 45.6 127.8 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 91.8 cm
+q
+BT 1 0 0 1 0 19 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (7.) Tj /F1 11 Tf ( The table below gives the probability distribution of the number of cars X sold per day at a dealership.) Tj T* (Find both the mean and the standard deviation of daily car sales. Round to four decimal places.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 85.8 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 612 74 re
+f*
+0.796078 0.835294 0.882353 RG
+0.75 w
+n
+36 72 m
+576 72 l
+S
+q
+90 0 0 24 36 40 cm
+/FormXob.e975b530158eafc4010de277080e8515 Do
+Q
+0.392157 0.454902 0.545098 rg
+BT
+/F3-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 36 29 Tm
+(Math is hard\056 So we made it human\056) Tj
+T*
+ET
+BT
+1 0 0 1 36 20 Tm
+(Labanan ang agwat\056) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 36 8 Tm
+(Free to print \046 share \050CC BY 4\0560\051) Tj
+T*
+ET
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 54 Tm
+(Mean and Standard Deviation of a Discrete Random Variable Worksheet) Tj
+T*
+ET
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 140 42 Tm
+(More free worksheets\054 video lessons \046 courses\072) Tj
+T*
+ET
+0.145098 0.388235 0.921569 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 31 Tm
+(numberbender\056com\057math\055worksheets) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 140 12 Tm
+(Page 2 of 7  \267  Video\072 youtu\056be\057uzYEcIDTKQM) Tj
+T*
+ET
+q
+52 0 0 52 448 16 cm
+/FormXob.03cecfc2622045fbb15ce4638aff479f Do
+Q
+q
+52 0 0 52 524 16 cm
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 Do
+Q
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 6 Tf
+7.2 TL
+ET
+BT
+1 0 0 1 449.328 7 Tm
+(Watch the lesson) Tj
+T*
+ET
+BT
+1 0 0 1 526.159 7 Tm
+(More free sheets) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+28 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 60
+/SMask 29 0 R
+/Subtype /Image
+/Type /XObject
+/Width 247
+/Length 715
+>>
+stream
+Gb"0S;/Y\R$q/KkF:m@/maM:AN$>B8C.Ls]EY%`+==Qm:Cui:\zz!.[FaI!gCX<`]<4q+:@]fBVeo('kk>8'#[46B8C7n-c!N'dn?2qZEAGom%CnKi&hHn,%f!S1=GIpO-`C;C=q.$[M^KCf)HIA]4'+L0K=YM]s=3G-(?]<4k?7#l1<AH-f4m?N#PdDTJ%@'jB7,a'UlC9horpj62hrnK0C#DFr`n"$@'1_I'Kr$Bmh0lk]RP4+m(KYcrX=/0VcTJ$d8A.a._/-#]N-"=3p).FK)Sj%$tL4I50aj?jFaq.O+m'AgJIHhNC*H+Q'i@7_)A'"/2DBO;.:m7;Q%GsZE+:frmsSqR*0dCE&&kJ(qIoG(SOa>>qZ3jTE=*;p7u,oIb:pfKmiaP23,ee5-6<$C=HF0L_bZ-K9o>D-7^Tmk(j^,1,aO@ShCUp/!d6%tD%W1iZtBZ=%`q\&fg$I:o23tUsF^C(=XNE\"`-m[ko_V9Emr+0ccQV_5I+loWOE/*/3n@!hfjU58ZOF-iP9F/1MN1S%C`"iloZ%22&gFJ-J9/ABbE`H"MYPWE*FY8M^/0M>)$T[:eq[uT:s4dSMh+,>F=N_(+$4M3Z^'($)pq,s1AU/dh-6K)a$nW1ukK0%WCR"iWr\t8^F3lnsjTi''!2IqNG3MZ(2WTpG7P0J)71=j4[cgAg4QL_@$C)I?zzzz!!%6c?SgEk`r~>
+endstream
+endobj
+29 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceGray
+/Decode [ 0 1 ]
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 60
+/Subtype /Image
+/Type /XObject
+/Width 247
+/Length 1524
+>>
+stream
+Gb"/gI;IDD*63DMF$&Jo0Xd@R0c/1J'#7F"!H_b/&`7UrAes:`9@O,20bU2h?^C6AE?h2D;%R_@fMI>1+fC5(,"<"sVhpVr#Y&4[(c[gKP21$9^:)X:C\tJ7DbY0ELX5.Ep=F54chDn%CS1Ttj#@6q_-er6N;jXc--<;4)5LP+S0Y^E>Ij@kA64j,hHc<2$Bi9jr+&lj%(n.u1A9Ld+CeW#osFo?58N]]R?W!(Bh!]55JK3E`cdI"iCo38]/;=Wp/(a>iMkV/qqE?.G>>SY>k43"MM?hupDTV1i:rU'0H-Nmage4hC.Z=YeQpcDSguB([UhF1`RsuVMT(a5"5aol.;d/5?sKql_Ot=IbL<=;/Jr'8G^ZQF6,SE:ClVZ@1c/?TDAaT$Y+i_*cH)iWS%LdbZTi0mm0K"SKS2%mfdt&4Hdp3n1jQ8Er?CtVd;"Fpb9%HpD0Hm)[Sg3Y"fnXs1/f,hC#p"7GuBYt6k:i=1+)J[e%eRMdUJk`DO.aQW&>4R`3Hs>.##F)oZ\hsn[bRCpaJjrW[EZ#m(^qpSLS8o2ibp"Kq7G>6!(9*Ir1uOI.G:bdkapG_-5<Mq]2Xf"!1;GcN+Q4g&5$V/'uCCENh5C4[Fk`WTn=OM!Z!qVY[ed_PVSE#+=tn\:8*.H0u0867!U:3),>AiD3a1b5?.rJn;9&3_odb`V,:8dsRZIYa(T0W0E#8FiT)^'?HAu!fL&F#X:r/>/Xa1KL"S#55_a/r((`.clNH,Ln_e^6.Lq)/t<`Taq7osRa4TJYGr43<BtQLRTg)j&>\X*+G.C'b2[;GLD6$V1N`g=A'Uij]F[&`+Ik'bq:]EG8_'IEEBCp@Y_VLB/!%qV%])4u0@pKALK9U]c3)Q,r)=(uQR*3W/jc59DBNEq:`/A,hhQ@P[cRlp*tl0VV\`V9[UD3O/GC.$WZR_""g!hQr[W7j8"bstKs.<A*_8)P3M(1/s0Hks?7=BP#TabqZ*^9ZIVgmF:bD3=.GkiYnn"j*$ACaU'UAg>e6E0:R)mNOcMA<)[#BlYi+In+>1n<8W7#@:HePC2aaIb[q9+<D<j)MoA=5WXnZORX_"h=mpE;82hKOk;hU?phWF+r_?"<[O<!o6!B'BR8[c+M3m`1.bg#UiKEpu6D1<&%(`5Hp5VE%g;9C7s,^mh,u#X:kB*uM+-)"SUt9%!<5i/b?,Nr/XpXae=K6Xo%;2S*KiSU,sIIjMh(j7Ee,V!d;JYra*3A,*N,L)>>tSm6TEP"IR3qG+(T"G^1`ALbN!#J@7lp@,cZrNRJXYW5\k`]Pc\HnPQELJXNXQtM0b5m>PYPfJfd5cnq1a0.VZ@M;*LqJOdtN6)>K;DBg&[Tu/sO?1K^TrW#"d4u=!s/@mV]15K"?`G7<:J%[5MI1!;R?KY=::]jn$c_t;`C'Z?f9"/0fO0aN_6J%2TlM'M&qn*Ek14;I<?MES-InUp?i'/LTe915['u/d++g3qeKO=c\_.F)HHucX%qZIVK>CqL(^pV$_-er6%#40I#6=Fu'`~>
+endstream
+endobj
+30 0 obj
+<<
+/Contents 31 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0
+>>
+/gRLs1 <<
+/ca 1
+>>
+>>
+/XObject <<
+/FormXob.03cecfc2622045fbb15ce4638aff479f 6 0 R
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 7 0 R
+/FormXob.d22d5008c4d644f579f50b1afbfb8e9f 32 0 R
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 8 0 R
+/FormXob.e975b530158eafc4010de277080e8515 9 0 R
+>>
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+/F2-0 14 0 R
+/F3 15 0 R
+/F3-0 16 0 R
+/F4+0 17 0 R
+/F5+0 21 0 R
+/F6 25 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+31 0 obj
+<<
+/Length 12275
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .662745 .627451 rg
+n 0 756 612 36 re f*
+q
+.13 0 0 .13 25.2 761 cm
+.121569 .435294 .419608 RG
+0 0 0 rg
+/gRLs0 gs
+6 w
+n
+44 30 m
+156 30 l
+163.7392 30 170 36.2608 170 44 c
+170 156 l
+170 163.7392 163.7392 170 156 170 c
+44 170 l
+36.2608 170 30 163.7392 30 156 c
+30 44 l
+30 36.2608 36.2608 30 44 30 c
+h
+S
+.121569 .435294 .419608 RG
+18 w
+1 J
+1 j
+n 62 48 m 62 150 l 138 48 l 138 150 l
+S
+.886275 .419608 .172549 rg
+/gRLs1 gs
+n
+164 152 m
+164 155.3137 161.3137 158 158 158 c
+154.6863 158 152 155.3137 152 152 c
+152 148.6863 154.6863 146 158 146 c
+161.3137 146 164 148.6863 164 152 c
+f*
+Q
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 57.2 768 Tm (Numberbender) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 531.81 768 Tm (Worksheet) Tj T* ET
+.4 .4 .4 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 189.952 25.2 Tm (Discrete Random Variables  \267  youtu.be/uzYEcIDTKQM  \267  Page 3) Tj T* ET
+q
+52 0 0 52 527.6 8.64 cm
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 Do
+Q
+BT /F1 6.5 Tf 7.8 TL ET
+.4 .4 .4 rg
+BT 1 0 0 1 533.1868 62.64 Tm (Scan to watch) Tj T* ET
+Q
+q
+1 0 0 1 45.6 565.2 cm
+q
+0 .662745 .627451 rg
+n 0 138 532.8 -23 re f*
+1 1 1 rg
+n 0 115 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 57.3749 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -57.3749 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 49.14004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -49.14004 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 40.53408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -40.53408 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 24.16445 0 Td /F4+0 10 Tf 13 TL (\(x \002 \003\)\004\001 P\(x\)) Tj T* -24.16445 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 103.5 cm
+Q
+q
+1 0 0 1 405.6 103.5 cm
+Q
+q
+1 0 0 1 6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.15) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 80.5 cm
+Q
+q
+1 0 0 1 405.6 80.5 cm
+Q
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.30) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 57.5 cm
+Q
+q
+1 0 0 1 405.6 57.5 cm
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (3) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 34.5 cm
+Q
+q
+1 0 0 1 405.6 34.5 cm
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.20) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 11.5 cm
+Q
+q
+1 0 0 1 405.6 11.5 cm
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 138 m 532.8 138 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 138 l S
+n 532.8 0 m 532.8 138 l S
+n 0 115 m 532.8 115 l S
+n 0 92 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 133.2 0 m 133.2 138 l S
+n 266.4 0 m 266.4 138 l S
+n 399.6 0 m 399.6 138 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 115 m 532.8 115 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 539.2 cm
+Q
+q
+1 0 0 1 45.6 537.8 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 501.8 cm
+q
+BT 1 0 0 1 0 19 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (8.) Tj /F1 11 Tf ( Two discrete random variables X and Y have means ) Tj /F3 11 Tf 15 TL (m) Tj /F1 11 Tf 15 TL (X = 5 and ) Tj /F3 11 Tf 15 TL (m) Tj /F1 11 Tf 15 TL (Y = 3, and standard deviations ) Tj /F3 11 Tf 15 TL (s) Tj /F1 11 Tf 15 TL (X = 2) Tj T* -0.070087 Tw (and ) Tj /F3 11 Tf 15 TL (s) Tj /F1 11 Tf 15 TL (Y = 1.5. If W = X + Y, find the mean and standard deviation of W, assuming X and Y are independent.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 45.6 498.8 cm
+Q
+q
+1 0 0 1 45.6 466.16 cm
+q
+203.04 0 0 32.64 0 0 cm
+/FormXob.d22d5008c4d644f579f50b1afbfb8e9f Do
+Q
+Q
+q
+1 0 0 1 45.6 440.16 cm
+Q
+q
+1 0 0 1 45.6 438.76 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 402.76 cm
+q
+BT 1 0 0 1 0 19 Tm -0.003211 Tw 15 TL /F2 11 Tf .101961 .101961 .180392 rg (9.) Tj /F1 11 Tf ( A student claims that the table below is a valid probability distribution. Determine if this claim is correct. If) Tj T* 0 Tw (it is valid, find the mean and standard deviation of X. Round to four decimal places.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 396.76 cm
+Q
+q
+1 0 0 1 45.6 258.76 cm
+q
+0 .662745 .627451 rg
+n 0 138 532.8 -23 re f*
+1 1 1 rg
+n 0 115 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 57.3749 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -57.3749 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 49.14004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -49.14004 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 40.53408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -40.53408 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 22.42373 0 Td /F4+0 10 Tf 13 TL (\(x \002 \003\)\004 \001 P\(x\)) Tj T* -22.42373 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.15) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 103.5 cm
+Q
+q
+1 0 0 1 405.6 103.5 cm
+Q
+q
+1 0 0 1 6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 80.5 cm
+Q
+q
+1 0 0 1 405.6 80.5 cm
+Q
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (3) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.35) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 57.5 cm
+Q
+q
+1 0 0 1 405.6 57.5 cm
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.15) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 34.5 cm
+Q
+q
+1 0 0 1 405.6 34.5 cm
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (5) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 11.5 cm
+Q
+q
+1 0 0 1 405.6 11.5 cm
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 138 m 532.8 138 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 138 l S
+n 532.8 0 m 532.8 138 l S
+n 0 115 m 532.8 115 l S
+n 0 92 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 133.2 0 m 133.2 138 l S
+n 266.4 0 m 266.4 138 l S
+n 399.6 0 m 399.6 138 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 115 m 532.8 115 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 232.76 cm
+Q
+q
+1 0 0 1 45.6 231.36 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 180.36 cm
+q
+BT 1 0 0 1 0 34 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (10.) Tj /F1 11 Tf ( A bakery tracks the number of specialty cakes X sold per day. The probability distribution is given) Tj T* (below. Find the mean, variance, and standard deviation. Then interpret what the mean and standard) Tj T* (deviation tell you about daily cake sales. Round to four decimal places.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 174.36 cm
+Q
+q
+1 0 0 1 45.6 82.36 cm
+q
+0 .662745 .627451 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 44.0549 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -44.0549 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 35.82004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -35.82004 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 27.21408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -27.21408 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 41.86496 0 Td /F4+0 10 Tf 13 TL (x\004) Tj T* -41.86496 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 25.02414 0 Td /F4+0 10 Tf 13 TL (x\004 \001 P\(x\)) Tj T* -25.02414 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.05) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 57.5 cm
+Q
+q
+1 0 0 1 325.68 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 57.5 cm
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 34.5 cm
+Q
+q
+1 0 0 1 325.68 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 34.5 cm
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.20) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 11.5 cm
+Q
+q
+1 0 0 1 325.68 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 11.5 cm
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 92 m 532.8 92 l S
+n 0 0 m 0 92 l S
+n 532.8 0 m 532.8 92 l S
+n 0 0 m 532.8 0 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 106.56 0 m 106.56 92 l S
+n 213.12 0 m 213.12 92 l S
+n 319.68 0 m 319.68 92 l S
+n 426.24 0 m 426.24 92 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 69 m 532.8 69 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 612 74 re
+f*
+0.796078 0.835294 0.882353 RG
+0.75 w
+n
+36 72 m
+576 72 l
+S
+q
+90 0 0 24 36 40 cm
+/FormXob.e975b530158eafc4010de277080e8515 Do
+Q
+0.392157 0.454902 0.545098 rg
+BT
+/F3-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 36 29 Tm
+(Math is hard\056 So we made it human\056) Tj
+T*
+ET
+BT
+1 0 0 1 36 20 Tm
+(Labanan ang agwat\056) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 36 8 Tm
+(Free to print \046 share \050CC BY 4\0560\051) Tj
+T*
+ET
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 54 Tm
+(Mean and Standard Deviation of a Discrete Random Variable Worksheet) Tj
+T*
+ET
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 140 42 Tm
+(More free worksheets\054 video lessons \046 courses\072) Tj
+T*
+ET
+0.145098 0.388235 0.921569 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 31 Tm
+(numberbender\056com\057math\055worksheets) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 140 12 Tm
+(Page 3 of 7  \267  Video\072 youtu\056be\057uzYEcIDTKQM) Tj
+T*
+ET
+q
+52 0 0 52 448 16 cm
+/FormXob.03cecfc2622045fbb15ce4638aff479f Do
+Q
+q
+52 0 0 52 524 16 cm
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 Do
+Q
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 6 Tf
+7.2 TL
+ET
+BT
+1 0 0 1 449.328 7 Tm
+(Watch the lesson) Tj
+T*
+ET
+BT
+1 0 0 1 526.159 7 Tm
+(More free sheets) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+32 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 68
+/SMask 33 0 R
+/Subtype /Image
+/Type /XObject
+/Width 423
+/Length 1264
+>>
+stream
+Gb"0U;3'ES%"R;`llg]TgJ'3#</hN0Ch%9(s/1-EAJ25`\22k+k5t\azzzzz!!$C55<jYs]rIh-J0_m(O-f<8]mB`q34o5tKr,+5<TnZ-?A56]i'$jQ$fG%KGQ;'(V?c$BphgJt<Pk6^!Iqh15RIL;_N49hs)$_F'EBu736V$s\*Fk9U]@&:m49@+1_*%W5h[YNTOSt'!WYFH.34KOJ=M7>^i'5`8--LRj^[-JmG`X1?B4EjJ$UXKWa-;S/KO9[ll^c%Y(XT6;,stL*D`8Ka!P&_dGXf]nP:A,1$YW-4U,`IaL"@?M\c20;7XYGq^t[UD^cH6'\2hf$slAJ*&br4'<io1dh7?fgA"Lq/M>iQ_BYpb-.Ck<2[u547I:$!S(^_L;*/=u0745(MUpVUVNsM$<9q0$ZUYa@D+9jp7\22j5F/O%$$AGD`e=6^Gr_0=]OO>EXaZ1BH8N=YZUZo:lasF.#M.O=E+*KsOOeWN]VfGFdIqId?D#9Crf=n=<F+Igh=2jHXl8A6mnW!;"IdRR*(4k#8U/W0a$3<:XaGUOWKKrW)>1.JG%td@e%`NEqHlWJ]esjFZI9%Jdn<`roG2-ZpZmk,?7LDP$F;`f`;2?g#s^^MEmk;$OQ?0Aahc&0f"A,1>o>oEqWm#Zg`uRRmeAHef."&H0Xe#:@=04%bm:0c*\5(<p#AKA^EG^a8$o-<[W4[FRmo1N@3XBLrIi*RYB'9r89V'h9a[b;HqVt:E+J8^4XdL0F5NnHXm_'o?hqF0Gs1uYNAQVjs)>NdE'G2foK8g;40QZlHAC5N\967Rf*<*;\S,J7G"B!_V:PR7ad8.S*`EpD#A`?1FC's_c"hWd)u>!#i.<3jD/@8d7Jljp7_;hiqD)eL)\PVPr0hp&pLS:sPX!d2,[q5,^"pqGa0T_LkUtJcEu,\\-(*Onq=-sd'H[2=qK]0:nA%MH*!c:c\aOb_YrS,KpM<A-mUo8akO7PCOM,n)/]b_d9'XG;^N/07[mkk^I(e<`S(o5j'9$+S_*NJ=-Z>i.3b@W5Nn5'!aAXU2L;=HKNLsh9)XFBf`lfuj;Uofu+'boj6TSQB@Y1R"Dg_IVbLTck8^ja*["3C:HG/Y!28/OR`mOGX>IMNSjW/9U20j:Adu+U_':AHAU$6.N1:udfAD%k7AB&ebCY<9]<W+_90O9:d1YP!@V!VQ2U)iQtl=8[?9-i7TUYXtNa8:3fh^lXrPM#t)fe-Y4(KDRK*oC/M?I8fSzzzzz!.Y7O"oT4rHN~>
+endstream
+endobj
+33 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceGray
+/Decode [ 0 1 ]
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 68
+/Subtype /Image
+/Type /XObject
+/Width 423
+/Length 2224
+>>
+stream
+Gb"/iH#+0p*62EQ[Xcj/4\/O;j:IE)"@WFrWtlBU&.h,P&k#;j&1q37?KD_:P]B1.?pOph6<0$o?u3>OQ,?!<LaWP9<K"5\Xf_!=h61b"*]%`k]U`?aOM&m]1V]K+^[LXcgR7l^bhFF3,*>DA&rB"#O[p`1M*rPM80jA&e%.oV1QVmH#6,LuY4QJK;`m8!.7fu>ZhE*lV]]tk_:RYk5U+#6)<&k+i_1_A%!N$kB4h,[mL1?BHo!G2)+^9Sp"g;K'I:stp`mXn=8UM&!cQK+,hLa9$V1]WIqZGE"/f43I-IiFa/sO3!YV&9-)5;NN>nTC+3%)o`IeqfkR=S2kqqI6,Qno.BE?4:gDu%h8"8FG">(`V29fjRD)`M?LnFnsh>GkbN/5UMh]#ONTEQV%`Bt+;U3GVATHXLjn=Qp$l/>A\&GEf_h]KB4n$9A0QY@fYB!/;S'N]K/GCO-5Q8<`@Q>%krPVc>ue#YK)DYq!c65=,3TuhnJK\:^0^&%3JhmleX,hAHGS`^2jQAq/G%@b7G:=*=?.@]h/DJd?V&VjaoR/)La$SnT\dGG9pE2sVd/$C,$pNQ^$l]Gb";R$ar3C/Zj;blA$h7A+_]R^YL-E_?`@Zu9ArZ"C4_55Z,Z$eP5"W81Flj%QHl$jbgG.J\o5+EEs%a*q2.p-/*Qt9G6j9RRc`eUO^PlOM?NU13T'?iHq.d['8n[BnF,)SH4L?B+_>4Y5SC.VR?gkR9M&,0'lo)c!Nr&\%JYfa="a:W+&@%a]8%0sBV[Cjr+<S7*Pic!-e5bELP%S5`AjOHSDd)Xe9Ior#s/c`N-5l@*,*Ap]_V;9,&6;),FZIO*#^P<13daOhhIN3OmQ[!q;d:a"tJYgarr0JO+rTMpdB15IM/qNQEP**O^\$]'#LG=j6[dg22$,D-kVN=$3//YR/3V]0u'/cU=5('3.PH_ra$6`Vm4'g]`\`@@4%.=V5pp^"sVEXfe#&pJ4#)mhuEBoE9=t%c5(p+^ilJ`b"[KL!S.9"<[c&qi-U,2(u@?gK,[EN!":g'tgr@O7XgGQ#C1'!pYddF1q=X8KOs(Y6#b@e'(,@&B,^^[k8)p5ohgsr.')65Wc"5El-3+WHm1Pr1f%WGXeAlYCtMqEpS]8k?_>]mbOI&dSt]7&L>jC*p',bo'0r4Dji<AgN=BIiUV5/Q33R>YG.etOo+`Tl]MpG+r5UUP<e[.k$<p--7lc$BY1Rj,T`dR>XK2d[]M6#W,3k*0IX;4[sBAE.Mr84NS0ruBhEVkW[,DY?g#*2U5hUCRafetNe$"bZ"gdF[GkAduQ>m@5p`rkbdc1=073EoCl<XA;mFUO2\>P'*1ajTU.Ai;;9.:lYUH=Dr)9r)s$tYe-R6Y=Na;qJ[CO=eF]Gp<))`/Okm@FSWjhLB*:ihOotuS=jP2?NNo&NL@R:e]@?/kRHs"P3IlI'/<jm.'!\d5#*iI(InBts';QB.2:TG#*>]#Y5kc+L7;@';UqDQ^KBh6+L'^?obVK4H[s8gUlHnWoYNhVUg2n@d"^m?MB_;@-$`gphcfAGk[TSg<T\aIQTrZc9P^#Y4D/P(9]F4R:$^/PE"9*<]8YRqU<s/.7[dE8m1:DEhTkU,D!be9X\ApN4[Bn,O&O`qfFP:pR=u.LYthAKWs\)g>.Ou\=G%Le1].P^X>U1rZ,8t!l#W;9oCQa%2mqk>^e83+Br")r&l<LZpkuP'H7Q[AkhaJQK9)18(GB@?dS27>HX.A'ThchG"8W=h`)'#f;k"b4=:ujC5Js,!S"@qEc)\'G.$:*:cIGl6bNrtkG#=166L6'M5&gop!p]/(J"bFW(,.\EKc"1/K!$J/]N9'Tg8[Koojm/0T&nC-TqoOb8Va#5-F$6<\>[AS+R0Rl9QV=ggY2n"-Lts$>SNSbV;\Xc3K5,r&^gC_Mb:o7bb_@@-&'`?#NmZ%1FkVZFVZ3#/.jZjC,,5UM5=PHoW="!D\o3HCU[q<G+(?Q%B0;O)FX&VJhmBBQ%dk`Y2?7OBaus-6H3E$@HNoqM'ZWN74n1C6%=%=_<L?=1phE9"^#<loS>\TgC&6l0U,^O.Lp,F5A_oHM0qCD/-pYbRj&^+*Z)661E(MpBhVpJSOl1a[jN5aj?>o/<'ld;W+fBDV]0)q]q%Teeo"7jd)U!Rd&D[FMib7she>K/]q%Teeh1s]^]tka"PVU5KVGkI,SGr%,*>DA&rB"#O[p`1M+!GT!HePsK`~>
+endstream
+endobj
+34 0 obj
+<<
+/Contents 35 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0
+>>
+/gRLs1 <<
+/ca 1
+>>
+>>
+/XObject <<
+/FormXob.03cecfc2622045fbb15ce4638aff479f 6 0 R
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 7 0 R
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 8 0 R
+/FormXob.e975b530158eafc4010de277080e8515 9 0 R
+>>
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+/F2-0 14 0 R
+/F3 15 0 R
+/F3-0 16 0 R
+/F4+0 17 0 R
+/F5+0 21 0 R
+/F6 25 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+35 0 obj
+<<
+/Length 5255
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .662745 .627451 rg
+n 0 756 612 36 re f*
+q
+.13 0 0 .13 25.2 761 cm
+.121569 .435294 .419608 RG
+0 0 0 rg
+/gRLs0 gs
+6 w
+n
+44 30 m
+156 30 l
+163.7392 30 170 36.2608 170 44 c
+170 156 l
+170 163.7392 163.7392 170 156 170 c
+44 170 l
+36.2608 170 30 163.7392 30 156 c
+30 44 l
+30 36.2608 36.2608 30 44 30 c
+h
+S
+.121569 .435294 .419608 RG
+18 w
+1 J
+1 j
+n 62 48 m 62 150 l 138 48 l 138 150 l
+S
+.886275 .419608 .172549 rg
+/gRLs1 gs
+n
+164 152 m
+164 155.3137 161.3137 158 158 158 c
+154.6863 158 152 155.3137 152 152 c
+152 148.6863 154.6863 146 158 146 c
+161.3137 146 164 148.6863 164 152 c
+f*
+Q
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 57.2 768 Tm (Numberbender) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 531.81 768 Tm (Worksheet) Tj T* ET
+.4 .4 .4 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 189.952 25.2 Tm (Discrete Random Variables  \267  youtu.be/uzYEcIDTKQM  \267  Page 4) Tj T* ET
+q
+52 0 0 52 527.6 8.64 cm
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 Do
+Q
+BT /F1 6.5 Tf 7.8 TL ET
+.4 .4 .4 rg
+BT 1 0 0 1 533.1868 62.64 Tm (Scan to watch) Tj T* ET
+Q
+q
+1 0 0 1 45.6 611.2 cm
+q
+0 .662745 .627451 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 44.0549 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -44.0549 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 35.82004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -35.82004 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 27.21408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -27.21408 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 41.86496 0 Td /F4+0 10 Tf 13 TL (x\004) Tj T* -41.86496 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 25.02414 0 Td /F4+0 10 Tf 13 TL (x\004 \001 P\(x\)) Tj T* -25.02414 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (3) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.30) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 57.5 cm
+Q
+q
+1 0 0 1 325.68 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (9) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 57.5 cm
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 34.5 cm
+Q
+q
+1 0 0 1 325.68 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 40.9177 0 Td /F5+0 10 Tf 13 TL (16) Tj T* -40.9177 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 34.5 cm
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (5) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 11.5 cm
+Q
+q
+1 0 0 1 325.68 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 40.9177 0 Td /F5+0 10 Tf 13 TL (25) Tj T* -40.9177 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 11.5 cm
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 92 m 532.8 92 l S
+n 0 69 m 0 92 l S
+n 0 0 m 0 69 l S
+n 532.8 69 m 532.8 92 l S
+n 532.8 0 m 532.8 69 l S
+n 0 0 m 532.8 0 l S
+n 0 69 m 532.8 69 l S
+n 106.56 69 m 106.56 92 l S
+n 213.12 69 m 213.12 92 l S
+n 319.68 69 m 319.68 92 l S
+n 426.24 69 m 426.24 92 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 106.56 0 m 106.56 69 l S
+n 213.12 0 m 213.12 69 l S
+n 319.68 0 m 319.68 69 l S
+n 426.24 0 m 426.24 69 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 69 m 532.8 69 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 585.2 cm
+Q
+q
+1 0 0 1 45.6 583.8 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 612 74 re
+f*
+0.796078 0.835294 0.882353 RG
+0.75 w
+n
+36 72 m
+576 72 l
+S
+q
+90 0 0 24 36 40 cm
+/FormXob.e975b530158eafc4010de277080e8515 Do
+Q
+0.392157 0.454902 0.545098 rg
+BT
+/F3-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 36 29 Tm
+(Math is hard\056 So we made it human\056) Tj
+T*
+ET
+BT
+1 0 0 1 36 20 Tm
+(Labanan ang agwat\056) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 36 8 Tm
+(Free to print \046 share \050CC BY 4\0560\051) Tj
+T*
+ET
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 54 Tm
+(Mean and Standard Deviation of a Discrete Random Variable Worksheet) Tj
+T*
+ET
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 140 42 Tm
+(More free worksheets\054 video lessons \046 courses\072) Tj
+T*
+ET
+0.145098 0.388235 0.921569 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 31 Tm
+(numberbender\056com\057math\055worksheets) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 140 12 Tm
+(Page 4 of 7  \267  Video\072 youtu\056be\057uzYEcIDTKQM) Tj
+T*
+ET
+q
+52 0 0 52 448 16 cm
+/FormXob.03cecfc2622045fbb15ce4638aff479f Do
+Q
+q
+52 0 0 52 524 16 cm
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 Do
+Q
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 6 Tf
+7.2 TL
+ET
+BT
+1 0 0 1 449.328 7 Tm
+(Watch the lesson) Tj
+T*
+ET
+BT
+1 0 0 1 526.159 7 Tm
+(More free sheets) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+36 0 obj
+<<
+/Contents 37 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0
+>>
+/gRLs1 <<
+/ca 1
+>>
+>>
+/XObject <<
+/FormXob.03cecfc2622045fbb15ce4638aff479f 6 0 R
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 7 0 R
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 8 0 R
+/FormXob.e975b530158eafc4010de277080e8515 9 0 R
+>>
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+/F2-0 14 0 R
+/F3 15 0 R
+/F3-0 16 0 R
+/F4+0 17 0 R
+/F5+0 21 0 R
+/F6 25 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+37 0 obj
+<<
+/Length 12660
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .662745 .627451 rg
+n 0 756 612 36 re f*
+q
+.13 0 0 .13 25.2 761 cm
+.121569 .435294 .419608 RG
+0 0 0 rg
+/gRLs0 gs
+6 w
+n
+44 30 m
+156 30 l
+163.7392 30 170 36.2608 170 44 c
+170 156 l
+170 163.7392 163.7392 170 156 170 c
+44 170 l
+36.2608 170 30 163.7392 30 156 c
+30 44 l
+30 36.2608 36.2608 30 44 30 c
+h
+S
+.121569 .435294 .419608 RG
+18 w
+1 J
+1 j
+n 62 48 m 62 150 l 138 48 l 138 150 l
+S
+.886275 .419608 .172549 rg
+/gRLs1 gs
+n
+164 152 m
+164 155.3137 161.3137 158 158 158 c
+154.6863 158 152 155.3137 152 152 c
+152 148.6863 154.6863 146 158 146 c
+161.3137 146 164 148.6863 164 152 c
+f*
+Q
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 57.2 768 Tm (Numberbender) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 526.25 768 Tm (Answer Key) Tj T* ET
+.4 .4 .4 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 189.952 25.2 Tm (Discrete Random Variables  \267  youtu.be/uzYEcIDTKQM  \267  Page 5) Tj T* ET
+q
+52 0 0 52 527.6 8.64 cm
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 Do
+Q
+BT /F1 6.5 Tf 7.8 TL ET
+.4 .4 .4 rg
+BT 1 0 0 1 533.1868 62.64 Tm (Scan to watch) Tj T* ET
+Q
+q
+1 0 0 1 45.6 647.2 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 34 Tm /F2 22 Tf 28 TL (Mean and Standard Deviation of a Discrete) Tj T* (Random Variable \227 Answer Key) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 628.2 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL (Statistics Worksheet \267 Grade 11\22612) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 614.2 cm
+Q
+q
+1 0 0 1 45.6 590.2 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 5 Tm /F2 13 Tf 18 TL (Answer Key) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 586.7 cm
+q
+1.5 w
+1 J
+0 .662745 .627451 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 563.7 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (1. Answer: ) Tj /F3 11 Tf 15 TL (m) Tj /F2 11 Tf 15 TL ( = 1.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 559.7 cm
+Q
+q
+1 0 0 1 45.6 467.7 cm
+q
+0 .662745 .627451 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 79.5749 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -79.5749 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 71.34004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -71.34004 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 62.73408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -62.73408 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.00) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.50) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.50) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.50) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 92 m 532.8 92 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 92 l S
+n 532.8 0 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 177.6 0 m 177.6 92 l S
+n 355.2 0 m 355.2 92 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 69 m 532.8 69 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 453.7 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Multiply each value of x by its probability: 0\3270.25 = 0.00, 1\3270.50 = 0.50, 2\3270.25 = 0.50) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 439.7 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Sum all x\267P\(x\) values: ) Tj /F3 10 Tf 14 TL (m) Tj /F1 10 Tf 14 TL ( = 0.00 + 0.50 + 0.50 = 1.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 435.7 cm
+Q
+q
+1 0 0 1 45.6 434.3 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 413.3 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (2. Answer: Sum of P\(x\) = 1.00; ) Tj /F3 11 Tf 15 TL (m) Tj /F2 11 Tf 15 TL ( = 3.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 409.3 cm
+Q
+q
+1 0 0 1 45.6 271.3 cm
+q
+0 .662745 .627451 rg
+n 0 138 532.8 -23 re f*
+1 1 1 rg
+n 0 115 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 79.5749 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -79.5749 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 71.34004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -71.34004 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 62.73408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -62.73408 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.20) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.40) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (3) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.40) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (1.20) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.20) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.80) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (5) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.50) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 138 m 532.8 138 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 138 l S
+n 532.8 0 m 532.8 138 l S
+n 0 115 m 532.8 115 l S
+n 0 92 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 177.6 0 m 177.6 138 l S
+n 355.2 0 m 355.2 138 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 115 m 532.8 115 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 257.3 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Verify: 0.10 + 0.20 + 0.40 + 0.20 + 0.10 = 1.00 ) Tj /F6 10 Tf 14 TL (3) Tj /F1 10 Tf 14 TL T* ET
+Q
+Q
+q
+1 0 0 1 45.6 243.3 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Compute x\267P\(x\) for each row: 0.10, 0.40, 1.20, 0.80, 0.50) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 229.3 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Sum: ) Tj /F3 10 Tf 14 TL (m) Tj /F1 10 Tf 14 TL ( = 0.10 + 0.40 + 1.20 + 0.80 + 0.50 = 3.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 225.3 cm
+Q
+q
+1 0 0 1 45.6 223.9 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 202.9 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (3. Answer: ) Tj /F3 11 Tf 15 TL (m) Tj /F2 11 Tf 15 TL ( = 0.60) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 198.9 cm
+Q
+q
+1 0 0 1 45.6 83.9 cm
+q
+0 .662745 .627451 rg
+n 0 115 532.8 -23 re f*
+1 1 1 rg
+n 0 92 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 69 532.8 -23 re f*
+1 1 1 rg
+n 0 46 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 97 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 79.5749 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -79.5749 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 97 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 71.34004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -71.34004 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 97 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 62.73408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -62.73408 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.60) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.00) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.20) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 79.61885 0 Td /F5+0 10 Tf 13 TL (3) Tj T* -79.61885 0 Td ET
+Q
+Q
+q
+1 0 0 1 183.6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.05) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 0 0 1 361.2 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 71.66719 0 Td /F5+0 10 Tf 13 TL (0.15) Tj T* -71.66719 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 115 m 532.8 115 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 115 l S
+n 532.8 0 m 532.8 115 l S
+n 0 92 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 177.6 0 m 177.6 115 l S
+n 355.2 0 m 355.2 115 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 92 m 532.8 92 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 69.9 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Multiply each x by P\(x\): 0\3270.60=0.00, 1\3270.25=0.25, 2\3270.10=0.20, 3\3270.05=0.15) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+30 647.646 540 54 re
+f*
+0.102 0.102 0.1804 rg
+BT
+/F2-0 14.45154 Tf
+17.34185 TL
+ET
+BT
+1 0 0 1 45.6 668.4434 Tm
+(Mean and Standard Deviation of a Discrete Random Variable \227 Answer Key) Tj
+T*
+ET
+1 1 1 rg
+n
+0 0 612 74 re
+f*
+0.796078 0.835294 0.882353 RG
+0.75 w
+n
+36 72 m
+576 72 l
+S
+q
+90 0 0 24 36 40 cm
+/FormXob.e975b530158eafc4010de277080e8515 Do
+Q
+0.392157 0.454902 0.545098 rg
+BT
+/F3-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 36 29 Tm
+(Math is hard\056 So we made it human\056) Tj
+T*
+ET
+BT
+1 0 0 1 36 20 Tm
+(Labanan ang agwat\056) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 36 8 Tm
+(Free to print \046 share \050CC BY 4\0560\051) Tj
+T*
+ET
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 54 Tm
+(Mean and Standard Deviation of a Discrete Random Variable Worksheet) Tj
+T*
+ET
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 140 42 Tm
+(More free worksheets\054 video lessons \046 courses\072) Tj
+T*
+ET
+0.145098 0.388235 0.921569 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 31 Tm
+(numberbender\056com\057math\055worksheets) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 140 12 Tm
+(Page 5 of 7  \267  Video\072 youtu\056be\057uzYEcIDTKQM) Tj
+T*
+ET
+q
+52 0 0 52 448 16 cm
+/FormXob.03cecfc2622045fbb15ce4638aff479f Do
+Q
+q
+52 0 0 52 524 16 cm
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 Do
+Q
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 6 Tf
+7.2 TL
+ET
+BT
+1 0 0 1 449.328 7 Tm
+(Watch the lesson) Tj
+T*
+ET
+BT
+1 0 0 1 526.159 7 Tm
+(More free sheets) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+38 0 obj
+<<
+/Contents 39 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0
+>>
+/gRLs1 <<
+/ca 1
+>>
+>>
+/XObject <<
+/FormXob.03cecfc2622045fbb15ce4638aff479f 6 0 R
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 7 0 R
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 8 0 R
+/FormXob.e975b530158eafc4010de277080e8515 9 0 R
+>>
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+/F2-0 14 0 R
+/F3 15 0 R
+/F3-0 16 0 R
+/F4+0 17 0 R
+/F5+0 21 0 R
+/F6 25 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+39 0 obj
+<<
+/Length 17017
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .662745 .627451 rg
+n 0 756 612 36 re f*
+q
+.13 0 0 .13 25.2 761 cm
+.121569 .435294 .419608 RG
+0 0 0 rg
+/gRLs0 gs
+6 w
+n
+44 30 m
+156 30 l
+163.7392 30 170 36.2608 170 44 c
+170 156 l
+170 163.7392 163.7392 170 156 170 c
+44 170 l
+36.2608 170 30 163.7392 30 156 c
+30 44 l
+30 36.2608 36.2608 30 44 30 c
+h
+S
+.121569 .435294 .419608 RG
+18 w
+1 J
+1 j
+n 62 48 m 62 150 l 138 48 l 138 150 l
+S
+.886275 .419608 .172549 rg
+/gRLs1 gs
+n
+164 152 m
+164 155.3137 161.3137 158 158 158 c
+154.6863 158 152 155.3137 152 152 c
+152 148.6863 154.6863 146 158 146 c
+161.3137 146 164 148.6863 164 152 c
+f*
+Q
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 57.2 768 Tm (Numberbender) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 526.25 768 Tm (Answer Key) Tj T* ET
+.4 .4 .4 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 189.952 25.2 Tm (Discrete Random Variables  \267  youtu.be/uzYEcIDTKQM  \267  Page 6) Tj T* ET
+q
+52 0 0 52 527.6 8.64 cm
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 Do
+Q
+BT /F1 6.5 Tf 7.8 TL ET
+.4 .4 .4 rg
+BT 1 0 0 1 533.1868 62.64 Tm (Scan to watch) Tj T* ET
+Q
+q
+1 0 0 1 45.6 689.2 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Sum: ) Tj /F3 10 Tf 14 TL (m) Tj /F1 10 Tf 14 TL ( = 0.00 + 0.25 + 0.20 + 0.15 = 0.60 absences per week) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 685.2 cm
+Q
+q
+1 0 0 1 45.6 683.8 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 662.8 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (4. Answer: ) Tj /F3 11 Tf 15 TL (s) Tj /F2 11 Tf 15 TL (\262 = 2.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 658.8 cm
+Q
+q
+1 0 0 1 45.6 566.8 cm
+q
+0 .662745 .627451 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 44.0549 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -44.0549 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 35.82004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -35.82004 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 32.7048 0 Td /F4+0 10 Tf 13 TL (x \002 \003) Tj T* -32.7048 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 25.94455 0 Td /F4+0 10 Tf 13 TL (\(x \002 \003\)\004) Tj T* -25.94455 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 9.10373 0 Td /F4+0 10 Tf 13 TL (\(x \002 \003\)\004 \001 P\(x\)) Tj T* -9.10373 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.20) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 42.29465 0 Td /F5+0 10 Tf 13 TL (-2) Tj T* -42.29465 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.80) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.50) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.00) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.30) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (1.20) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 92 m 532.8 92 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 92 l S
+n 532.8 0 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 106.56 0 m 106.56 92 l S
+n 213.12 0 m 213.12 92 l S
+n 319.68 0 m 319.68 92 l S
+n 426.24 0 m 426.24 92 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 69 m 532.8 69 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 552.8 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Compute x ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL ( ) Tj /F3 10 Tf 14 TL (m) Tj /F1 10 Tf 14 TL (: 0) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2=) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2, 2) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2=0, 4) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2=2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 538.8 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Square each: \() Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2\)\262=4, 0\262=0, 2\262=4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 524.8 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Multiply by P\(x\): 4\3270.20=0.80, 0\3270.50=0.00, 4\3270.30=1.20) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 510.8 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Sum: ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL (\262 = 0.80 + 0.00 + 1.20 = 2.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 506.8 cm
+Q
+q
+1 0 0 1 45.6 505.4 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 484.4 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (5. Answer: ) Tj /F3 11 Tf 15 TL (s) Tj /F2 11 Tf 15 TL ( ) Tj /F3 11 Tf 15 TL (\273) Tj /F2 11 Tf 15 TL ( 1.4142) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 470.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Take the square root of the variance: ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL ( = ) Tj /F3 10 Tf 14 TL (\326) Tj /F1 10 Tf 14 TL (2.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 456.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL ( ) Tj /F3 10 Tf 14 TL (\273) Tj /F1 10 Tf 14 TL ( 1.4142) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 452.4 cm
+Q
+q
+1 0 0 1 45.6 451 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 430 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (6. Answer: E\(X\) ) Tj /F3 11 Tf 15 TL (\273) Tj /F2 11 Tf 15 TL ( ) Tj /F3 11 Tf 15 TL (-) Tj /F2 11 Tf 15 TL ($1.00) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 426 cm
+Q
+q
+1 0 0 1 45.6 334 cm
+q
+0 .662745 .627451 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 35.3998 0 Td /F4+0 10 Tf 13 TL (Outcome) Tj T* -35.3998 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 22.53604 0 Td /F4+0 10 Tf 13 TL (x \(net gain $\)) Tj T* -22.53604 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 49.14004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -49.14004 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 74 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 40.53408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -40.53408 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 31.51309 0 Td /F5+0 10 Tf 13 TL (Grand Prize) Tj T* -31.51309 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 51.05654 0 Td /F5+0 10 Tf 13 TL (298) Tj T* -51.05654 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 46.19082 0 Td /F5+0 10 Tf 13 TL (1/500) Tj T* -46.19082 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 46.28604 0 Td /F5+0 10 Tf 13 TL (0.596) Tj T* -46.28604 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 17.43594 0 Td /F5+0 10 Tf 13 TL (Consolation Prize) Tj T* -17.43594 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 54.2377 0 Td /F5+0 10 Tf 13 TL (48) Tj T* -54.2377 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 46.19082 0 Td /F5+0 10 Tf 13 TL (2/500) Tj T* -46.19082 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 46.28604 0 Td /F5+0 10 Tf 13 TL (0.192) Tj T* -46.28604 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 40.05068 0 Td /F5+0 10 Tf 13 TL (No Prize) Tj T* -40.05068 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 55.61465 0 Td /F5+0 10 Tf 13 TL (-2) Tj T* -55.61465 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 39.82852 0 Td /F5+0 10 Tf 13 TL (497/500) Tj T* -39.82852 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.48184 0 Td /F5+0 10 Tf 13 TL (-1.988) Tj T* -44.48184 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 92 m 532.8 92 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 92 l S
+n 532.8 0 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 133.2 0 m 133.2 92 l S
+n 266.4 0 m 266.4 92 l S
+n 399.6 0 m 399.6 92 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 69 m 532.8 69 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 320 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Net gain = prize amount ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL ( $2 ticket cost: Grand=300) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2=298, Consolation=50) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2=48, No prize=0) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2=) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 306 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Multiply: 298\327\(1/500\)=0.596, 48\327\(2/500\)=0.192, ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2\327\(497/500\)=) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (1.988) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 292 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Sum: E\(X\) = 0.596 + 0.192 ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL ( 1.988 = ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (1.20 ) Tj /F3 10 Tf 14 TL (\273) Tj /F1 10 Tf 14 TL ( ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL ($1.20) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 278 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 On average, a ticket holder loses about $1.20 per ticket purchased.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 274 cm
+Q
+q
+1 0 0 1 45.6 272.6 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 251.6 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (7. Answer: ) Tj /F3 11 Tf 15 TL (m) Tj /F2 11 Tf 15 TL ( = 2.30; ) Tj /F3 11 Tf 15 TL (s) Tj /F2 11 Tf 15 TL ( ) Tj /F3 11 Tf 15 TL (\273) Tj /F2 11 Tf 15 TL ( 1.2042) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 247.6 cm
+Q
+q
+1 0 0 1 45.6 109.6 cm
+q
+0 .662745 .627451 rg
+n 0 138 532.8 -23 re f*
+1 1 1 rg
+n 0 115 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 57.3749 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -57.3749 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 49.14004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -49.14004 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 40.53408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -40.53408 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 24.16445 0 Td /F4+0 10 Tf 13 TL (\(x \002 \003\)\004\001 P\(x\)) Tj T* -24.16445 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.00) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 43.10488 0 Td /F5+0 10 Tf 13 TL (0.5290) Tj T* -43.10488 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.15) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.15) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 43.10488 0 Td /F5+0 10 Tf 13 TL (0.2694) Tj T* -43.10488 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.30) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.60) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 43.10488 0 Td /F5+0 10 Tf 13 TL (0.0147) Tj T* -43.10488 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (3) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.75) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 43.10488 0 Td /F5+0 10 Tf 13 TL (0.1225) Tj T* -43.10488 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.20) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.80) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 43.10488 0 Td /F5+0 10 Tf 13 TL (0.5780) Tj T* -43.10488 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 138 m 532.8 138 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 138 l S
+n 532.8 0 m 532.8 138 l S
+n 0 115 m 532.8 115 l S
+n 0 92 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 133.2 0 m 133.2 138 l S
+n 266.4 0 m 266.4 138 l S
+n 399.6 0 m 399.6 138 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 115 m 532.8 115 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 95.6 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Find ) Tj /F3 10 Tf 14 TL (m) Tj /F1 10 Tf 14 TL (: 0\(0.10\)+1\(0.15\)+2\(0.30\)+3\(0.25\)+4\(0.20\) = 0+0.15+0.60+0.75+0.80 = 2.30) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 81.6 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Compute \(x) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2.30\)\262 for each x: \() Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2.30\)\262=5.29, \() Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (1.30\)\262=1.69, \() Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (0.30\)\262=0.09, \(0.70\)\262=0.49, \(1.70\)\262=2.89) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 67.6 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Multiply by P\(x\): 5.29\3270.10=0.529, 1.69\3270.15=0.2535, 0.09\3270.30=0.027, 0.49\3270.25=0.1225, 2.89\3270.20=0.578) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 612 74 re
+f*
+0.796078 0.835294 0.882353 RG
+0.75 w
+n
+36 72 m
+576 72 l
+S
+q
+90 0 0 24 36 40 cm
+/FormXob.e975b530158eafc4010de277080e8515 Do
+Q
+0.392157 0.454902 0.545098 rg
+BT
+/F3-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 36 29 Tm
+(Math is hard\056 So we made it human\056) Tj
+T*
+ET
+BT
+1 0 0 1 36 20 Tm
+(Labanan ang agwat\056) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 36 8 Tm
+(Free to print \046 share \050CC BY 4\0560\051) Tj
+T*
+ET
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 54 Tm
+(Mean and Standard Deviation of a Discrete Random Variable Worksheet) Tj
+T*
+ET
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 140 42 Tm
+(More free worksheets\054 video lessons \046 courses\072) Tj
+T*
+ET
+0.145098 0.388235 0.921569 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 31 Tm
+(numberbender\056com\057math\055worksheets) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 140 12 Tm
+(Page 6 of 7  \267  Video\072 youtu\056be\057uzYEcIDTKQM) Tj
+T*
+ET
+q
+52 0 0 52 448 16 cm
+/FormXob.03cecfc2622045fbb15ce4638aff479f Do
+Q
+q
+52 0 0 52 524 16 cm
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 Do
+Q
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 6 Tf
+7.2 TL
+ET
+BT
+1 0 0 1 449.328 7 Tm
+(Watch the lesson) Tj
+T*
+ET
+BT
+1 0 0 1 526.159 7 Tm
+(More free sheets) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+40 0 obj
+<<
+/Contents 41 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0
+>>
+/gRLs1 <<
+/ca 1
+>>
+>>
+/XObject <<
+/FormXob.03cecfc2622045fbb15ce4638aff479f 6 0 R
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 7 0 R
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 8 0 R
+/FormXob.e975b530158eafc4010de277080e8515 9 0 R
+>>
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+/F2-0 14 0 R
+/F3 15 0 R
+/F3-0 16 0 R
+/F4+0 17 0 R
+/F5+0 21 0 R
+/F6 25 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+41 0 obj
+<<
+/Length 17317
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .662745 .627451 rg
+n 0 756 612 36 re f*
+q
+.13 0 0 .13 25.2 761 cm
+.121569 .435294 .419608 RG
+0 0 0 rg
+/gRLs0 gs
+6 w
+n
+44 30 m
+156 30 l
+163.7392 30 170 36.2608 170 44 c
+170 156 l
+170 163.7392 163.7392 170 156 170 c
+44 170 l
+36.2608 170 30 163.7392 30 156 c
+30 44 l
+30 36.2608 36.2608 30 44 30 c
+h
+S
+.121569 .435294 .419608 RG
+18 w
+1 J
+1 j
+n 62 48 m 62 150 l 138 48 l 138 150 l
+S
+.886275 .419608 .172549 rg
+/gRLs1 gs
+n
+164 152 m
+164 155.3137 161.3137 158 158 158 c
+154.6863 158 152 155.3137 152 152 c
+152 148.6863 154.6863 146 158 146 c
+161.3137 146 164 148.6863 164 152 c
+f*
+Q
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 57.2 768 Tm (Numberbender) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 526.25 768 Tm (Answer Key) Tj T* ET
+.4 .4 .4 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 189.952 25.2 Tm (Discrete Random Variables  \267  youtu.be/uzYEcIDTKQM  \267  Page 7) Tj T* ET
+q
+52 0 0 52 527.6 8.64 cm
+/FormXob.1e6b6a729fdbb2657e8317b351feb220 Do
+Q
+BT /F1 6.5 Tf 7.8 TL ET
+.4 .4 .4 rg
+BT 1 0 0 1 533.1868 62.64 Tm (Scan to watch) Tj T* ET
+Q
+q
+1 0 0 1 45.6 689.2 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL (\262 = 0.529+0.2535+0.027+0.1225+0.578 = 1.510; ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL ( = ) Tj /F3 10 Tf 14 TL (\326) Tj /F1 10 Tf 14 TL (1.510 ) Tj /F3 10 Tf 14 TL (\273) Tj /F1 10 Tf 14 TL ( 1.2288) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 675.2 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Note: small rounding differences per step are acceptable; final ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL ( ) Tj /F3 10 Tf 14 TL (\273) Tj /F1 10 Tf 14 TL ( 1.2042 using exact values.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 671.2 cm
+Q
+q
+1 0 0 1 45.6 669.8 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 648.8 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (8. Answer: ) Tj /F3 11 Tf 15 TL (m) Tj /F2 11 Tf 15 TL (W = 8; ) Tj /F3 11 Tf 15 TL (s) Tj /F2 11 Tf 15 TL (W = 2.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 634.8 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Mean of W: ) Tj /F3 10 Tf 14 TL (m) Tj /F1 10 Tf 14 TL (W = ) Tj /F3 10 Tf 14 TL (m) Tj /F1 10 Tf 14 TL (X + ) Tj /F3 10 Tf 14 TL (m) Tj /F1 10 Tf 14 TL (Y = 5 + 3 = 8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 620.8 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Variance of W: ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL (\262W = ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL (\262X + ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL (\262Y = 4 + 2.25 = 6.25 \(since X and Y are independent\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 606.8 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Standard deviation of W: ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL (W = ) Tj /F3 10 Tf 14 TL (\326) Tj /F1 10 Tf 14 TL (6.25 = 2.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 602.8 cm
+Q
+q
+1 0 0 1 45.6 601.4 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 580.4 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (9. Answer: Valid \(sum = 1.00\); ) Tj /F3 11 Tf 15 TL (m) Tj /F2 11 Tf 15 TL ( = 2.80; ) Tj /F3 11 Tf 15 TL (s) Tj /F2 11 Tf 15 TL ( ) Tj /F3 11 Tf 15 TL (\273) Tj /F2 11 Tf 15 TL ( 1.1662) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 576.4 cm
+Q
+q
+1 0 0 1 45.6 438.4 cm
+q
+0 .662745 .627451 rg
+n 0 138 532.8 -23 re f*
+1 1 1 rg
+n 0 115 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 92 532.8 -23 re f*
+1 1 1 rg
+n 0 69 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 46 532.8 -23 re f*
+1 1 1 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 57.3749 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -57.3749 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 49.14004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -49.14004 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 40.53408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -40.53408 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 22.42373 0 Td /F4+0 10 Tf 13 TL (\(x \002 \003\)\004 \001 P\(x\)) Tj T* -22.42373 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.15) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.15) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 43.10488 0 Td /F5+0 10 Tf 13 TL (0.3294) Tj T* -43.10488 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.50) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 43.10488 0 Td /F5+0 10 Tf 13 TL (0.1600) Tj T* -43.10488 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (3) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.35) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (1.05) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 43.10488 0 Td /F5+0 10 Tf 13 TL (0.0140) Tj T* -43.10488 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.15) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.60) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 43.10488 0 Td /F5+0 10 Tf 13 TL (0.2454) Tj T* -43.10488 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 57.41885 0 Td /F5+0 10 Tf 13 TL (5) Tj T* -57.41885 0 Td ET
+Q
+Q
+q
+1 0 0 1 139.2 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 272.4 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 49.46719 0 Td /F5+0 10 Tf 13 TL (0.50) Tj T* -49.46719 0 Td ET
+Q
+Q
+q
+1 0 0 1 405.6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 43.10488 0 Td /F5+0 10 Tf 13 TL (0.4840) Tj T* -43.10488 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 138 m 532.8 138 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 138 l S
+n 532.8 0 m 532.8 138 l S
+n 0 115 m 532.8 115 l S
+n 0 92 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 133.2 0 m 133.2 138 l S
+n 266.4 0 m 266.4 138 l S
+n 399.6 0 m 399.6 138 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 115 m 532.8 115 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 424.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Check validity: 0.15+0.25+0.35+0.15+0.10 = 1.00 ) Tj /F6 10 Tf 14 TL (3) Tj /F1 10 Tf 14 TL ( All P\(x\) ) Tj /F3 10 Tf 14 TL (\263) Tj /F1 10 Tf 14 TL ( 0 ) Tj /F6 10 Tf 14 TL (3) Tj /F1 10 Tf 14 TL ( \227 Valid distribution) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 410.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Mean: ) Tj /F3 10 Tf 14 TL (m) Tj /F1 10 Tf 14 TL ( = 0.15+0.50+1.05+0.60+0.50 = 2.80) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 396.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Deviations squared: \(1) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2.8\)\262=3.24, \(2) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2.8\)\262=0.64, \(3) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2.8\)\262=0.04, \(4) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2.8\)\262=1.44, \(5) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2.8\)\262=4.84) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 382.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Weighted: 3.24\3270.15=0.486, 0.64\3270.25=0.16, 0.04\3270.35=0.014, 1.44\3270.15=0.216, 4.84\3270.10=0.484) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 368.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL (\262 = 0.486+0.16+0.014+0.216+0.484 = 1.36; ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL ( = ) Tj /F3 10 Tf 14 TL (\326) Tj /F1 10 Tf 14 TL (1.36 ) Tj /F3 10 Tf 14 TL (\273) Tj /F1 10 Tf 14 TL ( 1.1662) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 364.4 cm
+Q
+q
+1 0 0 1 45.6 363 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 342 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (10. Answer: ) Tj /F3 11 Tf 15 TL (m) Tj /F2 11 Tf 15 TL ( = 3.00; ) Tj /F3 11 Tf 15 TL (s) Tj /F2 11 Tf 15 TL (\262 = 1.6000; ) Tj /F3 11 Tf 15 TL (s) Tj /F2 11 Tf 15 TL ( ) Tj /F3 11 Tf 15 TL (\273) Tj /F2 11 Tf 15 TL ( 1.2649) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 338 cm
+Q
+q
+1 0 0 1 45.6 177 cm
+q
+0 .662745 .627451 rg
+n 0 161 532.8 -23 re f*
+1 1 1 rg
+n 0 138 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 115 532.8 -23 re f*
+1 1 1 rg
+n 0 92 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 69 532.8 -23 re f*
+1 1 1 rg
+n 0 46 532.8 -23 re f*
+.960784 .960784 .960784 rg
+n 0 23 532.8 -23 re f*
+1 1 1 rg
+q
+1 0 0 1 6 143 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 44.0549 0 Td /F4+0 10 Tf 13 TL (x) Tj T* -44.0549 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 143 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 35.82004 0 Td /F4+0 10 Tf 13 TL (P\(x\)) Tj T* -35.82004 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 143 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 27.21408 0 Td /F4+0 10 Tf 13 TL (x \001 P\(x\)) Tj T* -27.21408 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 143 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 41.86496 0 Td /F4+0 10 Tf 13 TL (x\004) Tj T* -41.86496 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 143 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm 25.02414 0 Td /F4+0 10 Tf 13 TL (x\004 \001 P\(x\)) Tj T* -25.02414 0 Td ET
+Q
+Q
+0 0 0 rg
+q
+1 0 0 1 6 120 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 120 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.05) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 120 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.00) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 120 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (0) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 120 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.00) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (1) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 97 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (2) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.20) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.40) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 74 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.80) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (3) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.30) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.90) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (9) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 51 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (2.70) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (4) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.25) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (1.00) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 40.9177 0 Td /F5+0 10 Tf 13 TL (16) Tj T* -40.9177 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 28 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (4.00) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 44.09885 0 Td /F5+0 10 Tf 13 TL (5) Tj T* -44.09885 0 Td ET
+Q
+Q
+q
+1 0 0 1 112.56 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.10) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 219.12 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (0.50) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 0 0 1 325.68 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 40.9177 0 Td /F5+0 10 Tf 13 TL (25) Tj T* -40.9177 0 Td ET
+Q
+Q
+q
+1 0 0 1 432.24 5 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 3 Tm 36.14719 0 Td /F5+0 10 Tf 13 TL (2.50) Tj T* -36.14719 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 161 m 532.8 161 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 161 l S
+n 532.8 0 m 532.8 161 l S
+n 0 138 m 532.8 138 l S
+n 0 115 m 532.8 115 l S
+n 0 92 m 532.8 92 l S
+n 0 69 m 532.8 69 l S
+n 0 46 m 532.8 46 l S
+n 0 23 m 532.8 23 l S
+n 106.56 0 m 106.56 161 l S
+n 213.12 0 m 213.12 161 l S
+n 319.68 0 m 319.68 161 l S
+n 426.24 0 m 426.24 161 l S
+.121569 .435294 .419608 RG
+1.2 w
+n 0 138 m 532.8 138 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 163 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Find ) Tj /F3 10 Tf 14 TL (m) Tj /F1 10 Tf 14 TL ( = ) Tj /F3 10 Tf 14 TL (S) Tj /F1 10 Tf 14 TL ([x\267P\(x\)] = 0+0.10+0.40+0.90+1.00+0.50 = 3.00 cakes per day) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 149 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Find E\(X\262\) = ) Tj /F3 10 Tf 14 TL (S) Tj /F1 10 Tf 14 TL ([x\262\267P\(x\)] = 0+0.10+0.80+2.70+4.00+2.50 = 10.10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 135 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Use shortcut formula: ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL (\262 = E\(X\262\) ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL ( ) Tj /F3 10 Tf 14 TL (m) Tj /F1 10 Tf 14 TL (\262 = 10.10 ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL ( \(3.00\)\262 = 10.10 ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL ( 9.00 = 1.60) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 121 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 ) Tj /F3 10 Tf 14 TL (s) Tj /F1 10 Tf 14 TL ( = ) Tj /F3 10 Tf 14 TL (\326) Tj /F1 10 Tf 14 TL (1.60 ) Tj /F3 10 Tf 14 TL (\273) Tj /F1 10 Tf 14 TL ( 1.2649) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 93 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 18 Tm /F1 10 Tf 14 TL (\177 Interpretation: On average, the bakery sells 3 specialty cakes per day. The standard deviation of about 1.26) Tj T* (means daily sales typically vary by roughly 1 to 2 cakes above or below the mean.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 89 cm
+Q
+q
+1 0 0 1 45.6 87.6 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 612 74 re
+f*
+0.796078 0.835294 0.882353 RG
+0.75 w
+n
+36 72 m
+576 72 l
+S
+q
+90 0 0 24 36 40 cm
+/FormXob.e975b530158eafc4010de277080e8515 Do
+Q
+0.392157 0.454902 0.545098 rg
+BT
+/F3-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 36 29 Tm
+(Math is hard\056 So we made it human\056) Tj
+T*
+ET
+BT
+1 0 0 1 36 20 Tm
+(Labanan ang agwat\056) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 36 8 Tm
+(Free to print \046 share \050CC BY 4\0560\051) Tj
+T*
+ET
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 54 Tm
+(Mean and Standard Deviation of a Discrete Random Variable Worksheet) Tj
+T*
+ET
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 140 42 Tm
+(More free worksheets\054 video lessons \046 courses\072) Tj
+T*
+ET
+0.145098 0.388235 0.921569 rg
+BT
+/F2-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 31 Tm
+(numberbender\056com\057math\055worksheets) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 140 12 Tm
+(Page 7 of 7  \267  Video\072 youtu\056be\057uzYEcIDTKQM) Tj
+T*
+ET
+q
+52 0 0 52 448 16 cm
+/FormXob.03cecfc2622045fbb15ce4638aff479f Do
+Q
+q
+52 0 0 52 524 16 cm
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 Do
+Q
+0.058824 0.090196 0.164706 rg
+BT
+/F2-0 6 Tf
+7.2 TL
+ET
+BT
+1 0 0 1 449.328 7 Tm
+(Watch the lesson) Tj
+T*
+ET
+BT
+1 0 0 1 526.159 7 Tm
+(More free sheets) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+xref
+0 42
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000155 00000 n 
+0000000204 00000 n 
+0000000776 00000 n 
+0000010682 00000 n 
+0000018067 00000 n 
+0000018877 00000 n 
+0000030053 00000 n 
+0000037245 00000 n 
+0000042207 00000 n 
+0000042315 00000 n 
+0000042423 00000 n 
+0000042536 00000 n 
+0000042649 00000 n 
+0000042727 00000 n 
+0000042843 00000 n 
+0000044158 00000 n 
+0000044425 00000 n 
+0000063022 00000 n 
+0000063793 00000 n 
+0000065093 00000 n 
+0000065349 00000 n 
+0000084046 00000 n 
+0000084793 00000 n 
+0000084877 00000 n 
+0000085500 00000 n 
+0000096602 00000 n 
+0000097519 00000 n 
+0000099249 00000 n 
+0000099872 00000 n 
+0000112201 00000 n 
+0000113668 00000 n 
+0000116098 00000 n 
+0000116672 00000 n 
+0000121980 00000 n 
+0000122554 00000 n 
+0000135268 00000 n 
+0000135842 00000 n 
+0000152913 00000 n 
+0000153487 00000 n 
+trailer
+<<
+/Size 42
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+170858
+%%EOF
