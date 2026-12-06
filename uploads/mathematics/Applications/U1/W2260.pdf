@@ -1,0 +1,2334 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (pypdf)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 5
+/Kids [ 4 0 R 17 0 R 19 0 R 23 0 R 25 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0
+>>
+/gRLs1 <<
+/ca 1
+>>
+>>
+/XObject <<
+/FormXob.33a99e847ea9967bf3503c5ef4b8d5be 6 0 R
+/FormXob.8b70f52239db64b247ab1cc18e72541b 7 0 R
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 8 0 R
+/FormXob.e975b530158eafc4010de277080e8515 9 0 R
+>>
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+/F2-0 14 0 R
+/F3 15 0 R
+/F3-0 16 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 6746
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .662745 .627451 rg
+n 0 756 612 36 re f*
+q
+.13 0 0 .13 25.2 761 cm
+.121569 .435294 .419608 RG
+0 0 0 rg
+/gRLs0 gs
+6 w
+n
+44 30 m
+156 30 l
+163.7392 30 170 36.2608 170 44 c
+170 156 l
+170 163.7392 163.7392 170 156 170 c
+44 170 l
+36.2608 170 30 163.7392 30 156 c
+30 44 l
+30 36.2608 36.2608 30 44 30 c
+h
+S
+.121569 .435294 .419608 RG
+18 w
+1 J
+1 j
+n 62 48 m 62 150 l 138 48 l 138 150 l
+S
+.886275 .419608 .172549 rg
+/gRLs1 gs
+n
+164 152 m
+164 155.3137 161.3137 158 158 158 c
+154.6863 158 152 155.3137 152 152 c
+152 148.6863 154.6863 146 158 146 c
+161.3137 146 164 148.6863 164 152 c
+f*
+Q
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 57.2 768 Tm (Numberbender) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 531.81 768 Tm (Worksheet) Tj T* ET
+.4 .4 .4 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 163.276 25.2 Tm (Matrices \226 Order, Entries & Square Matrices  \267  youtu.be/3kMFcjJbXuk  \267  Page 1) Tj T* ET
+q
+52 0 0 52 527.6 8.64 cm
+/FormXob.8b70f52239db64b247ab1cc18e72541b Do
+Q
+BT /F1 6.5 Tf 7.8 TL ET
+.4 .4 .4 rg
+BT 1 0 0 1 533.1868 62.64 Tm (Scan to watch) Tj T* ET
+Q
+q
+1 0 0 1 45.6 675.2 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 6 Tm /F2 22 Tf 28 TL (Introduction to Matrices) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 656.2 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL (Linear Algebra Worksheet \267 Grade 10\22612) Tj T* ET
+Q
+Q
+q
+1 0 0 1 39.6 634.2 cm
+q
+.101961 .101961 .180392 rg
+BT /F1 11 Tf 12 TL ET
+BT 1 0 0 1 6 1 Tm (Name: _________________________________) Tj T* ET
+BT 1 0 0 1 325.68 1 Tm (Date: ___________________) Tj T* ET
+q
+Q
+Q
+Q
+q
+1 0 0 1 45.6 624.2 cm
+Q
+q
+1 0 0 1 39.6 540.2 cm
+q
+.960784 .960784 .960784 rg
+n 0 84 532.8 -84 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 66 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 4 Tm /F2 9 Tf 13 TL (Learning Objectives) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 45 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 6 4 Tm /F1 9 Tf 13 TL (\177 Identify the order \(dimensions\) of a given matrix) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 24 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 6 4 Tm /F1 9 Tf 13 TL (\177 Locate specific entries in a matrix using row-column subscript notation) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 3 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 6 4 Tm /F1 9 Tf 13 TL (\177 Recognize square matrices and identify their main diagonals) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.8 .8 .8 RG
+.5 w
+n 0 84 m 532.8 84 l S
+n 0 0 m 532.8 0 l S
+n 0 0 m 0 84 l S
+n 532.8 0 m 532.8 84 l S
+Q
+Q
+Q
+q
+1 0 0 1 45.6 530.2 cm
+Q
+q
+1 0 0 1 45.6 506.2 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 5 Tm /F2 13 Tf 18 TL (Problems) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 502.7 cm
+q
+1.5 w
+1 J
+0 .662745 .627451 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 481.7 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (1.) Tj /F1 11 Tf ( State the order of the matrix shown below.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 477.7 cm
+Q
+q
+1 0 0 1 45.6 427.7 cm
+.101961 .101961 .180392 RG
+1.4 w
+n 8 5 m 8 45 l S
+n 8 45 m 13 45 l S
+n 8 5 m 13 5 l S
+n 109 5 m 109 45 l S
+n 104 45 m 109 45 l S
+n 104 5 m 109 5 l S
+BT /F1 11 Tf 13.2 TL ET
+.101961 .101961 .180392 rg
+BT 1 0 0 1 25.942 30.6 Tm (4) Tj T* ET
+BT 1 0 0 1 55.942 30.6 Tm (7) Tj T* ET
+BT 1 0 0 1 85.942 30.6 Tm (2) Tj T* ET
+BT 1 0 0 1 25.942 10.6 Tm (1) Tj T* ET
+BT 1 0 0 1 55.942 10.6 Tm (9) Tj T* ET
+BT 1 0 0 1 85.942 10.6 Tm (6) Tj T* ET
+Q
+q
+1 0 0 1 45.6 401.7 cm
+Q
+q
+1 0 0 1 45.6 400.3 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 379.3 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (2.) Tj /F1 11 Tf ( State the order of the matrix shown below.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 375.3 cm
+Q
+q
+1 0 0 1 45.6 285.3 cm
+.101961 .101961 .180392 RG
+1.4 w
+n 8 5 m 8 85 l S
+n 8 85 m 13 85 l S
+n 8 5 m 13 5 l S
+n 49 5 m 49 85 l S
+n 44 85 m 49 85 l S
+n 44 5 m 49 5 l S
+BT /F1 11 Tf 13.2 TL ET
+.101961 .101961 .180392 rg
+BT 1 0 0 1 25.942 70.6 Tm (5) Tj T* ET
+BT 1 0 0 1 25.942 50.6 Tm (3) Tj T* ET
+BT 1 0 0 1 25.942 30.6 Tm (8) Tj T* ET
+BT 1 0 0 1 25.942 10.6 Tm (2) Tj T* ET
+Q
+q
+1 0 0 1 45.6 259.3 cm
+Q
+q
+1 0 0 1 45.6 257.9 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 236.9 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (3.) Tj /F1 11 Tf ( Find the value of the entry a\(2,3\) in the matrix shown below.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 232.9 cm
+Q
+q
+1 0 0 1 45.6 162.9 cm
+.101961 .101961 .180392 RG
+1.4 w
+n 8 5 m 8 65 l S
+n 8 65 m 13 65 l S
+n 8 5 m 13 5 l S
+n 139 5 m 139 65 l S
+n 134 65 m 139 65 l S
+n 134 5 m 139 5 l S
+BT /F1 11 Tf 13.2 TL ET
+.101961 .101961 .180392 rg
+BT 1 0 0 1 25.942 50.6 Tm (3) Tj T* ET
+BT 1 0 0 1 55.942 50.6 Tm (0) Tj T* ET
+BT 1 0 0 1 82.9225 50.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (1) Tj T* ET
+BT 1 0 0 1 115.942 50.6 Tm (4) Tj T* ET
+BT 1 0 0 1 25.942 30.6 Tm (7) Tj T* ET
+BT 1 0 0 1 55.942 30.6 Tm (2) Tj T* ET
+BT 1 0 0 1 85.942 30.6 Tm (9) Tj T* ET
+BT 1 0 0 1 112.9225 30.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (5) Tj T* ET
+BT 1 0 0 1 25.942 10.6 Tm (6) Tj T* ET
+BT 1 0 0 1 55.942 10.6 Tm (1) Tj T* ET
+BT 1 0 0 1 85.942 10.6 Tm (8) Tj T* ET
+BT 1 0 0 1 115.942 10.6 Tm (3) Tj T* ET
+Q
+q
+1 0 0 1 45.6 136.9 cm
+Q
+q
+1 0 0 1 45.6 135.5 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 114.5 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (4.) Tj /F1 11 Tf ( Find the value of the entry a\(1,1\) in the matrix shown below.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 110.5 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 612 74 re
+f*
+0.796078 0.835294 0.882353 RG
+0.75 w
+n
+36 72 m
+576 72 l
+S
+q
+90 0 0 24 36 40 cm
+/FormXob.e975b530158eafc4010de277080e8515 Do
+Q
+0.392157 0.454902 0.545098 rg
+BT
+/F2-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 36 29 Tm
+(Math is hard\056 So we made it human\056) Tj
+T*
+ET
+BT
+1 0 0 1 36 20 Tm
+(Labanan ang agwat\056) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 36 8 Tm
+(Free to print \046 share \050CC BY 4\0560\051) Tj
+T*
+ET
+0.058824 0.090196 0.164706 rg
+BT
+/F3-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 54 Tm
+(Introduction to Matrices Worksheet) Tj
+T*
+ET
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 140 42 Tm
+(More free worksheets\054 video lessons \046 courses\072) Tj
+T*
+ET
+0.145098 0.388235 0.921569 rg
+BT
+/F3-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 31 Tm
+(numberbender\056com\057math\055worksheets) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 140 12 Tm
+(Page 1 of 5  \267  Video\072 youtu\056be\0573kMFcjJbXuk) Tj
+T*
+ET
+q
+52 0 0 52 448 16 cm
+/FormXob.33a99e847ea9967bf3503c5ef4b8d5be Do
+Q
+q
+52 0 0 52 524 16 cm
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 Do
+Q
+0.058824 0.090196 0.164706 rg
+BT
+/F3-0 6 Tf
+7.2 TL
+ET
+BT
+1 0 0 1 449.328 7 Tm
+(Watch the lesson) Tj
+T*
+ET
+BT
+1 0 0 1 526.159 7 Tm
+(More free sheets) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 370
+/Subtype /Image
+/Type /XObject
+/Width 370
+/Length 7257
+>>
+stream
+Gb"/c4-o(aE^Q2Od!P9]pGYi/;SQoO\c@S6PST*O;?-I<(h8LZ`Y`3E0ub&?N%r<h@uN.^(h8LZ`Y`3E0ub&?N%r<h@uN.^(h8LZ`Y`3E0ub&?N:@DXo=t<Lf[lLdEcS%P`\d28rA[@j\FCm@X(KLmAqRfSnC@Is8KYJ4-2FTRb&:mE^,5?0rA[@j\FCm@X(KLmAqRfSnC@Is8KYJ4-2FTRb&:mE^,5?0rA[@j\FCm@X(KLmAqRfSnC@Is8KYJ4-2FTRb&:mE^,5?0rA[@j\FCm@X(KLmAqRfSnC@Is8KYJ4-2FTRb&:mE^,5?0rA[@j\FCm@X(KLmAqRfSnC@Is8KXA#T#oJU[@_a8hSM3^C<ffO9W$tN<W7ETYsD"41RX[f<BZPFH%2*/T5AD+;Y<_\k"Je$A89t.jkj\i)l-FrPGpQ@eMEV^pK.1bfu=4F<R52jc;aI1VWRhWrdD5[5t]Z`R@5p34d2jjJ!GMUD/>;3oh;7F9NBDLC>N=Zhe*lIUf9L@WB!o-1RX^+=8DUD`WdklcX^e9<:rq^k5A<ZIC?CH9%>_cR]4R%h<WPV;akEoWM1ADc=ZqGEEeToW[Q+U<Ks9&fhB.EDG)``'rBT]MK4qAS*APFD+S?>U,;aH;3!DE1]@0[/]g[dP\-O;b#.;;VI(FS-(1`idd0n$3Qdl:o]tPG,VrFtRXM1a8"$]OIXU";A>UhKZVM=t.!%;qYE.G$bZ%#Fp8Oc+A^4oaol43!RAq[[5#miBbh5\)5&O$!EL+J>RG,5G<Tic"D+QY2;YW(I>F2>S]Y1m.ai7HjT4Vj(10'mS=19L/3(r5Z9Pn(4Wq5rL[Nlf).=@S`Xij[dhHo$(AE,4p:G]D$RB"QeX4reRS>G^hVRA*UeTlLa>EXuP'L'dken(jBDm+%OZ>l2IVjZ8M9NC9CeSRl9c;OEo;d5TflFagA/]l3@I7a9=n7C][7;;J'5\9%UeX0lZK>&UZ/blXBWM26H>+i1lWG5*^ZU%r]^(u*!q,C4[I4\8uq,B3uRG"5d8RDk>XF.#rc+XslXF.#dPK[jiQ_^eg?WK?jP\+81<)u1_NCd_?kY'@UJhJXH.S@%N"Y)$pWl?;?)tYH@CVc@&:DK_Zf)h5&:K:nfR19"UoX3W#b,:-Flt_0pb,;6oaijs;8buW[A`ZiZC%er"A`Zk@Qt0f]^*J+Ypp0IiU,;aNTX&<3oaK@P[2Zi?1ABJl2H`O61,W^EHA:,nC7hL"l^LmLVHQe9q8h'UWTk@9F/XMahQLiu3LOVJETA?CF/GsMW6M%0R<lW^=lj1o"iZUb9[0!*StS&tg1T^LqIZ"VW>61<4u,!.Wd9ER*,;+FpZn;K:8V2k*;R\*S>kckC3->%VV\Lp<]QR_6#ks1;feh9B;j(Kp6g6A^00Q.WWgA(O%dfdWh,nBLY?D+rVC,kPGo<37m8[cB<$94g)Ok"WV>_J<DKDp:`T;PeEgt4q@p]6h<[_jZX4fanW/mhlt68Ug\<r/omn(^36BE_p2@9shm6Z3\FGWDh!AYQ2V\!iqt5LZs#A-FDYA"TNSh'L+1Uj%PMGM:s#/X,4o=o')uhn>c#35nZ]3kK?QZfJO-AAcB)adDpc\NIJK+VKaj"_sDmPG\ZX4fanW/mhlt68Ug\<r/*H.(NFd2%g0"\=8fK1!Wm'!_0ar'TQ^WQO*A%^"a.f69*nLj^>m&r1a]Bl`,^WID^ZG4Q].V$-7r[RfGN:AOtX6d#F`k1T@ZG4P$PPNA"^%1"6kgqboS=FkCB"o%o]kVB"GAj6`hlLj=k.R2];Y]scYm'$uNIH;^b/p(GB(emVgT/=0I.oPqp!"s6BAT-2084>J)I)^egZ[6JX.5]*De?`u^:e8t_09gm?f.r*Eot''rDNFaWj)`b]o@JhZc^CXpLa+liS1EQ(4>j7qXr)_-YM;*fe8%tY8UX7h:q/F2liI=H#I<0'Y_7qCr(=6UL2o[EcU<URJf&'bGt(QSThC.UXEgl5ri(>K;(*$`nd:_p3fmYN@cP+.qqg:B%=C1eB,Fc8u&Wpj^]YHMT2_9GCqs0pJGW][\0.lUd<Cq<T@sn-i6(WNQ)`uPEdsQ)RF26%I.K]8#=VcJo\/[#"<$&NOqKIm/*_<)I$$5<mmXSbc5YAW0;WOPt#6kb/m6o'TH6QmKRg>n"\<ECdC'a8V<`lX2`tg:A0*8)N?<s-S&n-:lb$8EQRBZ;!I__g!#J(:k%rtG0/o_;!I__g!#J(:k%rtG0/o_;!I__g!#J(:k%rtG0/o_;!I__g!#J(:k%rtG0/o_;!I__g!#J(:k%rtG0/o_;!I__g!#J(:k%rtG0/o_;!I__g!#J(:k%rtG0/o_;!I__g!#J(:k%rtG0/o_;!I__g!#J(:k%rtG0/o_;!I__g!#HjI"&&Yc^Rp2>+j_=k/gSceE/1S*)S)U2lk<8m?o>#8Q)%Qi,_;WI,:qkj0iTl9I38INe5RhFn0ga$B<f3GqtX1[5eRX8(>ZDbpkPfHfiFLP18VBp`*-YT/Wgt\F#\3;b9lVUYp2]SUB:q6K>LeSkLG%D2s4o&U!YiZO2]HSp<)V,dfW>5"F,EkKPJ5DL:Nf<0Gbn./4cZ-_E>ud(&J2-W<T7RmTKLhmdem^R6ZaIT1ql$b)8/c]f[3Ch=TF+4[%4_JNiO1Zc\:S!cb+7l@6PE#Y5B9KD[gAu<uN;%5!,gd^Ei;iZ73R;"L,<.ddN[un5IPU#(%Af?XNeY(@-D.N&jjiBBMR7?4,25mm$)k$Rs3V(F,VU>09%4Wsb7clm5NdS1$Bf(9<K1ZN\Oh&f&,N!<L)N>ihT[H.R^9#Uq^[Yi,Pu"aTA=k=TW["-JA_-Te3m'RQ;WZBo45$N(Ja1=S=der2R>s$uVH!@JqbHja;P6)ABi\ho?`'UBP:9Kqc+]BiWYDClI%$='hj<RUo41IY:UBM#T.1#E,G/RZf(W`:aul(ijjWQXfr%GnlH#l+RIturN\XD-<;ABJ:A1YbTK;XX<b?beVPDA!.9/RV^6<uF'W@%>R[%%5Qg#piA4i+_ZgVFs.KugsT4VZcpLQD.4IK+/e*K0LVb2O*aJYG(oh8uCe4XLLK@9*bj`<gIW,S?jb]i,0\M4OcZVQk4&_3PkH($PHOmhAN1apU4<B`oPK*pdUc?r-rP8huD2#C8J*)R.pS>SC=*ViHJ9S:d[;rr'g25kJck0/&141R'T9!_<YcOn^#_KhS+hi[Bg`\]*g5#jd:<.bP@C!M)r^69MbTJZOFq&E6@.\*Cso,[X%DG5]2lr3"e6oCo^T'"7@j?'n,%8*s&Q-U&mTT@=jhfAHDpi8!f,<rc?pS$#KbSad&ATd'(GP+.!)N?c;laNsUr91<?LJ"<rB70ZDeWCs0eb`0W2!0b#hm,<6UUtgo.ZMH<nb$*e7t,P]mmEr!QnuI*bNd00mco5!1`CGTf5Fe4q9`K]&!]UocM75fX!9j?X7r=9BZq?$^L_QK7sFVB-qCbSOL^RC3T$,;2=';8c1,LK\F$+DX1(jtc2'D<F*sDkDL3hUlE-7uZTc[h*1phsgKr%.HL#,!XH2s2a/<)![[4;$hE'=Klf5Y&nS)%6mA2A7[ncYAqD`D7I$tdfHR[/'Xcn1>50hn&T4Wf3?HTR"lX\nSO7P9MVchueQa3^L3nZIXj1NY,Bi_b2V(A[V:A2s/3%nnJT-KsXC6gn@o?6e'XNCd5Pu!Z3AqO'G<54E"VVc#d5,bQ1WY@3-UlqPMD>Z0f5-+6?A`ZjeOP(bA,h6hnQg+6IPn,>pT.5Q=#,rlIIN-$q^X&p-:g*Tn.:b>-,t[dapgs;M<ontVb,7iTZU$'4Wo(fLe*jUm+&l9)<=5-';Fsdb2L_'CT2k][ZLXtmaD?r1P3TOHbOk\5ap42s:R+7YK2e"5^PuTthe,rW1q'(4Hep<MWpqZODV]S73G8'?3(p5cHq0T/G90`/RJf%h;Q:Ym;<HH##F0@B^Q#RaWlB7I\TR($jdb"Bj".%,nJu1Yh0DgWBD1(>9;uZR8"!S**`UFQrAMr!WZ'blk16(.Q#gQPNO+kL`cmZXFlu'PSCqi@/>]B:*G'-EGu-M6p=hQ"WG6fNR9S8K[2Y)YPY*1lrVA?0k+(\&,.$1uAsJQ9GOkY*Q(2om?]*'Vc^Rp0cJ6P1hcFjDR=6S?q`Sju3B;..^OKV43G82baR&Z6=ln_gSc&J8-0Lf_QQicno4F8O1O&EepQ_7iVI,5)Ia=K`:<qY:n)%2ecC',11Aa4Q<]N0]-bk.<aZ4#1V9&#t]NO@Wban\2I3n'Hl'EU#ht(HFP;@FRqtHAGF/Ijd:pQg-1J^3\Omci<k%*>L,h[u,BA[Ofalb\TSP6_7l<YdY7XR5nAi!4Hc]R[,l?-&".S2PXbLnhDH1H6@Hm_jrS%;ZmZ4UHh^=g_ocZA//R<m]=]h4HIpi?)QAtFCA,N$Vml_a)MP&/('ZYqbnjRXAe:8V>VFg$s=,JK[rZ^E25kK%j&ot%,LPp@==jm8J]4S_*0^6>PJ:#2iqfn_:ohe_Gsk;i+(9YG?/?6r/H?WOZ3V=)Up-r[Iu06Jr085YY_Z'g'?HS[b+eEld"h+Kb+<+Tr`VI/WFb`4G9qts@d;N;GkR2_X[Qb#,^UJ/or^XTr],=PVp`b,(Dm`k)H;mXe'FYDiI;3e\sR=;,^1HWb/m.3m+90#mLASu=]?g?LlN\WKhr)38eNYGK])k6)Y\i6sj9[,c9e@h(k79/KiB)8@lc0QiWZd1:I0BG`%Q+=/fI]7ZM43H(>o1Rn43V'.am-$@B^6<uOR=9REW&/nWp<%:ElT<cYS*APfLe>S*D6N:a^V5n[Z^H8jNi4d^h"Jm.oBSKk2k0'`kD2aJa)/$H2SZtiIC#>jI?(6_I,+G<DY*0Uff,DbfB7r^_oHVtlo)VmPC9d*IXR6T1jn*Pb&6h:44uQ^l.>*S9#J\dYO"0^^6<uOR=9REW&/nWp<%:ElT<cYS*APfLe>QTj)/D-ng-l,;GKDo2gkQ^-E6c?AfE\LGHYpCoAoLd_q/g:P)<UX[W-A9p\JJX:Hi\UI/PrMWVBJ*)`Pf]YAZ>jjR[Q4f5G/^MI0r'EH?O%qIVNZ5&WB-rAH"%pf1oF2og-GD`74Jo6/%'De"rf?Y-ZcF+!`YAi!4HD`<(B2C>Eu<G!1/a*4_*2Y6#$G/MpMA!2^VA[ZT"I/!JL1J^2Q2gkQ^-E6c?AfE\LGHYpCoAoLd_q/g:P)<W(ahEd_W\PN@-F3m5ahE3[PK_fRC,[nPn7ec@Cr(>$YM[PL1O##9NQ`/cROL!rn=Aq32`&S"SYUERZNZt5MTci`-i<bb9JUZ:WSPX3_5E\FZN]7.^4%l%bhPd)2_nV,Br8sf_0<2ghom?%GEU[>bSGSp.5G,sSa>Z$1Wdk3Uimuh"eTCabSGRRqteQ2134hBh8jEKVjSa8"lIG9IP[23gdu6>10a6^VT<SiGI"F0bTn-OniS]%.ar=ra]&YWq&M]i243(#:NP[?<"$22*C''OR+\Z=F6:SD$b,pP5OgUufrn1mk/gR1\+q%/nMQ]eY>96%a]&YWq&M]i243(#:NP[?<"$22*C''OR+\Z=F6:SD$b,pP5OgUufrn1mk/gR1\+q%/nMQ]eY>96%a]&YWq&M]i243(#:NP[?<"$22V&W@idRZnaZN]IIbh5\Zebs`6DG,US1:%/GhTXYHnC@J^F)FX'8i!^Vjke579^pU2G]RaqK1[o*"m+UbfhCncrHNC$97ohlZN]IIbh5\Zebs`6DG,US1:%/GhTXYHnC@J^F)FX'8i!^Vjke579^pU2G]RaqK1[o*"m+UbfhCncrHNC$97ohlZN]IIbh5\Zebs`6DG,US1:%/GhTXYH)BC[nke#H5L@>*;r&1Qiguh.,cSW)g]@WChH1*[j<T?8%Wd:PI"lI#-1sUH_RAq2"\P^m5N@jqnoqcZbqor*j\Bg/7SnW#WGHWZZoA4D_WlBI)<:rpp$bgt9Bq4pH1K?=#F/,aJ)I)^elV$9NpRA.^EM"1M4k&&8mp9?>kIobH<K6n2W9Tej(4>lQdQ$^oAu]V$k=/It1q)>Sf9aL&ml+0Fj$*?>2'tojD,d?n\Jps/ion(qhB]En9!ci^UFLuAh8oL.8+/>/-CG<@RXKW(<@MJH7cpU.HEXS4a_['em.8u18g/771-`b*H]>^1AqQ=[TAN+<$CSMgq'h?\C[=bN)l,=fr&1QQaP;d!:N?#5@rIO`+JmcS[o&DWk&+^YMPKnaH]uYX.Et&kNN*[JG9c]X*50tVRq+EJC%h@><2G\e)k!>Xke5!m,dTd/Zd3Qb.YZ+&aSZ`BmksecR13&_s1@XS97o9.\X,AQ]_4-%.8\d5^%s'gT-NX^o@hN4Ud/eop?J-;I?(7icYGboOTMrXgT,75p,SjB5-OoY7gdbSDm-msg#n/Pq7QDW*@Xh>^:j@iB:gF6jR_*OFJM0=qtB<ES:-ErPL"#/dua^>mG"[[EqVMf:-Pl[9LfH>[Vr@`ak>j53r-G^1E@o@gV1At->/qqlK%QjcZGsJD0tDOq(sVs2#A7iRN&Ro%j`a+UINK8NA$"6gmHW;-s9Cf2/60*Hmt<B`iRHQaboA^;6rUL9;+1$Ap#.e<`DSKRM?`J$Dk9fX7K/nU,m&=XO-`?.*[`SSVN@CePW)RKuTHGBl;/[4HuqGNZ'c*1qjYrF(886Tk$T7e>QNDnYK'N)m_R9,qH!j7a2:"087j0R+6I=AjpE7me(G`Gn!ZTS*IJf_.OZ,;4=Jdo;SJ*I"PD5N=A)#k_RY\D4OH;7HPPbqJC'<R79]2AnpXZW[KX[+OtC?K?lA8U,5eQk>Og3q$*gI)]O1%d1N4Cg,biUMTe"Mp"S-W1Q@DCc.(>?<)I2?6)rh^#+oUO6trO,cDQODo*nUr2E(>(UE`Ae[<4Z5'U`m$lF4%7B,VdfR]3F\WM7I]K2fUF%6ifFKDI"2R4Ti].ZP2]4*o(scFjS!#-![SS(WC6YMr*HZ(ne@kM3,rCQSB@^R6Z%pF;1;)EW8gHd9;3^':Qtnse<aEj+InTs:B%]]\(Ni+nGN.)20%./,3O'H0&ZbBqOJ$GH_DO7JdnJo\'S8>3;`\%LnZX5IcTqC'+H/L^?CNYEBnHHUZ\]aDIXWK6V>fn+7Ji^fcJUURo!goK@KOSUB?R4Ti].ZP2]4*o(scFjS!#-![SS(WC6YMr*HZ(ne@kM//=(h8LZ`Y`3E0ub&?N%r<h@uN.^(h8LZ`Y`3E0ub&?N%r<h@uN.^(h8LZ`Y`3E0ub&?r8dkY:jh;_~>
+endstream
+endobj
+7 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 93
+/Subtype /Image
+/Type /XObject
+/Width 93
+/Length 625
+>>
+stream
+Gb"/cgMt.c$j6C:,1:sbQNHM^!0Hb==cU6b$34.Kp\du(2,g-n:ZooCPShHl"^?K\/=enWWHB_<Jmq3S\8mLI6*T^2`<rg(b!9P+bq6^4Q5d(WX_]td!R!?)J7Y]fp43Au)dlOcZFE/=C5['tYajS('he/%i#sJm/\hFR!6YP24c2#-55W1ubA"X%Mt5'!&l(`s9J-#/@3m(!2TCojB0&a<QLag&?l?VBKmtY>bbCIR:)(Ne>:<@b!gWgZ;&6)]Wg0JY5.6?4Aq<Bm#E.f;"]GP^Ff%,WDh4a.[p%J,6a/C!/3]J07Q&A*`Q0UGZ8%YW0T1[[4S<%6$s:<>cR:N4@*R8eKnZZXYacJ2lEUPR_aUegF6;?/a_$cF?ieHCGquCcWC9#";-$_0^iDKB/!aXHM,Bck/PE<>,AVi6/:+O4<"#Rga4`\_YR2q(*p$og/59'$L2o$j6ZE>==?9Q]C<B1P-[Y8cpjf3$0r8qEQLQ&52I&Y@3[o4W$Wom&'\>.W-HpT_2]'\UJ`U6IaeDNZ/&U$F(9kFTMq,t)Vl51N/<@Y'FfU=uKXY.FNrg*$N8uGC/[&tDjeV.t]EOUIk1*S>YGl"dbZ`0W?i`n*$Umoqr;pdZ;76~>
+endstream
+endobj
+8 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 450
+/Subtype /Image
+/Type /XObject
+/Width 450
+/Length 10986
+>>
+stream
+Gb"/c]<MOM%0]+\W>q.PI_2a6epR^nkluqr\g5Q+1]RBZ/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=Mb;,^ir:b]Y:+hNd8QO9\AOWjqr][gOa^qkOhFaPQP*IkE=]'!u^X):lE`m7B\'jK-A0m4?<YV%amrLR^>ZR?TXY`'c=\0j)'u_NqqqR2ZQdmF..ufQ\<mo'#7BoG`5.BRoA[P+d8u#mZPr*Ma;/DE1cg>st=`'>2dcd'/-&l/1'V"1PF$#su<h&0P1ccsd8L'Q:`?tEXgl<bKeL#PlNK-S2d`>ugYt=pY\)YSA[7T4IULTIP1ic_rCm)QZm<EYS<Ka.WSZ-;Jq5)ehm\Ec]7C2UIH)f.L2*4g/WG$JS2lO9jWN'WT^-#3A)5h)EW\YC7cMn)+pGGqcc-D[=WB0(hlr8,)U=oA"T]WtcWhS2BniTobS=6"Kc;ZV^ru9JCf2Pa,4("SWlASZJ;q7:nB'4YrRerPRMIu%po2M9#C3HU<;pjt0DbtL^;cV63I!M<`1JZ1i<G*eMSc9.6mVAgPR[l+X;g$*Zfr=717C2U#6-XgP<CO7cja!lO3&NctSZ-:Gr\pddYGnO8G.p(7eJY:IMCRmaESet9Xl/QEj)/u*Qb)ML2of]*G4]"TfhofGkh%P2f@b)&f95La[t:r]Nk<]D?g=f#h]/gGg!O^AB1EtdULV'g?"^o4?;%T!h[7Yh3poJXI]9s)IWN/fA4OBLS/lb-NK3s8GFe]pGV.$tIOdB>lF7cRqk`^Aqp"Y7OraL%E-B`N2`gY*h0&F\j0^-oqQ8]BW8hc;m$G<Llo2t#8Ts`1_:_]+h<<KEFk>;bNn9H\kgrDH1idXd^TW%ncL9u),WkjFdP6a:>fuMNhh(G]H7d7!I[tRS,<(t[qqAO;r/P)VZD1bS*Ri*SV>S($/NCM?f95Laf1F">EcW\EYC-f(n*%/)48O*J0oasnb3s-'K(D'M/]j$%STIOM2ja+4g:-#<Na>AaUL,Ahe&]e1r4_kV35;6?P3hDa8]NZ.F"+l-I1+?hkd;ZtqK:4@NSId]mq^g4o/kYO^NhgEQ,^K1.l^bSC#8Q%WLB0LZ_K<U)Y;[di+sR7H/$*1C0m(KNm:I8b\OtFZ\=q3D?#p%GtC%Y3^]_uYPegR(35kQrEH;a-0ad[%$eiFp+&+,aD'N)DlK1lUpHgP<#YA^YMa4?Vg7%3V.s>"cAp1HC!:A-K!U0$k&(-aWd./s4$#a*0sCN_c5(Gh\,BO2jsB9YkR<`r]_3j8>KCO8p2?q!Q_^s_1K5:ag99FN+fBV?pT$>BC$rKR3E=SP3N/IIQ^o^uEGBZs3^[VYr[QDV8GTAIW^,Z>^$KRoN)R&]eJUt8oiIj$6-=,b;$AF^l=FT9B:PE]Wm4G0WP8f5%8qX*N[djc;_L4:39/NT<-<rD9`7tiDijNoEE%M3R<mQ>_AT7`VlDP;B'QQdI=mdAMPCMXcIC%_(="ls4&qiF1fJl=l5QPs<ZG,4Ei*/d[W'6cfr=6FV4%1\:u<DW\)O=fPr&*=Z\:21bt_8O.*^7KL&)!&^D06RW19iRSLp@OC3HU<6YWFs.b$CJq5lWV5ik\QltkX>;fhBmVG>,!hVGej\*l?Sc%-i636AkGGPCMYG<;D&h]0/rO-AA2H["rXEjt'hqos[2s#A-6]6F#;06]LLZelb4nW/mh]6ebjrc5L.3W%'P)uhn>]t8L_mOrcGT!R;o\FGWDgq.oWn,@@:j#R"]JK+VKah><1p[0\Y4.`e9*4YO"PMEcsGOPNO\)TLGc%-i636AkGGPCMYG<;D&hrPWaNcP(rS)`;eGr\r*3AiIrftZaQ\P?/MQZK0sR[;^o?hDoSV^glQ3E8i!bA?l*H>BZ^Q1O+-.];E?2Z"<(2:nhMq/T5q;tDc6rJTO$lVutn3N($!H'uqV7;pFnWcGhD;ruNAb\$mL\)o_O3FC(2Eb\omZ[^A,F.K>$0BZ:p2(u;h^Z_f1:0#T+F/kb!?__*=eA#nXh:rh3e4f\?]M)lo:K<G,2"07=p=ZF5nlpC-b%dNJ*3X)5]AMt];`!OEnhQK\4B4CJe%Bn>fk73pb&?BQ.][ipEkJ8pms_Uh:<f$\b0*abo2Ogr:%R6?AtPW_.DM.7WN>6]b41q_^&-&<4#Krc.kah(bu9nf29gLBRsfHpVYjJ$VQuYg.`Z=np[1!;m*n`)Xh7>=2,@54f/2sPDt_k`RIXR-REB99.LLQG5OLIS\+6hGY#CU,Y&inYF/]pm\bhQF=4XW$8sOJ#;jDF,F6b;sW>9B^qi]`9f!-GlQ#j*,Q#j*LlRHtT(2g\[P2'-iYp2l+F08H,F09TM.W_R)DRoY-gfN(3,>+5BY#CU,Y&inYF/]pm\bhQF=4XW$8sOJ#;jDF,F6b;sW>9B^qi]`9f!-GlQ#j*,Q#j*LlRHtT(2g\[P2'-iYp2l+F08H,F09TM.W_R)DRoY-gfN(3,>+5BY#CU,Y&inYF/]pm\bhQF=4XW$8sOJ#;jDF,F6b;sW>9B^qi^p#%!-KiS68ikjmH$HW0a&r4#674m5R&&b*c6u<UMK9ML*r9[j1LYd#N0gWgm3l<9<OGWi28TF#u/G$gfo4VokE-79/b.V2BTP3O^7)^<hm]F/ka5<E/)J;Q?[^ST?kJmgJMB2lFfd<CKpU/u=GOff?Mdo=iS3F*"@O=]JG_mS^'`Q^r1Z1@GV<3&dbXR8l[UmOk>nHJ(<f,P/XrNcT9AS68ikjmH$HW0a&r4#674m5R&&b*c6u<UMK9ML*r9GPQ`eYFAEImlS[kWjL,m/u=Fd'u-"Zk<\J\V(1ZL\TPHaW/dg9c)IF4`G['EGu-RoWQI5ADI"kFWZu7gF/l0;nQSS**n3q_WcF,i>F3NjlA40HS1<f'r)SuN#ITb[Wgk<sf&a333heMjVi!MM^Qg)-61#qo.d+m`Fh+TPNi7r^WM3/,D^EMN:ch7JauOK[>qRY-,AL_0Wi/kd>=iiVe4roAEfQYoQck9OLt^LO.dC"2<g&sX[?HiTS0R4Jjg(UAU,Fp-ME2KePpGNYm3JMXkK(2V\ZD`iW/]'$U/&[G,tWu>RkrB/j^k?%kM1qEk?LXNCNTJPEdQp?>C"o$ff?O9auPg:r#-TjPh]S*rDm6JC3In)W,g1[1quN#0.")/:;<'\SXQ*j/#o+\.F#'DnOq!kQ.'[5AZ'/'gkmTE>Y=U'FSo$WHfam(H.f1M3Oba*3LA1l)BHSWgg3#><aKraG0[4gEmCL<^IH6s-+?rN^Qk.VR[nLMWgn,Zc*,Ob9?HRddr4>ZVe5,IMCRdo9(Qh?r).Q^jn)c&fr<Xb\"_#*QdS!Wb"bjTR7;(so59Rn$b<m6Au?kdK/rGJY3/KTOdk[LRj6NOmOk?hl,_Oc%Qq,a3E'YQjuVtnaL.,A95/Q1E]09e&++\g<#W<XcFZ)W/`c=tR[oJ/%HbGn]:LgD7W,C#DN7s0\\")<V^#i,3UkCuk=h_7S*R_V,M,9M/u@7caOsr24LFE7;eb=T3q)4P[?/!nBm)OX2OFRWm<[&W)S*E(]/am`jR,p7SW93Lk.j?rShlX$DQ`SKNa)t&]9Hp*,A2WhnBe?$9Vml@lb&]3f0\mXV:k+SfjKi1hi=`+'iOk0]M.j!<k6IpDQFLa)U?*ToAogM?D_s!X5)hs2qEgA%Hh*;H#e?a02oNL<GllJ)sbG1L@_V.4?:0AQRQ7a.^qF`NHO5S_tdARSt+]\b7q-kQ.m;A`]A+:iV]`9:X3n?AW#*Fb&*/[A">U.E;ik--g.u01<"$3jYk/iYtgg'3<(JRPOi"(RGtWUEgu+E==;BNS:;::an`'O9^u:e\]o,3X:o4bcG,8.jSW%bVKa\ngu^RTf#_\Z3$%*[<O0cD6+re`j2O,[3Vtu"r"eG&:ZYj'.[LA4EfQ/!lW!!4pPe]JR+FNeF![kl)Uuqj3c;#tQ*]@(c>R,tqc(k+XE&#O0B_Q/Yte<EIa:!gKmE&a3ENN/V*VebUZ9?T<B9q>j89\T[85mhaXWV]ol?(Q)s^Jbm.ZJ1>F=#+Q#e7P>T2,83BD&Z;jF]H1X9oI?Md^IQ)o"?:bV"q\?Se/c@4)!^P-t#;`Rpbb,%D;S>5,a3`S3;4lcGUk-\"H>feI^#5*"sNZ7:`jm9HC`NQVaS6sF$o.+l;n,(?iReN(E<;]WG:jsi`c7d/Y]^IfBB\lf[;=R;e5l%5r3PQ7Uo=j+PUNp2a7E$q1!p,bhjSVoGbklj1Nokb$'G\A^$^>#@On24c1@P+b3L]]-;,mHk/PpmF8'Wd,ah7($k@i^R7T&\K[6XPa*'(bJ-hG(0S>1@:)+DLteH4j!Eod-rSBUkZF,oC2AJ>lo<""ptb)u9gEAI"[brM6ePu1NY;Ct^o.7_Z:`Q>d]2s4l2=-b(tZSO,pDKO*[En%?[V^c>oPr'sD;lZ?JkPS@eSsL2RW+1HT<R-%DBiJE9<&o$Fq5q:l0.Y1B`s/*7SGcL:W4Yg'Eorn`>BtL#<g9A>%6@KLqlQYkH'qRlbW4jqo('Gp-q>9sFK0BT>=kU\18W-]F3\^cj`t!+N]K)^<9<JUP"+PE8sM3qSDVK4o<P)1F_oF(b1U\ZNQTG/.VI$e^Qk/KAOSWEfUu0.Zen@nQ'Wq"cCAs).kf5lMK74O6)Q2F^QgW*02nm@3Tp<@?CmJujeu[A:0#Sg.qqshG*:$oqu(rGoAog1moEb<cCNR='<26!:0(](b]TMI?g$7fbKdZi>&Zg9i7uGsbE]W`POn+Q>C"m^G?tYPW"tmb=a@P5f6MCcSTcS;46On)_$SYDF!iIk=6;P>cEHhWj^mW1GqD"L>&`n?jlOWikK3OBhQ=HWS3*nX-WCK!SZKJ/RHlsq^WsHVQ^r3\[GZ^Q_7>bpQRd-J-g0*,\+6hGm^s=*:b=YNZLW$IY4L`P3q$*UG0ZZ1JeP-fk>#&aY0;$[S6tI8b0/)@o3/)S99Sl3S=A9'GqH\+q6d:R02m=@R[nnuF)t^2]G=i&r*!-dQRT[0btc%!\[aA)?43rNIP%VCbEUnSAuB#!gt\5OYD(Rb^Qqm]A]epdZdZ+!DXL/cf>;<l?d#J?1?CHmg$.*K2ts/mCZ..qY@U^ZRIZirm.BV6S,6+G[IBXIf<VEh9_lqIG5?@,c$_&4>'Nd5CKXYDVYoR548h5'k.[(*/\ItV[B(i2;greVSUR,NF'm)&(1,Jf>#poT.DHVBQ+OR`EcX<#Qm:3[jfWZGEbS?'k>XI*X>"Q?WH56V$e2V/gmhUfeB9jPc6OpagI^\clbik4m2\,5QNm,':6dWW$M/G(3qk\?5](kgc,leJ]pr$_9X;OJSYXQE:+T5rhJmUWBi$JG<&p/D0Q/><F0?5be@'SVS6Qu^b;iSJ,V.*n8a>*s_ud@6*B,@4#5*"3Pr$Mho6-9XpH#QED0s=Jae_;:S5\NCZGO8FUs?YK/5Y*XEH?/7:bV!23KpNuD^VN*Y7h;n[WgMs>T2,83E=?MF3I:pfg<`_gY&5UX.5s->Y5amLgj\Rc3=s^KQIUI#+\oY**)-!W[L@Oo9+2RR.r&)>AuLabUVeS17(m-3MMn-UpInU59\j7ZU&5)3Cf@FPUaff`OmIe%4;&\kn]cu3jZshWm%;=;3!'e-0]5"nP;]bi,$c.<R+HQ/u=GG6np>dB7l%j6Fm>5K?gQ=N[f*!<Kn_cGtC%99`,RP/N=\kAsIF:R7jNR*)XpQdb/$fT9*s,fq:.%S>4538epHD@U>5C"r%#iF:6@uSQY%o<T[2Z-q>!+YMh*Vrmo4nN[h%WbuDtf)O7l)E$guOjh+6W^U<WtUP^Nn1R0b]7V2!MS4VjB3U]l/DlnEKW1o0t9]\sE;40KVB9G8TcF_U%>:X&@Wi2XK;`Rcj<9DKDR:K'Xo.G1bf#h'S.]OoA<6eG]Q+?L*-CIfo]M"g1[ITTXMCM4SPr"[pAaV[N8`iu4mo&=eXaK6/U5IAmj\2LJR6(plOuZOf]@?X\.pk<:W1l+I3E'Wkk0Cl4A58E]/p70Eb#aTQW[Q+kc;Y^I\asbeR8`4[9:`i*ns,u-.S;L^1R1F@mQ>M]c>0'+/#oA8qb=g?c+1HN.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%W/Yq7VArUu;Z$CGgqRuTO.9RT.VB-%S;sP.W3)Pu3R3sAF$$DE3L\QKKoVXdF%#E8]ZkH1>aa>D<R0")p+(7?S=Cg=2s+t;oB"-MNiI,[k-\Qij6#DB;7eQ$F.=mbk&s^hF#:*!$6;&QkD7iOH(3iA\MCXhWgoi0m8rM]3B9UZDTpiTkKB.$*ED2@c"k'\a3D^dU3:&'ju?_NbjD>Yk@e3!'fp5-c4RH'o/=YbEb0,Y<B3S@g98kCF)m;>h3bZ3cBg&&40$F`Rb*"BNgl5R7.&",c#LI&RG1S=cI';uSTNXYkK>laDm5u$QM8/>mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX[q6FBWeja9)/IRh0!mH?L\DoX])WcC,gbJ1f>^.XS]_l:f3rbG`),F?E_Sa?.Bq(>)g%At[gqlajBNa*LoG-^/OkIVG=1n:S9mD$)P3HAiXgW>I/TC5\=dVu4,[f>(4jiF8QD^RW\I(i799>daOg&>bkQQqj:]UeEao(an,/e+^.BD\lL?&i/.o6.G"bNHJO\MThVSF+)"FZFJVbhL7"0;%]2jO/"IEjl#%f&auL0lJF$^3mXfO\<Tkb1Zc0>F-S$`k7l/q""5574o%I.VJX^D;@<8ma\skYKr[t2<Rq]C_0rZ<>lR^XE&OJSU5eA`2PbpWag\VlDi:*aCUXK47Ctjo-R5W3E7(=`)g$*#":/Fgtd8=?Cs/rC<igDfH@o>W\c,E=lo(s488TaM,SIj<Q>=6eQ&G3Oio4uGM]m^k=qJ8F/h8ZLp*s2%>nCk\\%IY]fpAoe=9IfYsEb[<G>:jZHD!oGOG-L';su_Wf@PJX/ejF,*u<tm_!VEc^QmOk>ZS?&78^C)AK``Ed-];H[XbhWB$lV@tXRA5*?,HWq%pAfm.UP:j;*!5rkC3\Ur:KDQZpEoAn>mm`nIXE\pR5"fL85>c22sae_;ZSX0QBBV+>n:;=?M:<h(J97sf;0+H(O4O"V2IWKS$R[kgm#'G,r)O."BRO^Ark2n]^4&7I<lL);A-qEkc=)e#\c#mcESm32`h0E^2Nok&Yi:NM.ldY8`\MU7so?s9Oc-oq6kr1QQWS)Q;Bi'$:V*R,1Vn%E.Df2^VZh*8+T^L)uK5reEEs:`5Fkl/M?fta<CbY$cc`KRB?QnUAj':k%Pt$If%H\Yt\TOkE/*-VOS4h\7d\tNt_478`[gpr;Kq.%\F/ccN)AP:kQufXtetLg$ORq4H/p3LQUI*!*F,otL3`PtkEdg*qV=%5q<9VtBcI&4fLMFRjc>Ub6e6OP`$6:)03SJQ?;!h?*q<^/.\kAksTjr^87sf+oWr38b^E)K8GH!DKFDNYoB[<eJ[9k*?\)U`Y/sSn[NXb+jmC@A<p+&sR3&OW`kN,C:Eo*qVeD)bf8l`q#LcUcq>H,nEjh+g6WOZLWPcBc$&ToKl[o/cjb'CIJ;ffu9-rh;&,O/*cDP]B]Q1JksVrj"R:oZR*8(=4Ph+DgE.d,Up:<ag.TN$(3Ni5<*\s;Oh<R/2kS=2O:6)j/E*DqT4F=YlZWgn8`3&PnRK2U7i4/*5HkZ4]><&sDJE,+g.#,S?[G=3IodB-A\W,gasi7-O:%8'X@mta#hUKa_C;!#>o_5XtT)R$-_;>E$/%cunTWde$6Rp3^sA4:S$DXM)YD[r\F*0ndj*Qld3<<&sJ2n+Apabo6'h;$2<h],Bk3@^M^4-ZLEWW#mtDJfVjOql6,]=F7W^H%gaE`=qEG:5tj;Z3YrgtW7^,V,<6GB5E9IWIJKjeuujmSJp]V>=7n\[`HF8QIZLmcIiQr8qsub#-i^gn>_D9(fBfEcW`jPH8H#gs*N+q9@ktQ(tWF\O/BgQ0M^VjlTT_-<\`$\XRr6nsdOr.S"&kEee[W/(MD7b0@'H9X:D'E]<_JjYqrn<K>5aj::;8<iUXLQ()!oR:Ja-j_jKtb&7cfWZ7;KaW8OOX]5>#.Q=hg1WbO:b2(jrPi!H$^[B7fe="oTc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWaCXRAnMJlpWD/Uc;DX,EMc#BWo)nWSF&E,3k)f_f:C*1?42[`NaJ4'dCer"q=8;Q/:KX/APPbe^0g'HYI1V0l1gN(*R4J1SM.b/_W%KR=6=T]n,%7Ar)sJdT8m9He'YhsfD4uQ/M)?3IUu8Eo=eSpbHJ=Xq!%R=3??BAI[r.,f#$FEj&bAb2"1<a^AM.BMk?#:RFBQrn(7C+CFsX]l?D+IjR20OWLDFWa&DMtbN`DD(@\%_hOIhO\[skBWoj!/nPoGKZF\YT"ha&[2^aqlmV\&TWd4Pd4;GWAXR7rX!AF<0c,jO^]:1%CC0nXq:W76)X*]h/^l/2:F)kFFmcMTiRb)Ju;t6@#l<[s9n=i/(S6T+*]/ao3k4RL!<;bma]%<;Q]]bD8-^Rj$DN:6eH2VnK'u.;\mPSSW0Da_Ra^paLRj4hG?G@LV`G[B0H];1DMuIsBE`qMlk/aNjf5J].nXI_e?=Oc?U-IM)>ZSDI3HD.^p"T"9r8t;rf9h8PIWLtJ[JtJ!F)sG2<J?GR3E8*<<]!aTc8[bK3gAOEb8&8s3d0R`jn)d)9W:)5gfWi<IOd'Q1cssSO].OoDacIYlATdoWC-K`]NikNUglni<DL:Dc'54acAeY1jgXf$7C/2<*B@+[rDkaRWm3R_Q9(8fb0(OE:-*RZ<9<aVd7gN#j4mc%:jsoJ=#<#'fTB*tdr.Z2V<X"\A#VikXh7odm%e,]:/t'((!VuC1X:uV%ct1jE^d<uNZC,[3W2u8;l\,&2jQLhhoa+Wbt^<CjAb75>L?]dg[PYo3hd,7!eo)8^'<1J-g15)k'&[amcMr:2X!i?@g`uG8,+!-hjg4o>FFC!>e-=s_qC\=ac7rL3$$snE.)eJIW&eH=**J@/e)HGc6PK[5iHg<YJKnVan`W8q-D71]=Bbg%6B^>fE-cU&\\J$2^de_<p"T`=755!E&QoRZ==7V:.P't>i2'AhclN+eQfYS9>fGU1WbY/:cKKSCN+]CEdhq<ITLUPDCuB2K?b`([QrenKWi5bc,odpQ2+_1Q+OR`S..NCm+;Andh0:uf/G)?pK$F#2-95.dVq,.9X8.9'M_0n)I20iSDRP=hpkuBRnLZPi&\G,Qcb2+PZ-[kGuafl\)V\>NkTMob_gG*;rrCP<W.BUj*.kj^2`5XMK4q[ja;>RrI269GI3CEETG?$Eg0MaI!J`jI^e?][#Vk?jNNL%PZ-[kGuafl\)V\>NkTMob_gG*;rrCP<W.BUj*.kj^2`5XMK4q[ja;>RrI269GI3CEETG?$Eg0MaI!J`jI^e?][#Vk?jNNL%PZ-[kGuafl\)V\>NkTMob_gG*;rrCP<W.Aj^E^Lg*)mhU8']r3C!QPALpNkHjpL]"je1%p3caXX:34^!8":U]1fp(--jQ"AeWFo3Egh&u46#TTVn'Z,7ldM)W/dC[OjfilgC\'g3R&<$3QaXa6$;8DNL].$hi9ZXb%\"4cVY0%%B:Z9DWEY;r-$$3;,21dH&coABi#g1G9a"GkI2\]NcLR=b]B#$8qZEM\JmQR3PQSSG*LH\@@j56<#S_+cJ?QUcM?j`Z_O&Q$M,8!T[KJoEpcClF3\\o3r7*8VS356KoW13\^%9)W2uLL4&qinBr9U^>3MoBRd81TK$)6(ZW#DBS7\dLWeHJ5W4C3T.&a5;3BL63a_@X+Vcr;_MONkTMLs!nRBoiBR@IlhIB&!]Wi3JRX=1$KS2iZ2S]PTCg8A-<W/@&0b_h"pb*fS7eX;q>WdUn$NiK%gcE&FmXIM:4<Lq6GVV7qOkbsB-lcb6<b0$-Y;q7;+Au^9ZKoW13\^%9)W2uLL4&qinBr9U^>3MoBRd81TK$)6(F"Rpe<;\duG0Zp@kPTL>Te_t_SF]C9gH+V!r&SnBcD<A\r,unM17-FZo1P5#3pK]B3cfJiV)7B5G&3j-QdVDq99Isil;[[BF*>j*2!=d[CnWVNd[]o%OkVq^<;\duG0Zp@kPTL>Te_t_SF]C9gH+V!r&SnBcD<A\r,unM17-FZo1P5#3pK]B3cfJiV)7B5G&3j-QdVDq99Isil;[[BF*>j*2!=d[CnWVNd[]o%OkVq^<;\duG0Zp@kPTL>Te_t_SF]C9gH+V!r&SnBcD<A\r,unM17-FZo=HQsZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2)/Bb=MbH`\BZ7O2i!ri<5PB#@~>
+endstream
+endobj
+9 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 133
+/SMask 10 0 R
+/Subtype /Image
+/Type /XObject
+/Width 500
+/Length 6989
+>>
+stream
+Gb"/lrKA5?H,oY\i:ck]G#k-Ph$P/^PT>C9?)]*XbDo<><H2#DUp,iZquVmiF>(7QV`.6M,`GS,/;$2R'#F\X/AT=N]I8r*0jkPQR5YEq+ek/s&/`:+<<hJJ+?_NmF0dt,FSEH(bj9aBp&$$$DI<.NI&?(pT'f8VzzzzzzzzzzzzzzzzTZd/pdOVAn$iB6W"81Vf(BnSLIr/_h2DdBS)YZ,o!.Yr=):)-Ol+ks`eb[Yj`E1$leH#Xm.[\`k)Y)!/Su<+EX4QCg!rr<41:,TtNaOdsEUO,4!!nAFpV%HU<0J!G`c0ge"``uE!!!:XO^4#PV[8;sUCm6l!<<+lHu/K@C>9S!C(+)X091DZ!!%Nk#3rO.4H.m"[ki$m*rl<1bWoYdG(1i$W\ru\!0APM6P-k%N8XX]!'lFWo2G=<HX?dRJ.`YO=:i(u;\\H,!ru683I$5B.2kQnmkFeBOFr4F\%iYW!'hI<oE&>DmQCaS!##,E/rX)$W=)B6#lmLUkL;6_d<"q=0S^JF+OO0Y+Ou8%Od6"J,TFCVl6GeM.KCUM?k+&=DT=G%!'mi@gYm;U5kbkbgWphBI=K`Bc+A2tqY.UG5-lU[_(*@&o^A:$T>.<7[fZVB$":CCMN'PjSiH5k593O9*.Quk]C`o+!.``f-uNCsrQYpL:Ke*rHKXLCfCo7'e`RPXX>3`C]Oo]R<H?XgGJWYHJ?C90gFrNYRLc9U0lt)#f&?I2)p]J,L!hmi0a>Zg8%8K<gSYOf9)drEj>YZI#e'm9\sqVqT/a4(lE4L"Ap*GY(W8Q:jI5iBBQW0>3'75N!s#p%J8YDBFXsS9a%[*C13S";A'L$N<c+8fiH>2d(DG0_$b'rVCanSTcQ=*/\c(^;*dHi/,85;#B'6'n/dp:`T3AM\NnqH^KsO!`c2Cl0O,m%/\3Bi8g>tQ#rS'd6+0^6DiVI>kg=E^h%_!esXcP+NHef9X]gASuluBL3.s+uO,=UW5-[HpPGJ+VW5e!rLI]$c#$^WLj1cY'q^-0d3.ORt4r;0L;_\,&C;B11]D1'W='78CS[6D9:oS]W%5L/9Xn0^G)]CLP"A(Gi*5#I$g,GL^SQ4(CoLq?t:;^ue@fR;#''KsdsL0`C?#XUec?[^hX/R/5AO8*Vmp4d_XiJ8/&p'j'/f0SE!]aqZs^N/AZm%Z5c^2&S]M@Cg1I)4gRonD]Q\/T<]+E0D="E'P=[G*W&p+,QEo@nIP(lI(/*.,M-pu^BofLK;JIG=#[9qu'MgCk(P%MXKKV*s_EXcMr3])BOqP?.-5@%93%cs?FTh`en@3k%;cCZHQhZ(Dm4`)g^2J_LhJg^Y$LgSMjMG&'5<5HJ$#S_I;;='mpJHKhi4?i>B>$MI9*4lO3D5S:M38rRY#Z1$VWo7J@G`GY,M\38fdm6D8n>tVbIB6!74&&@SJ!cA7#_!P$/GPd/n-a1&YB5frR_!OB)\6V_nDJ/L[[gr9VnIE$P'6$$0"E'Qh"Lk^^c>V^UbM6DT(*b:hFNW^Nf:V^.oh!<uiq>^4i3`V9ph6!q4LmVLqF%^`Cat]B.-49<6mus)1bFYIEi<"`.bFh0EBB)J+24p/h6,j[SY9Vm5:uMBKq*F!EjSjup2J4)$O(aZ.Ygq_T6L=^rcF6'>?_.IqlN^qF'=*+%BZ)nl:+c6k9,u!U$H0#do`[DI+t92<KD6KWRPEp,+\I^1+TJgF]Ug8X0u0K>Xu'$J*'?L8[5,?)=EJr?cDZ3;7DS>lG_'KZ(#IWViY[7&tN%Nbt[BI8Gk\UD!o6!b_g]&OY`o5H$iY=HAoOBlo7+2qmql!5?Fp64$1Ttju`9ZQBgUYm?J==paeB0P&Ac32^kf"CEr&F_mir8X1dXUEuG0GLLhkZa6e@:4o)57DX'Epo8_-:ld^*I!`ZDQgtfq!o+#SK5@9[a5<P_:BeQpsbn/LUe4uL6R;A_71<S4oFL6thp3\OTHrjj$jig2$2TtiI]4o58$`Y2LLY4-&/u*NP$e2mkCSi8R\T=%)ahB*!V.8gknmjQLHk4U?9BcdF3\T/D3k`L3K6B=lR`a#k7ZP(E?rp@b+#OOTZfAm8,/`e;]QNMicWn/*(:ZNNmA13:jgHCE-Jbh@"uGgE^$?_gQ(@@=W&e/rcKbWMNVt"XYrb_>?>c[$mrmZDRrZ-mct.J;.et<*B!/V0@n=c0*[=2:=P-.A4#2loaBe@,Z@395[codKRd5.=5(_OYnaoIMT0)0YnX`Lbq[1@]2m[Dr)QFf<k:&XJCf`T6B2NXpI)K5bZ"\)5WHYf<#g;UHf1!HVRBArAHFRl.6ZP9'pTA`O.hA!$fjWfggUcf^i-)*ShgPCCb=<m-^&QU*<:I68m=hpWh,fuAI#)Yno)t=5HL-4*FLsAA\$P!u`OoPa4/4I`f$^eX?>f.Ga2&b&WmfA`G3e*UTZp\W:G]lT1:P#@lIF3d\'eU&e=Cj!r)V@dqlFhMIHYjJgC)uP^$NnTLE\.[>tsk#S_HgoeK9As6f3!/f\%k$ope0A38?\7d]$lO*>u@mc0akmX1$eQFkoia3i&-fmgcgBk0l&[9.B4Fful=ml#s,!C<oJpXe?b]YuuQRla1KlDV#lG1]!nmf=]Wjq1I^J_)]pm6FX!Zm;7?1/Uj-u[a%Ru82DELRhR`hB:FUu9""p]R0-*XAU<%B%_#*s^p^AB<rVa*L>186cJm\.*hi6*PZm'0m;?S2p`0GXf^Y`ck@V'E=PTM:*'^)F4:schIIN^d_N"RGA!!:>gDpG9I5><P:NN&mU9Btd(2#c\\X[%\PT;BA\m94aJB8^Xe9k<?B6@M.9NIcXWH6FKi%]e(FHF#bN^nbDH?t7!ce9CUWS9;^-q@cm.<=I9DAW68I-3gqX>Kb5K@]HC'FLQf(H\s*ZB8PJf$UPVp0tB-k1)7X%:bt1icY.oMs;r9-55i,m_$$@h9O:^YJ4h$3qI78o,g\ae(<B[A0p7*Q8,a9lulikS)j"lFH3Mr7<qA,R%<.nb*JjUmHddG)dD=\.scb2+=AE#OAFc_OkYG'VCoAB[[nk(h<msA[(#Z9Wf9$t;pHBQ-sUd;@j`kMX%&C)3A2A'BmiM:G5!L+0bU\E=a^4[Ws+@SDm$j[CY_b<;Z*THGS9H?'qsB](Sf3p<Rgj4mE0#4P6GijNK0m^35\Kj?<92O=sN^slH@Rmf85EJf^7[BcmW[4?$ES$Z=3d_<Ps8u60*4J)aiEHUX;Z10.>frSOD9?ZR19>IE)HLcDiXU+'Q>lJ_N'AfmSgtmWKA*]/NVnpG^tlFR_t#i]XtmYOmWM9K=mM[gN@1S7SFYLtbc@]=fG%ihf\LI[d+@=BTM*A8\[G'33cRADmU!9Acm`!hk(d/dg)u<+j_fQ%Nh#9"SA6/GH.o8:]p,KS^Z5\!Gc+i[@\RREEr^QYD$*h#f!6-OF['Z2Jm-;L3i``MWiqpU%M;W4n3N*=)=on[P.a15iY99m@_!*A2NIZtWLE<rMjWUKXp%*l.W:F?@/>BX]KtCWNE,q&ZR5X\p]M/*i#ul#rIK\N<7<G*T(jUMEO*;n"Y7-"k<Zft@2,h4?U2B+j6JB&-OK5#:GAL)o$[c0_f95bd$d/!D2:_5fq&2$@e5]F3Ut/DXaprkERCZ=^A[E"5NePhQ@uKn+'=Inhh-3EJI/J'?8WfCcHq>E;"0K]egF-^=`f^rGYFo8`o`[r^kIAl.H0+)Y`]V4V">qV@oO[sp)Sm-D-^m3];X10GpDm0]grmWg9UD"8</\m9<Q.7*Ns;LpRpe<o;HbM6)QVg`)V-$KQGOIk-loA4jecI*$2,TDgVVUh!$3DcW@X-AQTZ@2+85'(qEFUL[L?!^Maj''!3q@gj=G:9k=[%]E].An+`Yr+HG4(U89bg(cSoPGN.G(9,5787gXc=50S2Gmb(k4":p0CBaf993Mkh31*7-*+VrFjB\YF$Q!p.9<J+/uU&WG4c._q,R"ck.Z**`L1eZigj&'HMC_2'b>L#`Up2?j:3L5mE2b?c6S6e4,a!-I#QMNT)DI/CNS,cV/@)^YVU717tJ`Rp3![a_WoM=k6ghBFq;jY-_*PQo;fFpntMY5]W1mXb+HW)_\V/G>;Tr"Lh'j#h0q9;Y2K!]Q8DorSP6]rpfF"]L>2*GgSp><9F`C3hj`<T(u3CWe)KBs=d?5JX:3_Je;3sO>Ca8t;@%>]"NNtC\c!biTp9V[1q0g$jG$ZaqS1XmDL[.Nnn[Q/JD4_'gL\^%gIgUC4;t\5aboTCmbtPiDYbZRgCl)o4TkY+Q-uOf-)qm#,k+34i:as(B<h*#4/f=ZnMf/7mr5lZ?0cYe$`+F_Ai08Hq:PQ2`!`p!jCEr(AE6aeelrHj"h5)',Kn2niV&AgcJjDQai+)ErP,JC'(9eO*E'A99CQnMQu'6Y]2_or>KuidJqQTX9D.Ik`MJg?%7n4=)Q]>=N0Bslp/Proh/>5QpZ$1FT\CUl[tj&<$^NUZrstNB^\7Z/E4\cj'":g*'I;T'MX*RW_iKG=7.a!eF1_9f$gu=kr3hC0b`LXU%R!_G!rRs94U+f4OM:e*4VYB3\7Ej!1@bA#Z%"VEmr5m+d1WoepZs>J]38C86N!?8@Tfd>=,"!KYkCMADV*C,C!NQsD'nfQb!R\%?8J^[VS[L<5:`nYhUcYrP=iJEh9LH7g!dP8md5Op9UK^1Z2Br4dY[]#(G9%t[lY9UFaIm#m:t(E&i(@[F1^G5IFN(peu)sMgD/VU-^*"+WgRV@c7)Yl>oT,bYh`'6``J\h8*"if9<Y@&io#LE6ZtPL#CjLHdeg2(]l0Eg"`CfD,'tC]`GSbEA<4km=\h0U`@=Vo+;AFtDO4_'aghb"A2DcmRM99m1/YQP#jI:SF6E+,'sMIHc<O5.%lU)LfplCND@b:b+($pTo_;(DhRP@&h(CUN5b"`l]6*uio'OieCR+g,V0uO<.^l1HE8</>Y^"t>C(`,_Cb!r1qXsp=)07mo!rcdl2Ss:m*9(rfqc$h+@#dtI$ZLI&DJ/JmCOc9FpQ!)WA_ZUh,EPiZ?I@]o<4KWc>DLp%?p*bf/(;D-20st@8r4NaB>5H/[bF5P0u<.L<dq#L[(6TI/A#&XKP=5a*4jl\o]92M-aB#>nSPJS6%=Y>=YN4KSLK0F6[-0<LUP(eAXV;4,MtAS6m*m.dc0sUDZp:@;&9t1*RUmhVOcs&[TG'fepu+XC[)(CHeH&h<=3U7/'\a0.-Gs`.sa:baI*6>r&1VS[@)-K[7<9T&iBnQap.@i)'mU%Mck8X8%=!l]3qAj*hh>hNKK"jr<@-UN6Q#tKo<KR+&?>EW"cdj3q?EpAj=DhS-u!'ZF=#+V&@Ib8r@at#bl:M^#`7l&TA.!<*3NhCD:Quq]gP1_"e*\$F^C`+RNN:IN;!sH!JDaF4RP5Rqm=W_sJ&GIDAOh^HVHKgn%BiPc%'KgJu+UKa;80Q&^uadCEOC>Z:<MYo,W$6W(?V6d2t+59.;To7YHfNR7B:"l(/]gKAps`p6V;mp5C*Z<1J]X`!>$C!HZG\44!)*OFLWa`[_I1Y]0pGslPraRUM2UA_A:]YKQ<\Dd/Fgs0C%"*_TKR?5!+XTQ)fgb)E=0#0'"Oi;H+cA:$<3Pg&65t\TB=)nqEgG>F5M@bPY3)G\]b.W<8g`EHLX,W63T6hPqchLHBk>:V&[nGUqm-F!/;63NOc&9j6Z4VN7G*[l04f1okDYIF:pGV![gt/)8GI/"<*i[msYeP>I\1$m=/@Y3\/a6gFe@]*.?T[#cN2EFL%sRr%^#\8pU,5FDGs;nUo#^o'0uk#bVt>T;KHuij<&YiR*<%],_XZ]ug+u,Po"C<Ol@csE*mFsC8X(Bp(#Y*UjI0"Q_Q:Mg4]\Q*\hQ%kMrEL$/J_<H96&4s)((>\BCWBP2nV@4R0pFL!:9W[hTaH%a(gLYRJC"+Sp,oI=2+9KIT=U'1c^n`jr__qc:\]aL5JP1)'<S,RTV38R"KlL2642)l`\qhcs#%FDPG,fr?])=V(`@NV+/PljpG$mE2M9`eEnfiIrH@^mY9O=<cY`KkmZecH[9*Z23jaSf$&*Z7+V5b'FGi_h.(!"[5Z":jju>K*?KAJ0$,dd>C1Wlr`sHHZX]#@#^&6bmO"ZOqrZ]rh!R=FnmHFGcYJL+g&D3,m9:Z^B\'a8!!"e%]7'&69lB\\-O4iWMi3lSk0=(>oU\/&Fo]<o-D9,6J$ID,jkjA8,OQ@3\u=Jj[^A9kH73dt\htKQhHub"OZAs/j\N!\dZXVG\/bRr`<:;[f5Ff-flFnLl`'?#k3Ae(4SSUU;hfj13Vr[8\)%gbfWD[MQF/B\[\";[rkr:[H`=%SM^p^BCt85`[frc6g^X<T3!%i!3'R3,gIIV_T0N82o>a?)hddaP.W5tmYeo(c&:@pcfZ;")IB9GImi3'l'5e$TUn*$RB<cXC]iJe@TkF*racP08D\b:u2*TUikOsG&_<h5QKG3/.kDe)b4n+E,br=NB[->>K/A$,LP&6[%&kh]HZ>nKK-i^[OaH^o(cO\T@LYDh0aX=UQ#L%S:hEUp54:a[iie\JC]Pr-%Gp0[<!0D.dEP&3^OWSJOQ-&WG0+0&M9Y<SIq;dH0/_mX??6cPk_X.>R6kbm@m9oq+GidB"Y$-sLq"2^?@4<47#6:QRd+pl)!cA5C,TO<7D?g/`+8o\:Z)]X.!Oi.2P"g(@@Jm-!>P-O&j5+\S!$G`Y"?@@GEUGgA%KK$XQX(B=.T7-"03Ae[D?Bk=#m3&\gq?*c,jmf"!!%$Dl>X@jW7LJ]'`a<sk)N^^].d.to7iBD#6:QPC>?[":S?/H!([Rj7R^7Z,O@C&%*<Ym5amL7Rjj.3Z7u?0PYiL='3.WJ*?0o`0*)''B;uF)SIB%=!!)8[5Al0%1bbdI!0D6``@fT7"iLlNkR.1,(1L7='m"/u\G$1-!//DXe^[.eC5k"fQo>3Ld%(T*N`PI5rNg<<!d7F&G8[Il!9el6-[).@1/KcQZa%,$U?Je??n_uhzzzzzzzzzzzLlq]BR0*CX~>
+endstream
+endobj
+10 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceGray
+/Decode [ 0 1 ]
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 133
+/Subtype /Image
+/Type /XObject
+/Width 500
+/Length 4755
+>>
+stream
+Gb"/lH$g9**l'-d3EhG`Ga)\eQ_4CX7JS@;+Gej]i!3?rO"I*a<d/[8/78Vr;@[8$.O\E'W!E_;/^O[^ZH-%2Q=:RYPX=K?ZkOpqPW#j>hXA.'PK?MHOC[)+p\cHq^Yd7RB(AYC1N2,D"9Ce""@3S%5nF/b&-P91"@3S%5nF/b&-P;sP48J2''HiW`:3quke/R('=<'scZRWP<+ep=XnNSSg9g_7MYi&?XtI4Un#\o5(gH9CitfeWlb-S[)@`!Z_RP;bNV)'c`%Fc-GY5LpmV\oreff2Bg$C`\U:@\;hV3f68b&Ts;-^-qp)sctHWI[*5,%]d+uY+Fn?hf9fKN6SR,ViAU,Ym9D+%n;TCKSc5=5&"8q^iUkEUtbE4r^niE>FTk?mGdPmG]UD`BtXpJrIXc+TfU'_)f?*TA./358hhm6i4SGfTWTH>b/TiUKAs!]J$J+\$^sq.RIN'9PQCrWbLY5L?t@J^43)FRFXOF8l?5q]EQ<r6]pnhK)>pm\Esr>DbFK!a/R:`tmUFcK!!/f=@^p>a?dW9/-[a6^D<UfE0F1;kS2RmRbd9bFio6d(*)JF*-hAd(.>mF#D=T;kS2RmRd>o\]a`RL"QYK"gC93k=pTYb609Zn-"CmS;2fs:MsjG<D3r*eaC\"&kH>/S;.>a<GeDB:`9*hmi?8=M]d]Np$M3D</P/TcD9lilXA%,o,DZc#mC]'-lHbI":gg.rL>9B4o2o0i=j](g!p8fU3J]a^X:VPk.KHMNCB.Gj](:lN`ET(&srH1R4+M]2C73,73fo`)@;-A99*#/B<iVVcJ'VA'jNL)<W0N,a`-!D+X?.4S2VhAAL?4\7@TEKXTY?jf[L#d9O`-QHG'/I$saO]4]>p`nU1%scSe]_^\>uiB<I)#GtuLQkq92*;RW>CgcT.LR<\DoA.?d=oPmWt:R0VcGb1BOXdq=nQAftH-EePc83uH5L-?O#h25)#Jn:BQ0!anGJN;Wc28:1[?4>cDUZK*(\`C352#\6s7/+iY<%N;T3j5!A^@][)I'JF0S`Z*G_e:%$RD.0n%JNu-o%/NIN'5eCn5X[p=6=m4(7.2a)Vn,@PJEXF=]`_la7[8omK*,O`I4;"ISrAiiW(-nJ(qmT*LUu4c'n"3<N8.QX?:,f%[B&H:dHnBp5A&,OG`]kA<U73+`kAt6D!$7qkntDf0jt9o+k]e`!cF_S?L[4'D95QJd\->FDf:g^Y.8\$`2,`'R$-\V^[haS++_"eVmKWG(K$!7OcS&Cr\V=Yf42s$2daK9q4]g-k[8Un]mtRXImeWh(Cal;*=+0AQ@pQ+ZRPhh-P,+#j5GZc+-s)OVE/T`_J;(V3Z2m'h`_T>1VuObt1!bWkk3HM0eGlI)Io*9(LN'Mk=.1%_(7k'Afj^F)eDVgNqIO]?(Kd/a&GSnt/u8CiLMbD)YH5=hgLD0:Osb[?uu&m_&-!9;g+pO)DmOkqeLN=llf+I.$XP6WIs@oOi6iQ@H-dhmR(n_EIrW%leZ;r54!O\+q-.l%='1kj][/pIUkKS;m-qKs/bV^s]L)bnjLIo$9Dn@mI*dR;AtsL\+:)G]Q6#G$[>RHKZ=I0oQo.m<jc`q"7MKc/7(.''Mr[N\_kS>5J*-baHh_8*K_KoB:r`Cg,K111,eNC->M`]Hh>p_O.%k97a01jp;*!J#)*njqIc]kXbP5Q=?tTPq[Y2P^!-(!:/chru&i>#g"prgJaEuq!Q>%SWDHL4*lj)A<c1'-hn!kDUM>KI,BNi095<M3/PAp:%SH#L.rpijfJ&"OIAoHfl.EW&B<bjfYZN%OAtEn)X/R'"?YZ0lqY,hF@X]5GQ'LGNhpjpmTMTW2p@Dm/a+#[:4ji!IHgJbNcTY#'!dY],d=pA%#Ee"LX\-H\A7I$INl5LCpVq/=iWTg)XXWn]&<K"(5[T5W,p5lBp27q#ZT49%DS+BJ)][t2mYOgE9\t!'dgfEFD32a+>f!t4qht\q%9U.L`UN=(&e8%/#6YQ^g.lAr"55h-%Y]nO?"UEdBF.d;$_jdcDd*\)[?2>MT1hNj6`?Kc(V309'K1UD.#[XS\Iis#0<oY'5o+Ha`0"K<EH0HD:#)A-bulFO)**!Hr"398C$g?$P%7'h,N2EN^Cl-Hq";m1ma@,r*!A7@*U]&aTN5J?Os+J;C\'*S/L"TI^gr@GC55-r%W?+p<hF$,YD_Y'0>Bj1Wu=5JT34@m;C/D.Xo4kd.uX9pb\W@4,K4AR.J@4ME9)DVl*$e&&L%h&tbt@ZtIZS8]bU:,TW<sNu5AEkoRno]MA_AadN\I8MG]U5JYV3'Y6@*QP?EiF-H7hKG3!n=9*fWRIail+^kc^-]s`Ffi+eeL1GYr]UJ5.WPM[3l2/gM]_:9IL(Y,X@EuE=fn4ABSDC1BN-@V8.)9!-%,"joKEN)IkAu@2U9!mZ;P\K]Y=U`nrW!>Y33SHMc(I<$/'1Fenr/7,_[#mqC2WjQ(p;7ii&m@N8"JPX(CPoRgGP'tQo+('Ob<)ieC&XL%h?n*;s0G$pCWqE,I2[kWWm\MMuo7$qUV_;ULX.D]>])Ro*,MMbFHU6UKN>ScML-EO#d5G^192RhkO;kZK&K`ARt9bl9'^D7\.^UV84D'IoI,oHm3JVr9,D(kJt(M_)\m4<6LnRruHq7RjlK\T$>U(,O\nrF5G(XbqaB`0)[8HcM9*gOq3`>03TkfN]R31bm)Hdji(8aBYINPGGt*QDFSRTf9hHV<T0=_fMS^9ETXpIA'$XmlF`;pnX+CcB\C6t&li8Ki0Zd#04_D?F.8^)49Ss]&UPtVGr@T+3/:;d+hLa6GA*6n@Er(:Q>D3"45VU1JAW_b,\N/eeG2UN2K4+C?4>O]$FPb>Wo4qHnni\XI6aOHSm#\YUN:S@qrCE,9;6]8.m%%eH%imJ1p%bI.^iU"Gn,,)q8N,^7()dVPs4WK+llmK?790$&W&i,gu4=]0iZ]6.-h]p5_Cd2&/O"P2I=9]*;l5c?1koX;.FBDjpHHH(\tT4.*/s[]Lpbi0c[?)5j&fg:9ghEjTioSbki-#3MKDFh>)7k[ARhepfJGei'L-K_(NIh]H?3>EmD(5Ri)FH$0:3XCor;%PCNQ?<HgWXT=t[9Td@*MINg_='Pjc.Hp)iY-h?lV?+Nm`_g5HiTb'T6`q[(87*)q$>kZNq'dRsVlKZVA8!;LZNUQ[4IX6<#j>Qc<b,>$qm3H<C+K.@t5>5C-n2&MmbqKK3OFbr0ec<DOT(YV9pI[Gl^u_$V;Qdc['O3<I,/D=SfDOA09dIn=SC_^%`A$N8E7+`Q8e1>Rd,A==J(!&[V_<S+K;DO7HKJk9%E6rfi9$gE\a=gmGoTJrd3>_R(Dj>U!<)B%G^ABMrug$?#`[2M/oI#gd_@3"cT4%*/`Qrl,0i#>kO]s7Y&oBK8=*j$>/=4ST;6:%3%s(U>JK@*<I<r!gUVtQERD<V#r4f)+E402cjP:pYOnaa%>$CQMiG*6M^`b]&niOoLq$-59^IDcm2SO*BK?[$>o_=merd$AQVe=F_;IqSD#e2UiY:9j%P;7$.QQE.`;6UHls*e-m8_MO3usr3*m9)mlIj_umnMZ3DtZ:Ze%*!U:.sMgp(+KqN`Pc8aAQeDX,n-jjke^#YMia_e#V8Z/=0aJc^+!e0K\_rLCXg%?;J7a5E(q!pm-!prgce*pO(CQY)(9H`Tlf.[Rr-IV3\8&dHo\kc<?XIR<DI@0AYX'\L@HG[P=EI>H>4)[H"hRk,'`U@!ec>HQ>(a.fJ\`W=<Q%r+ut15*5*@D!G)WfpLmtW@p8m<\<=BF#da3e%KT_Bg!EaFtR8W0@?("_1?Z9Zta$-o<oJ&VM`6<bW4GD.WCUC"_>4&XnIqB!O[!_)1LEYg.UQdG3GIiTi,@5V]j(:SH'DUCX>9,]^:!0,49HbN#mX0hlBFg,6nfU43s_i0YsfSab+F5a3I''Wg"k)/r`_#Y97+FI*0"HVcZ-(q01oM-0OBaN66uTGEkXifrV#a&KDpo3O^GLH=&^k$:qJ1P6'K>[@I[k+55LH"5!J/*lT;2s)WGorm.OW3Bqo@$?s%q+c.2HhCdBNhn@WPFIP[=2[R?naABT-iuSiDRfsRh_"cmLouS2VQ>*,,BfkH)IO4^sV"#mEhO/2s*[L7'7Xk1U#K_ilDrTm?ZV;K-k2k@k8!4G=Gqt%[`L7OGN<q:U6o+d6]9G]*d*NWd1&7C,c;5m[1SLW=]DF0](hsCYr3K,"[n2V=iKScAWtgn&F-QWZmX$J-nd#9F\_XT_\hbHiH'e27r-D]?!(F3jZqTfS;Fu'&J,hYeX0,q3q)ObTGh%Kc$([=FM!*>'>!>\_N\#\"*IfeL8"H+UBFtt^RjVf]d]dkYqRb:Zh(>)AmB@nD7?mWY2*<Wlj1uu*"@beedJ,6N#-Bqb4d2\me6V6nVa0GE#<MTDd(01-cM\8qmXLmNrr\hh+6_M[5j/+O3qkkc\c8B&J4$e$h!pgUhP.c/S.BeU-A].pi#Uudo\N>2,-]k-YT'Jqf^YCQ?=SmPS7h-#PmG](a2W"eWK,R4nK*hCNg8EK277qB&`QCKFNeneBmO\B,,_?Z^Z[P!4'i<5X*iuBkDT#i6H#0Dc0#r#3(4F*D]tjJf-O3B0?65&?"@o.@s+qP)5HrW+a/--nc*.fU26L_V'EP_V0j>l>KH7!GhImJ"TA4L@tV1c/-4MYlSM>5*d2A)2AEghi1IfI3^E.*?g""0FTZ7eHnuWNf+A-O&-P91"@3S%5nF/b&-VMprXW6449Y~>
+endstream
+endobj
+11 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+13 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+14 0 obj
+<<
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+15 0 obj
+<<
+/BaseFont /Symbol
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+16 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+17 0 obj
+<<
+/Contents 18 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0
+>>
+/gRLs1 <<
+/ca 1
+>>
+>>
+/XObject <<
+/FormXob.33a99e847ea9967bf3503c5ef4b8d5be 6 0 R
+/FormXob.8b70f52239db64b247ab1cc18e72541b 7 0 R
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 8 0 R
+/FormXob.e975b530158eafc4010de277080e8515 9 0 R
+>>
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+/F2-0 14 0 R
+/F3 15 0 R
+/F3-0 16 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+18 0 obj
+<<
+/Length 7561
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .662745 .627451 rg
+n 0 756 612 36 re f*
+q
+.13 0 0 .13 25.2 761 cm
+.121569 .435294 .419608 RG
+0 0 0 rg
+/gRLs0 gs
+6 w
+n
+44 30 m
+156 30 l
+163.7392 30 170 36.2608 170 44 c
+170 156 l
+170 163.7392 163.7392 170 156 170 c
+44 170 l
+36.2608 170 30 163.7392 30 156 c
+30 44 l
+30 36.2608 36.2608 30 44 30 c
+h
+S
+.121569 .435294 .419608 RG
+18 w
+1 J
+1 j
+n 62 48 m 62 150 l 138 48 l 138 150 l
+S
+.886275 .419608 .172549 rg
+/gRLs1 gs
+n
+164 152 m
+164 155.3137 161.3137 158 158 158 c
+154.6863 158 152 155.3137 152 152 c
+152 148.6863 154.6863 146 158 146 c
+161.3137 146 164 148.6863 164 152 c
+f*
+Q
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 57.2 768 Tm (Numberbender) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 531.81 768 Tm (Worksheet) Tj T* ET
+.4 .4 .4 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 163.276 25.2 Tm (Matrices \226 Order, Entries & Square Matrices  \267  youtu.be/3kMFcjJbXuk  \267  Page 2) Tj T* ET
+q
+52 0 0 52 527.6 8.64 cm
+/FormXob.8b70f52239db64b247ab1cc18e72541b Do
+Q
+BT /F1 6.5 Tf 7.8 TL ET
+.4 .4 .4 rg
+BT 1 0 0 1 533.1868 62.64 Tm (Scan to watch) Tj T* ET
+Q
+q
+1 0 0 1 45.6 633.2 cm
+.101961 .101961 .180392 RG
+1.4 w
+n 8 5 m 8 65 l S
+n 8 65 m 13 65 l S
+n 8 5 m 13 5 l S
+n 109 5 m 109 65 l S
+n 104 65 m 109 65 l S
+n 104 5 m 109 5 l S
+BT /F1 11 Tf 13.2 TL ET
+.101961 .101961 .180392 rg
+BT 1 0 0 1 22.9225 50.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (4) Tj T* ET
+BT 1 0 0 1 55.942 50.6 Tm (6) Tj T* ET
+BT 1 0 0 1 85.942 50.6 Tm (2) Tj T* ET
+BT 1 0 0 1 25.942 30.6 Tm (5) Tj T* ET
+BT 1 0 0 1 55.942 30.6 Tm (0) Tj T* ET
+BT 1 0 0 1 82.9225 30.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (3) Tj T* ET
+BT 1 0 0 1 25.942 10.6 Tm (1) Tj T* ET
+BT 1 0 0 1 55.942 10.6 Tm (8) Tj T* ET
+BT 1 0 0 1 85.942 10.6 Tm (7) Tj T* ET
+Q
+q
+1 0 0 1 45.6 607.2 cm
+Q
+q
+1 0 0 1 45.6 605.8 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 584.8 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (5.) Tj /F1 11 Tf ( Is the matrix shown below a square matrix? Explain your answer.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 580.8 cm
+Q
+q
+1 0 0 1 45.6 510.8 cm
+.101961 .101961 .180392 RG
+1.4 w
+n 8 5 m 8 65 l S
+n 8 65 m 13 65 l S
+n 8 5 m 13 5 l S
+n 109 5 m 109 65 l S
+n 104 65 m 109 65 l S
+n 104 5 m 109 5 l S
+BT /F1 11 Tf 13.2 TL ET
+.101961 .101961 .180392 rg
+BT 1 0 0 1 25.942 50.6 Tm (1) Tj T* ET
+BT 1 0 0 1 55.942 50.6 Tm (2) Tj T* ET
+BT 1 0 0 1 85.942 50.6 Tm (3) Tj T* ET
+BT 1 0 0 1 25.942 30.6 Tm (4) Tj T* ET
+BT 1 0 0 1 55.942 30.6 Tm (5) Tj T* ET
+BT 1 0 0 1 85.942 30.6 Tm (6) Tj T* ET
+BT 1 0 0 1 25.942 10.6 Tm (7) Tj T* ET
+BT 1 0 0 1 55.942 10.6 Tm (8) Tj T* ET
+BT 1 0 0 1 85.942 10.6 Tm (9) Tj T* ET
+Q
+q
+1 0 0 1 45.6 484.8 cm
+Q
+q
+1 0 0 1 45.6 483.4 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 462.4 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (6.) Tj /F1 11 Tf ( Identify and list the entries on the main diagonal of the matrix shown below.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 458.4 cm
+Q
+q
+1 0 0 1 45.6 388.4 cm
+.101961 .101961 .180392 RG
+1.4 w
+n 8 5 m 8 65 l S
+n 8 65 m 13 65 l S
+n 8 5 m 13 5 l S
+n 109 5 m 109 65 l S
+n 104 65 m 109 65 l S
+n 104 5 m 109 5 l S
+BT /F1 11 Tf 13.2 TL ET
+.101961 .101961 .180392 rg
+BT 1 0 0 1 25.942 50.6 Tm (6) Tj T* ET
+BT 1 0 0 1 55.942 50.6 Tm (3) Tj T* ET
+BT 1 0 0 1 82.9225 50.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (1) Tj T* ET
+BT 1 0 0 1 25.942 30.6 Tm (2) Tj T* ET
+BT 1 0 0 1 55.942 30.6 Tm (9) Tj T* ET
+BT 1 0 0 1 85.942 30.6 Tm (4) Tj T* ET
+BT 1 0 0 1 25.942 10.6 Tm (7) Tj T* ET
+BT 1 0 0 1 55.942 10.6 Tm (0) Tj T* ET
+BT 1 0 0 1 85.942 10.6 Tm (5) Tj T* ET
+Q
+q
+1 0 0 1 45.6 362.4 cm
+Q
+q
+1 0 0 1 45.6 361 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 325 cm
+q
+BT 1 0 0 1 0 19 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (7.) Tj /F1 11 Tf ( Consider the matrix shown below. Determine whether entry a\(4,2\) exists. If it does, state its value; if not,) Tj T* (explain why.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 321 cm
+Q
+q
+1 0 0 1 45.6 251 cm
+.101961 .101961 .180392 RG
+1.4 w
+n 8 5 m 8 65 l S
+n 8 65 m 13 65 l S
+n 8 5 m 13 5 l S
+n 109 5 m 109 65 l S
+n 104 65 m 109 65 l S
+n 104 5 m 109 5 l S
+BT /F1 11 Tf 13.2 TL ET
+.101961 .101961 .180392 rg
+BT 1 0 0 1 25.942 50.6 Tm (8) Tj T* ET
+BT 1 0 0 1 52.9225 50.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (2) Tj T* ET
+BT 1 0 0 1 85.942 50.6 Tm (5) Tj T* ET
+BT 1 0 0 1 25.942 30.6 Tm (3) Tj T* ET
+BT 1 0 0 1 55.942 30.6 Tm (7) Tj T* ET
+BT 1 0 0 1 85.942 30.6 Tm (1) Tj T* ET
+BT 1 0 0 1 25.942 10.6 Tm (0) Tj T* ET
+BT 1 0 0 1 55.942 10.6 Tm (4) Tj T* ET
+BT 1 0 0 1 82.9225 10.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (6) Tj T* ET
+Q
+q
+1 0 0 1 45.6 225 cm
+Q
+q
+1 0 0 1 45.6 223.6 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 202.6 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (8.) Tj /F1 11 Tf ( For the matrix shown below, find the values of a\(1,3\), a\(2,1\), and a\(3,4\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 198.6 cm
+Q
+q
+1 0 0 1 45.6 128.6 cm
+.101961 .101961 .180392 RG
+1.4 w
+n 8 5 m 8 65 l S
+n 8 65 m 13 65 l S
+n 8 5 m 13 5 l S
+n 139 5 m 139 65 l S
+n 134 65 m 139 65 l S
+n 134 5 m 139 5 l S
+BT /F1 11 Tf 13.2 TL ET
+.101961 .101961 .180392 rg
+BT 1 0 0 1 25.942 50.6 Tm (2) Tj T* ET
+BT 1 0 0 1 52.9225 50.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (1) Tj T* ET
+BT 1 0 0 1 85.942 50.6 Tm (7) Tj T* ET
+BT 1 0 0 1 115.942 50.6 Tm (0) Tj T* ET
+BT 1 0 0 1 25.942 30.6 Tm (4) Tj T* ET
+BT 1 0 0 1 55.942 30.6 Tm (3) Tj T* ET
+BT 1 0 0 1 82.9225 30.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (5) Tj T* ET
+BT 1 0 0 1 115.942 30.6 Tm (9) Tj T* ET
+BT 1 0 0 1 25.942 10.6 Tm (6) Tj T* ET
+BT 1 0 0 1 55.942 10.6 Tm (8) Tj T* ET
+BT 1 0 0 1 85.942 10.6 Tm (1) Tj T* ET
+BT 1 0 0 1 112.9225 10.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (2) Tj T* ET
+Q
+q
+1 0 0 1 45.6 102.6 cm
+Q
+q
+1 0 0 1 45.6 101.2 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 65.2 cm
+q
+BT 1 0 0 1 0 19 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (9.) Tj /F1 11 Tf ( Identify the order of the matrix below, list its main diagonal entries, and find the sum of those diagonal) Tj T* (entries.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 61.2 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 612 74 re
+f*
+0.796078 0.835294 0.882353 RG
+0.75 w
+n
+36 72 m
+576 72 l
+S
+q
+90 0 0 24 36 40 cm
+/FormXob.e975b530158eafc4010de277080e8515 Do
+Q
+0.392157 0.454902 0.545098 rg
+BT
+/F2-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 36 29 Tm
+(Math is hard\056 So we made it human\056) Tj
+T*
+ET
+BT
+1 0 0 1 36 20 Tm
+(Labanan ang agwat\056) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 36 8 Tm
+(Free to print \046 share \050CC BY 4\0560\051) Tj
+T*
+ET
+0.058824 0.090196 0.164706 rg
+BT
+/F3-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 54 Tm
+(Introduction to Matrices Worksheet) Tj
+T*
+ET
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 140 42 Tm
+(More free worksheets\054 video lessons \046 courses\072) Tj
+T*
+ET
+0.145098 0.388235 0.921569 rg
+BT
+/F3-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 31 Tm
+(numberbender\056com\057math\055worksheets) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 140 12 Tm
+(Page 2 of 5  \267  Video\072 youtu\056be\0573kMFcjJbXuk) Tj
+T*
+ET
+q
+52 0 0 52 448 16 cm
+/FormXob.33a99e847ea9967bf3503c5ef4b8d5be Do
+Q
+q
+52 0 0 52 524 16 cm
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 Do
+Q
+0.058824 0.090196 0.164706 rg
+BT
+/F3-0 6 Tf
+7.2 TL
+ET
+BT
+1 0 0 1 449.328 7 Tm
+(Watch the lesson) Tj
+T*
+ET
+BT
+1 0 0 1 526.159 7 Tm
+(More free sheets) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+19 0 obj
+<<
+/Contents 20 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0
+>>
+/gRLs1 <<
+/ca 1
+>>
+>>
+/XObject <<
+/FormXob.33a99e847ea9967bf3503c5ef4b8d5be 6 0 R
+/FormXob.8b70f52239db64b247ab1cc18e72541b 7 0 R
+/FormXob.dda2aca93c63619cd807638d7ba64201 21 0 R
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 8 0 R
+/FormXob.e975b530158eafc4010de277080e8515 9 0 R
+>>
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+/F2-0 14 0 R
+/F3 15 0 R
+/F3-0 16 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 4252
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .662745 .627451 rg
+n 0 756 612 36 re f*
+q
+.13 0 0 .13 25.2 761 cm
+.121569 .435294 .419608 RG
+0 0 0 rg
+/gRLs0 gs
+6 w
+n
+44 30 m
+156 30 l
+163.7392 30 170 36.2608 170 44 c
+170 156 l
+170 163.7392 163.7392 170 156 170 c
+44 170 l
+36.2608 170 30 163.7392 30 156 c
+30 44 l
+30 36.2608 36.2608 30 44 30 c
+h
+S
+.121569 .435294 .419608 RG
+18 w
+1 J
+1 j
+n 62 48 m 62 150 l 138 48 l 138 150 l
+S
+.886275 .419608 .172549 rg
+/gRLs1 gs
+n
+164 152 m
+164 155.3137 161.3137 158 158 158 c
+154.6863 158 152 155.3137 152 152 c
+152 148.6863 154.6863 146 158 146 c
+161.3137 146 164 148.6863 164 152 c
+f*
+Q
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 57.2 768 Tm (Numberbender) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 531.81 768 Tm (Worksheet) Tj T* ET
+.4 .4 .4 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 163.276 25.2 Tm (Matrices \226 Order, Entries & Square Matrices  \267  youtu.be/3kMFcjJbXuk  \267  Page 3) Tj T* ET
+q
+52 0 0 52 527.6 8.64 cm
+/FormXob.8b70f52239db64b247ab1cc18e72541b Do
+Q
+BT /F1 6.5 Tf 7.8 TL ET
+.4 .4 .4 rg
+BT 1 0 0 1 533.1868 62.64 Tm (Scan to watch) Tj T* ET
+Q
+q
+1 0 0 1 45.6 613.2 cm
+.101961 .101961 .180392 RG
+1.4 w
+n 8 5 m 8 85 l S
+n 8 85 m 13 85 l S
+n 8 5 m 13 5 l S
+n 139 5 m 139 85 l S
+n 134 85 m 139 85 l S
+n 134 5 m 139 5 l S
+BT /F1 11 Tf 13.2 TL ET
+.101961 .101961 .180392 rg
+BT 1 0 0 1 25.942 70.6 Tm (5) Tj T* ET
+BT 1 0 0 1 55.942 70.6 Tm (2) Tj T* ET
+BT 1 0 0 1 82.9225 70.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (3) Tj T* ET
+BT 1 0 0 1 115.942 70.6 Tm (1) Tj T* ET
+BT 1 0 0 1 25.942 50.6 Tm (0) Tj T* ET
+BT 1 0 0 1 52.9225 50.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (8) Tj T* ET
+BT 1 0 0 1 85.942 50.6 Tm (6) Tj T* ET
+BT 1 0 0 1 115.942 50.6 Tm (4) Tj T* ET
+BT 1 0 0 1 25.942 30.6 Tm (7) Tj T* ET
+BT 1 0 0 1 55.942 30.6 Tm (3) Tj T* ET
+BT 1 0 0 1 85.942 30.6 Tm (9) Tj T* ET
+BT 1 0 0 1 112.9225 30.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (1) Tj T* ET
+BT 1 0 0 1 22.9225 10.6 Tm /F3 11 Tf 13.2 TL (-) Tj /F1 11 Tf 13.2 TL (2) Tj T* ET
+BT 1 0 0 1 55.942 10.6 Tm (5) Tj T* ET
+BT 1 0 0 1 85.942 10.6 Tm (0) Tj T* ET
+BT 1 0 0 1 115.942 10.6 Tm (4) Tj T* ET
+Q
+q
+1 0 0 1 45.6 587.2 cm
+Q
+q
+1 0 0 1 45.6 585.8 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 549.8 cm
+q
+BT 1 0 0 1 0 19 Tm -0.023444 Tw 15 TL /F2 11 Tf .101961 .101961 .180392 rg (10.) Tj /F1 11 Tf ( Matrix A has order 3 \327 4. Its entries are defined by the rule a\(i,j\) = 2i ) Tj /F3 11 Tf 15 TL (-) Tj /F1 11 Tf 15 TL ( j, where i is the row number and j) Tj T* 0 Tw (is the column number. Write out the full matrix A, state whether it is a square matrix, and find a\(3,4\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 546.8 cm
+Q
+q
+1 0 0 1 45.6 522.32 cm
+q
+90.24 0 0 24.48 0 0 cm
+/FormXob.dda2aca93c63619cd807638d7ba64201 Do
+Q
+Q
+q
+1 0 0 1 45.6 496.32 cm
+Q
+q
+1 0 0 1 45.6 494.92 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+[2 5] 0 d
+n 0 0 m 520.8 0 l S
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 612 74 re
+f*
+0.796078 0.835294 0.882353 RG
+0.75 w
+n
+36 72 m
+576 72 l
+S
+q
+90 0 0 24 36 40 cm
+/FormXob.e975b530158eafc4010de277080e8515 Do
+Q
+0.392157 0.454902 0.545098 rg
+BT
+/F2-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 36 29 Tm
+(Math is hard\056 So we made it human\056) Tj
+T*
+ET
+BT
+1 0 0 1 36 20 Tm
+(Labanan ang agwat\056) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 36 8 Tm
+(Free to print \046 share \050CC BY 4\0560\051) Tj
+T*
+ET
+0.058824 0.090196 0.164706 rg
+BT
+/F3-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 54 Tm
+(Introduction to Matrices Worksheet) Tj
+T*
+ET
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 140 42 Tm
+(More free worksheets\054 video lessons \046 courses\072) Tj
+T*
+ET
+0.145098 0.388235 0.921569 rg
+BT
+/F3-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 31 Tm
+(numberbender\056com\057math\055worksheets) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 140 12 Tm
+(Page 3 of 5  \267  Video\072 youtu\056be\0573kMFcjJbXuk) Tj
+T*
+ET
+q
+52 0 0 52 448 16 cm
+/FormXob.33a99e847ea9967bf3503c5ef4b8d5be Do
+Q
+q
+52 0 0 52 524 16 cm
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 Do
+Q
+0.058824 0.090196 0.164706 rg
+BT
+/F3-0 6 Tf
+7.2 TL
+ET
+BT
+1 0 0 1 449.328 7 Tm
+(Watch the lesson) Tj
+T*
+ET
+BT
+1 0 0 1 526.159 7 Tm
+(More free sheets) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+21 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 51
+/SMask 22 0 R
+/Subtype /Image
+/Type /XObject
+/Width 188
+/Length 543
+>>
+stream
+Gb"/e99R18$jH*^6d5LIkNo(C-3Ws0ZKX"1^uuq&37e<6zz!!!#GRb-lgpX,!>(AFmG`SXXeO7:,*C!0.F_TYNfSLN@kgmPfm6tP4[>+<HuF1?\phYk`9%Xb[+VPInUp*Cg?ntYG@LRWI.h'E:eUUkBM5Mr'\<V4M*>$CTe?H0buiD<s_^m18387FQ"$84.6VNs0@+nNVioA]aK[7,(I?HX<JK=a)VGQaW2[lH6O+lj7lP?M/Hb\UoM3#Te8\O+4*)PrG&N,ak6OqW571PU-pBDdm.'=:uMoiCj^iI#S)N,VaFVTq`@ben/RcH+nc3&MjNV%(1QK4][sj<aAe0aMiV1Z.nqlAXfs_Gds6.LIPA9:0!g+pQ>?Q54(W]JK*t>N1TVBUHgu+Vek+RRGD)g#,Pg:@^D)UQ(_RpqL)RS?ZcdS7\@SMTV>6HLENc%;d@^".+(D:Z4e8Cm6iClB5:2@nD%\4e9-J-g5cOD''\E[T?>B-N>6Edlb%0NNeTWi1-?MF%@Yhg#`M&,QIfEzz!!(f42]ah%NW~>
+endstream
+endobj
+22 0 obj
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceGray
+/Decode [ 0 1 ]
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 51
+/Subtype /Image
+/Type /XObject
+/Width 188
+/Length 1255
+>>
+stream
+Gb"/g>AR8-(rphL]hmF/.9%"H,!8grWCT]?#%Q/[%n8ko-=60S_))j`ME[ESL\?;?V@c4u@"_\sUZ!OL(ZP\KJs](o8d&Id5R:>H%u!I>m^CrDBD9W\Znn5CXl2Q%^P=u0bkI\.2g`ioSF;tEaC$\=$jM@CJ'PI8W>aN[$?INf\3V$#Tak+;$g'U^lGqalm+Am2h(GP0$9O_8n$#qso3nrc^'ADTjN2YCY2E^kWCT!>=bWD@QYFR84,!D6]s<+oKB'&NH8b";7T4XPWlo=/rX?.<.B=$51tfrO3al$-];B%*"Q%cuiWf@4jA&.6VmHL9Z8PeO=5fR;#8BSfMk>0b+6_J:Pb2[(6EF:6k.kd^gq)A8)5E&&@`]Q_4hQ5TAJK)@2*K5Wg/jMVG-SsT]L9%j$@`[<1<).q9RG8IcQY7VV6UFeS!$>JRd7"%:7fo8bH5ARS/%'bP@*GH#X-&9^tW1>\7>`BHa4<"Y,n_Ab8//W^9`81J;9\eUNFRchloaU?ZOZ^Y%.[5j\tK<.mR6kQS"<n1=ota9GJS%""]_TH<D\ueI72gDN1pYI%GRWJ?fM8S!'1V5@$fjdd=;CX\^>aGJei,oM%#HR*AI12hDI7LS-r,S6n.*gQ^A*'S#1LWcphpX$>OP)AjAG`BOFQKt1<8LUS].*a2OcdN+5qZcV;,5\g2F1Fl'jB#>gnUYQmdH;;O/X<?Y!PX_Tlqm3ETK&$u8.L1shQVD'(4CMIF<P6L9[(nQ9pC!V7-Z!4`@h+ta=m#V6cXDgf;C\a:AWuqU"2ao&7!d$nFP#g1IU846LjC$#)Z@(4[i*o55GD+X&bU([Z;]83O2I[`nU@FCH`H$J.D@XX$]_oQDS6X8`dA1:GlL^AXMUT(VONd;;W-E!V4KRPqe<KEcbXa%]_*tNjk,(H(,XtZd-7%/8nAb:Cbfk3[AJ=P>N.UncLgI7VsSeg;mp]"GQ4/FL\Z&ZRU@^`0,%!g^os8fVSLWR4DN3f0BP8PIKPr(/Y\0LjKWXaLgr'tU1Q">?Nr*2j_X^tWL0pX>k76i8$2&IeG(=E(8R#M94IH+roMlL%b'[0qDIbuZ+J.]nR^1ESZdgVlUX!867>(DbJMK^h.*heZ=u(jIqXSOr?eRN]@M=r^T[[_2d0rr77f0`g$3MTep"fC7u5i:-ontVNtsC<2C6+"h`-?hGg!t=fcV1Tk4"@?<"-tDYM#PN26Q5Vnl<jkk0M4@>0F4lr>2dX$jM@#?n`G'o+/L[K@p~>
+endstream
+endobj
+23 0 obj
+<<
+/Contents 24 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0
+>>
+/gRLs1 <<
+/ca 1
+>>
+>>
+/XObject <<
+/FormXob.33a99e847ea9967bf3503c5ef4b8d5be 6 0 R
+/FormXob.8b70f52239db64b247ab1cc18e72541b 7 0 R
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 8 0 R
+/FormXob.e975b530158eafc4010de277080e8515 9 0 R
+>>
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+/F2-0 14 0 R
+/F3 15 0 R
+/F3-0 16 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+24 0 obj
+<<
+/Length 8369
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .662745 .627451 rg
+n 0 756 612 36 re f*
+q
+.13 0 0 .13 25.2 761 cm
+.121569 .435294 .419608 RG
+0 0 0 rg
+/gRLs0 gs
+6 w
+n
+44 30 m
+156 30 l
+163.7392 30 170 36.2608 170 44 c
+170 156 l
+170 163.7392 163.7392 170 156 170 c
+44 170 l
+36.2608 170 30 163.7392 30 156 c
+30 44 l
+30 36.2608 36.2608 30 44 30 c
+h
+S
+.121569 .435294 .419608 RG
+18 w
+1 J
+1 j
+n 62 48 m 62 150 l 138 48 l 138 150 l
+S
+.886275 .419608 .172549 rg
+/gRLs1 gs
+n
+164 152 m
+164 155.3137 161.3137 158 158 158 c
+154.6863 158 152 155.3137 152 152 c
+152 148.6863 154.6863 146 158 146 c
+161.3137 146 164 148.6863 164 152 c
+f*
+Q
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 57.2 768 Tm (Numberbender) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 526.25 768 Tm (Answer Key) Tj T* ET
+.4 .4 .4 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 163.276 25.2 Tm (Matrices \226 Order, Entries & Square Matrices  \267  youtu.be/3kMFcjJbXuk  \267  Page 4) Tj T* ET
+q
+52 0 0 52 527.6 8.64 cm
+/FormXob.8b70f52239db64b247ab1cc18e72541b Do
+Q
+BT /F1 6.5 Tf 7.8 TL ET
+.4 .4 .4 rg
+BT 1 0 0 1 533.1868 62.64 Tm (Scan to watch) Tj T* ET
+Q
+q
+1 0 0 1 45.6 675.2 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 6 Tm /F2 22 Tf 28 TL (Introduction to Matrices \227 Answer Key) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 656.2 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL (Linear Algebra Worksheet \267 Grade 10\22612) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 642.2 cm
+Q
+q
+1 0 0 1 45.6 618.2 cm
+q
+.101961 .101961 .180392 rg
+BT 1 0 0 1 0 5 Tm /F2 13 Tf 18 TL (Answer Key) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 614.7 cm
+q
+1.5 w
+1 J
+0 .662745 .627451 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 591.7 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (1. Answer: 2 \327 3 \(2 rows, 3 columns\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 577.7 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Count the number of rows: there are 2 rows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 563.7 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Count the number of columns: there are 3 columns.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 549.7 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 The order is written as rows \327 columns = 2 \327 3.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 545.7 cm
+Q
+q
+1 0 0 1 45.6 544.3 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 523.3 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (2. Answer: 4 \327 1 \(4 rows, 1 column\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 509.3 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Count the number of rows: there are 4 rows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 495.3 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Count the number of columns: there is 1 column.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 481.3 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 The order is 4 \327 1.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 477.3 cm
+Q
+q
+1 0 0 1 45.6 475.9 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 454.9 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (3. Answer: 9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 440.9 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 The subscript \(2,3\) means row 2, column 3.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 426.9 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Go to row 2: [7, 2, 9, ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (5].) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 412.9 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Move to column 3: the entry is 9.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 398.9 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Therefore a\(2,3\) = 9.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 394.9 cm
+Q
+q
+1 0 0 1 45.6 393.5 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 372.5 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (4. Answer: ) Tj /F3 11 Tf 15 TL (-) Tj /F2 11 Tf 15 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 358.5 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 The subscript \(1,1\) means row 1, column 1.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 344.5 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Go to row 1: [) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (4, 6, 2].) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 330.5 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Move to column 1: the entry is ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (4.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 316.5 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Therefore a\(1,1\) = ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (4.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 312.5 cm
+Q
+q
+1 0 0 1 45.6 311.1 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 290.1 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (5. Answer: Yes, it is a 3 \327 3 square matrix \(equal rows and columns\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 276.1 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Count the rows: 3 rows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 262.1 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Count the columns: 3 columns.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 248.1 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Since the number of rows equals the number of columns, this is a square matrix.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 234.1 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 It is a 3 \327 3 square matrix.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 230.1 cm
+Q
+q
+1 0 0 1 45.6 228.7 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 207.7 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (6. Answer: 6, 9, 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 193.7 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 The main diagonal consists of entries from the upper-left to the lower-right.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 179.7 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Entry a\(1,1\) = 6 \(row 1, column 1\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 165.7 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Entry a\(2,2\) = 9 \(row 2, column 2\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 151.7 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Entry a\(3,3\) = 5 \(row 3, column 3\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 137.7 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 The main diagonal is 6, 9, 5.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 133.7 cm
+Q
+q
+1 0 0 1 45.6 132.3 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 111.3 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (7. Answer: a\(4,2\) does not exist; the matrix only has 3 rows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 97.3 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 The matrix has 3 rows and 3 columns, so its order is 3 \327 3.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 83.3 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 The subscript \(4,2\) refers to row 4, column 2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 69.3 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Since there is no row 4 in a 3 \327 3 matrix, the entry is null \(does not exist\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 65.3 cm
+Q
+q
+1 0 0 1 45.6 63.9 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 612 74 re
+f*
+0.796078 0.835294 0.882353 RG
+0.75 w
+n
+36 72 m
+576 72 l
+S
+q
+90 0 0 24 36 40 cm
+/FormXob.e975b530158eafc4010de277080e8515 Do
+Q
+0.392157 0.454902 0.545098 rg
+BT
+/F2-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 36 29 Tm
+(Math is hard\056 So we made it human\056) Tj
+T*
+ET
+BT
+1 0 0 1 36 20 Tm
+(Labanan ang agwat\056) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 36 8 Tm
+(Free to print \046 share \050CC BY 4\0560\051) Tj
+T*
+ET
+0.058824 0.090196 0.164706 rg
+BT
+/F3-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 54 Tm
+(Introduction to Matrices Worksheet) Tj
+T*
+ET
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 140 42 Tm
+(More free worksheets\054 video lessons \046 courses\072) Tj
+T*
+ET
+0.145098 0.388235 0.921569 rg
+BT
+/F3-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 31 Tm
+(numberbender\056com\057math\055worksheets) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 140 12 Tm
+(Page 4 of 5  \267  Video\072 youtu\056be\0573kMFcjJbXuk) Tj
+T*
+ET
+q
+52 0 0 52 448 16 cm
+/FormXob.33a99e847ea9967bf3503c5ef4b8d5be Do
+Q
+q
+52 0 0 52 524 16 cm
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 Do
+Q
+0.058824 0.090196 0.164706 rg
+BT
+/F3-0 6 Tf
+7.2 TL
+ET
+BT
+1 0 0 1 449.328 7 Tm
+(Watch the lesson) Tj
+T*
+ET
+BT
+1 0 0 1 526.159 7 Tm
+(More free sheets) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+25 0 obj
+<<
+/Contents 26 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/ExtGState <<
+/gRLs0 <<
+/ca 0
+>>
+/gRLs1 <<
+/ca 1
+>>
+>>
+/XObject <<
+/FormXob.33a99e847ea9967bf3503c5ef4b8d5be 6 0 R
+/FormXob.8b70f52239db64b247ab1cc18e72541b 7 0 R
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 8 0 R
+/FormXob.e975b530158eafc4010de277080e8515 9 0 R
+>>
+/Font <<
+/F1 11 0 R
+/F1-0 12 0 R
+/F2 13 0 R
+/F2-0 14 0 R
+/F3 15 0 R
+/F3-0 16 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+26 0 obj
+<<
+/Length 7141
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .662745 .627451 rg
+n 0 756 612 36 re f*
+q
+.13 0 0 .13 25.2 761 cm
+.121569 .435294 .419608 RG
+0 0 0 rg
+/gRLs0 gs
+6 w
+n
+44 30 m
+156 30 l
+163.7392 30 170 36.2608 170 44 c
+170 156 l
+170 163.7392 163.7392 170 156 170 c
+44 170 l
+36.2608 170 30 163.7392 30 156 c
+30 44 l
+30 36.2608 36.2608 30 44 30 c
+h
+S
+.121569 .435294 .419608 RG
+18 w
+1 J
+1 j
+n 62 48 m 62 150 l 138 48 l 138 150 l
+S
+.886275 .419608 .172549 rg
+/gRLs1 gs
+n
+164 152 m
+164 155.3137 161.3137 158 158 158 c
+154.6863 158 152 155.3137 152 152 c
+152 148.6863 154.6863 146 158 146 c
+161.3137 146 164 148.6863 164 152 c
+f*
+Q
+1 1 1 rg
+BT /F2 13 Tf 15.6 TL ET
+BT 1 0 0 1 57.2 768 Tm (Numberbender) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 526.25 768 Tm (Answer Key) Tj T* ET
+.4 .4 .4 rg
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 163.276 25.2 Tm (Matrices \226 Order, Entries & Square Matrices  \267  youtu.be/3kMFcjJbXuk  \267  Page 5) Tj T* ET
+q
+52 0 0 52 527.6 8.64 cm
+/FormXob.8b70f52239db64b247ab1cc18e72541b Do
+Q
+BT /F1 6.5 Tf 7.8 TL ET
+.4 .4 .4 rg
+BT 1 0 0 1 533.1868 62.64 Tm (Scan to watch) Tj T* ET
+Q
+q
+1 0 0 1 45.6 688.2 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (8. Answer: a\(1,3\) = 7, a\(2,1\) = 4, a\(3,4\) = ) Tj /F3 11 Tf 15 TL (-) Tj /F2 11 Tf 15 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 674.2 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 a\(1,3\): row 1, column 3 ) Tj /F3 10 Tf 14 TL (\256) Tj /F1 10 Tf 14 TL ( entry is 7.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 660.2 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 a\(2,1\): row 2, column 1 ) Tj /F3 10 Tf 14 TL (\256) Tj /F1 10 Tf 14 TL ( entry is 4.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 646.2 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 a\(3,4\): row 3, column 4 ) Tj /F3 10 Tf 14 TL (\256) Tj /F1 10 Tf 14 TL ( entry is ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 642.2 cm
+Q
+q
+1 0 0 1 45.6 640.8 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 619.8 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (9. Answer: Order: 4 \327 4; Main diagonal: 5, ) Tj /F3 11 Tf 15 TL (-) Tj /F2 11 Tf 15 TL (8, 9, 4; Sum = 10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 605.8 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Count rows: 4, count columns: 4 ) Tj /F3 10 Tf 14 TL (\256) Tj /F1 10 Tf 14 TL ( order is 4 \327 4.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 591.8 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 It is a square matrix, so it has a main diagonal.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 577.8 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Main diagonal entries: a\(1,1\)=5, a\(2,2\)=) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (8, a\(3,3\)=9, a\(4,4\)=4.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 563.8 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Sum of main diagonal: 5 + \() Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (8\) + 9 + 4 = 10.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 559.8 cm
+Q
+q
+1 0 0 1 45.6 558.4 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+q
+1 0 0 1 45.6 537.4 cm
+q
+BT 1 0 0 1 0 4 Tm 15 TL /F2 11 Tf .101961 .101961 .180392 rg (10. Answer: Matrix A shown below; Not a square matrix; a\(3,4\) = 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 534.4 cm
+Q
+q
+1 0 0 1 45.6 464.4 cm
+.101961 .101961 .180392 RG
+1.4 w
+n 8 5 m 8 65 l S
+n 8 65 m 13 65 l S
+n 8 5 m 13 5 l S
+n 139 5 m 139 65 l S
+n 134 65 m 139 65 l S
+n 134 5 m 139 5 l S
+BT /F1 10 Tf 12 TL ET
+.101961 .101961 .180392 rg
+BT 1 0 0 1 26.22 50.6 Tm (1) Tj T* ET
+BT 1 0 0 1 56.22 50.6 Tm (0) Tj T* ET
+BT 1 0 0 1 83.475 50.6 Tm /F3 10 Tf 12 TL (-) Tj /F1 10 Tf 12 TL (1) Tj T* ET
+BT 1 0 0 1 113.475 50.6 Tm /F3 10 Tf 12 TL (-) Tj /F1 10 Tf 12 TL (2) Tj T* ET
+BT 1 0 0 1 26.22 30.6 Tm (3) Tj T* ET
+BT 1 0 0 1 56.22 30.6 Tm (2) Tj T* ET
+BT 1 0 0 1 86.22 30.6 Tm (1) Tj T* ET
+BT 1 0 0 1 116.22 30.6 Tm (0) Tj T* ET
+BT 1 0 0 1 26.22 10.6 Tm (5) Tj T* ET
+BT 1 0 0 1 56.22 10.6 Tm (4) Tj T* ET
+BT 1 0 0 1 86.22 10.6 Tm (3) Tj T* ET
+BT 1 0 0 1 116.22 10.6 Tm (2) Tj T* ET
+Q
+q
+1 0 0 1 45.6 450.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Use the rule a\(i,j\) = 2i ) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL ( j for i = 1,2,3 and j = 1,2,3,4.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 436.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Row 1 \(i=1\): a\(1,1\)=2\(1\)) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (1=1, a\(1,2\)=2\(1\)) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2=0, a\(1,3\)=2\(1\)) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (3=) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (1, a\(1,4\)=2\(1\)) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (4=) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 422.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Row 2 \(i=2\): a\(2,1\)=2\(2\)) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (1=3, a\(2,2\)=2\(2\)) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2=2, a\(2,3\)=2\(2\)) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (3=1, a\(2,4\)=2\(2\)) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (4=0.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 408.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 Row 3 \(i=3\): a\(3,1\)=2\(3\)) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (1=5, a\(3,2\)=2\(3\)) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (2=4, a\(3,3\)=2\(3\)) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (3=3, a\(3,4\)=2\(3\)) Tj /F3 10 Tf 14 TL (-) Tj /F1 10 Tf 14 TL (4=2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 394.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 The order is 3 \327 4; since 3 ) Tj /F3 10 Tf 14 TL (\271) Tj /F1 10 Tf 14 TL ( 4, it is NOT a square matrix.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 380.4 cm
+q
+.4 .4 .4 rg
+BT 1 0 0 1 12 4 Tm /F1 10 Tf 14 TL (\177 a\(3,4\) = 2.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 45.6 376.4 cm
+Q
+q
+1 0 0 1 45.6 375 cm
+q
+.4 w
+1 J
+.8 .8 .8 RG
+n 0 0 m 520.8 0 l S
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+0 0 612 74 re
+f*
+0.796078 0.835294 0.882353 RG
+0.75 w
+n
+36 72 m
+576 72 l
+S
+q
+90 0 0 24 36 40 cm
+/FormXob.e975b530158eafc4010de277080e8515 Do
+Q
+0.392157 0.454902 0.545098 rg
+BT
+/F2-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 36 29 Tm
+(Math is hard\056 So we made it human\056) Tj
+T*
+ET
+BT
+1 0 0 1 36 20 Tm
+(Labanan ang agwat\056) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 5.8 Tf
+6.96 TL
+ET
+BT
+1 0 0 1 36 8 Tm
+(Free to print \046 share \050CC BY 4\0560\051) Tj
+T*
+ET
+0.058824 0.090196 0.164706 rg
+BT
+/F3-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 54 Tm
+(Introduction to Matrices Worksheet) Tj
+T*
+ET
+0.2 0.254902 0.333333 rg
+BT
+/F1-0 7 Tf
+8.4 TL
+ET
+BT
+1 0 0 1 140 42 Tm
+(More free worksheets\054 video lessons \046 courses\072) Tj
+T*
+ET
+0.145098 0.388235 0.921569 rg
+BT
+/F3-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 140 31 Tm
+(numberbender\056com\057math\055worksheets) Tj
+T*
+ET
+0.580392 0.639216 0.721569 rg
+BT
+/F1-0 6.2 Tf
+7.44 TL
+ET
+BT
+1 0 0 1 140 12 Tm
+(Page 5 of 5  \267  Video\072 youtu\056be\0573kMFcjJbXuk) Tj
+T*
+ET
+q
+52 0 0 52 448 16 cm
+/FormXob.33a99e847ea9967bf3503c5ef4b8d5be Do
+Q
+q
+52 0 0 52 524 16 cm
+/FormXob.e2d5e6e0aafd130198cca2585420a0a8 Do
+Q
+0.058824 0.090196 0.164706 rg
+BT
+/F3-0 6 Tf
+7.2 TL
+ET
+BT
+1 0 0 1 449.328 7 Tm
+(Watch the lesson) Tj
+T*
+ET
+BT
+1 0 0 1 526.159 7 Tm
+(More free sheets) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+xref
+0 27
+0000000000 65535 f 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000141 00000 n 
+0000000190 00000 n 
+0000000725 00000 n 
+0000007523 00000 n 
+0000014969 00000 n 
+0000015780 00000 n 
+0000026956 00000 n 
+0000034148 00000 n 
+0000039110 00000 n 
+0000039218 00000 n 
+0000039326 00000 n 
+0000039439 00000 n 
+0000039555 00000 n 
+0000039633 00000 n 
+0000039746 00000 n 
+0000040283 00000 n 
+0000047897 00000 n 
+0000048483 00000 n 
+0000052788 00000 n 
+0000053533 00000 n 
+0000054994 00000 n 
+0000055531 00000 n 
+0000063953 00000 n 
+0000064490 00000 n 
+trailer
+<<
+/Size 27
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+71684
+%%EOF
