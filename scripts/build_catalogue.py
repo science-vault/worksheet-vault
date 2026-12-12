@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Index committed worksheets, retaining reviewed placements, senior answer links and readable titles."""
+"""Index committed worksheets, retaining reviewed placements, answer links, previews and readable titles."""
 import collections,concurrent.futures,hashlib,json,re,subprocess,tempfile
 from datetime import datetime,timezone
 from pathlib import Path
@@ -182,4 +182,5 @@ def main():
  print(f'Indexed {len(rows)} resources; linked {len(matched)} answer files; {len(failures)} preview failures')
  if failures:raise SystemExit('Preview failures recorded in catalogue/preview-status.json; fix before publishing')
 if __name__=='__main__':main()
+
 

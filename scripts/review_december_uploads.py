@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+from tempfile import TemporaryDirectory
 
 AREAS = {
     'english': 'English', 'health-and-physical-education': 'Health and Physical Education',
@@ -109,6 +110,52 @@ def placement(area, title, text):
         subject = 'Visual Arts'
     return subject, '', 'Extra Worksheets', subject + ' Practice', ''
 
+def extract_text(path):
+    command = ['pdftotext', '-f', '1', '-l', '4', '-layout']
+    if path.suffix.lower() == '.pdf':
+        pdf = path
+        return subprocess.run([*command, str(pdf), '-'], capture_output=True, check=True,
+                              timeout=30).stdout.decode('utf-8', errors='replace')
+    with TemporaryDirectory() as directory:
+        temp = Path(directory)
+        subprocess.run(['soffice', '-env:UserInstallation=' + (temp/'profile').as_uri(),
+                        '--headless', '--convert-to', 'pdf', '--outdir', directory, str(path)],
+                       capture_output=True, check=True, timeout=75)
+        return subprocess.run([*command, str(temp/(path.stem+'.pdf')), '-'], capture_output=True,
+                              check=True, timeout=30).stdout.decode('utf-8', errors='replace')
+
+def pending_collection(path, extracted, title):
+    parts = path.parts
+    area = parts[1].lower()
+    if area == 'mathematics' and parts[2].lower() in {'applications','specialist','methods'}:
+        subject = 'Mathematics ' + parts[2].title()
+        unit = re.fullmatch(r'U([1-4])',parts[3],re.I)
+        year = ('11' if int(unit[1]) < 3 else '12') if unit else ''
+        lines = [' '.join(line.split()) for line in extracted.splitlines()[:20]]
+        candidates = [line for line in lines if 10 <= len(line) <= 110 and
+                      re.match(r'[A-Za-z]',line) and not re.search(
+                          r'worksheet|mathnotion|more free|college mathematics|learning objectives|^(?:name|date|score|choose|show|instructions)',line,re.I)]
+        topic = (candidates[0] if candidates else 'Course Practice').rstrip('.')
+        match = re.search(r'\bgrade\s*(\d{1,2})', extracted[:400], re.I)
+        if match and int(match[1]) <= 10:
+            year = ''
+        strand = next((name for pattern,name,_ in EXTRA_RULES['Mathematics']
+                       if re.search(pattern,topic,re.I)), 'Extra Worksheets')
+        return dict(area='Mathematics',subject=subject,title=f'{topic} – {path.stem}',
+                    pathway='ATAR',unit=f'Unit {unit[1]}' if unit and year else '',
+                    year=year,years=[year] if year else [],strand=strand,topic=topic,
+                    classificationNote='Supplementary practice. Course and any year or unit labels follow the upload folder and are provisional.')
+    if area == 'economics':
+        return dict(area='Humanities and Social Sciences',subject='Economics',title=title,
+                    strand='Economics',topic=title)
+    if area == 'physics' and 'Reference' in parts:
+        return dict(area='Science',subject='Physics',title=f'{parts[2]} – {title}',
+                    strand='Physical Sciences',topic='Reference Sheets')
+    if area == 'psychology' and not re.fullmatch(r'U[1-4]',parts[2],re.I):
+        return dict(area='Science',subject='Psychology',title=title,
+                    strand='Psychology',topic='Psychological Theorists' if 'theorist' in title.lower() else title)
+    return None
+
 def inspect(root, relative):
     path = root / relative
     title = clean_title(path)
@@ -116,13 +163,19 @@ def inspect(root, relative):
     if NON_WORKSHEET.search(title):
         return relative, dict(hash=digest, included=False, qualityNote='Teacher material, template or multi-resource pack held for separate review.')
     try:
-        extracted = subprocess.run(
-            ['pdftotext', '-f', '1', '-l', '4', '-layout', str(path), '-'],
-            capture_output=True, check=True, timeout=30,
-        ).stdout.decode('utf-8', errors='replace')
-    except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
-        return relative, dict(hash=digest, included=False, qualityNote='PDF did not pass text extraction. Visual review required.')
+        extracted = extract_text(path)
+    except (OSError, subprocess.SubprocessError):
+        return relative, dict(hash=digest, included=False, qualityNote='Document text could not be extracted. Visual review required.')
     text = re.sub(r'\s+', ' ', extracted).strip()
+    collection = pending_collection(Path(relative), extracted, title)
+    if collection is not None:
+        if len(text) < 75:
+            return relative, dict(hash=digest, included=False, qualityNote='Visual review required for this document.')
+        result_type = 'Reference Sheet' if collection['topic']=='Reference Sheets' else 'Worksheet'
+        result = dict(year='',years=[],collection='extra',isAnswer=False,resourceType=result_type,
+                      resourceTypes=[result_type],hash=digest,included=True,searchText=text[:500],
+                      reviewStatus='Screened',useOriginalPreview=path.suffix.lower()=='.pdf',downloadName=path.name)
+        return relative, {**result, **collection}
     if Path(relative).parts[1].lower() in {'physics', 'chemistry', 'psychology', 'human-biology'}:
         if len(text) < 75:
             return relative, dict(hash=digest, included=False, qualityNote='Visual review required for this PDF.')
@@ -160,9 +213,9 @@ def inspect(root, relative):
                           area=area, subject=subject, strand=strand, topic=topic, year=year,
                           years=[year] if year else [], collection='curriculum' if year else 'extra',
                           classificationNote=note, curriculumSource=source,
-                          searchText=text[:850], resourceType='Answer Key' if answer else 'Worksheet',
+                          searchText=text[:600], resourceType='Answer Key' if answer else 'Worksheet',
                           resourceTypes=['Answer Key'] if answer else ['Worksheet'], isAnswer=answer,
-                          reviewStatus='Screened', useOriginalPreview=True,
+                          reviewStatus='Screened', useOriginalPreview=path.suffix.lower()=='.pdf',
                           downloadName=path.name)
 
 def review(root, existing):
@@ -175,7 +228,7 @@ def review_batch(root, existing, manifest, batch_path):
     if batch_path.exists():
         return
     paths = [path for path in manifest.read_text().splitlines()
-             if path not in existing and (root / path).is_file()]
+             if (root / path).is_file() and (path not in existing or existing[path].get('hash') != hashlib.sha256((root/path).read_bytes()).hexdigest()[:20])]
     hashes = {metadata['hash'] for metadata in existing.values()
               if metadata.get('included') and metadata.get('hash')}
     batch = {}
