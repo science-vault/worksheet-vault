@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Index committed worksheets, retaining reviewed placements, answer links, previews and readable titles."""
+"""Index committed worksheets, retaining reviewed placements, answer links and first-page previews."""
 import collections,concurrent.futures,hashlib,json,re,subprocess,tempfile
 from datetime import datetime,timezone
 from pathlib import Path

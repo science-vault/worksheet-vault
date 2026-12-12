@@ -134,7 +134,7 @@ def pending_collection(path, extracted, title):
         lines = [' '.join(line.split()) for line in extracted.splitlines()[:20]]
         candidates = [line for line in lines if 10 <= len(line) <= 110 and
                       re.match(r'[A-Za-z]',line) and not re.search(
-                          r'worksheet|mathnotion|more free|college mathematics|learning objectives|^(?:name|date|score|choose|show|instructions)',line,re.I)]
+                          r'\bworksheet\b|math\s*notion|^numberbender$|more free|college mathematics|learning objectives|^(?:name|date|score|choose|show|instructions)',line,re.I)]
         topic = (candidates[0] if candidates else 'Course Practice').rstrip('.')
         match = re.search(r'\bgrade\s*(\d{1,2})', extracted[:400], re.I)
         if match and int(match[1]) <= 10:
